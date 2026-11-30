@@ -1,0 +1,185 @@
+{
+  "spectrum_delta_m2": {
+    "rid": 106287,
+    "delta_m": 2,
+    "f0_mhz": 13.892530026592013,
+    "f0_mhz_err": 0.0015609203281902277,
+    "width_khz": 247.46512935176293,
+    "width_khz_err": 3.28868741859164,
+    "depth": 0.9287495695889405,
+    "depth_err": 0.009659144311839892,
+    "y0": 0.980246303388226,
+    "y0_err": 0.0028916254232145507,
+    "chi2": 316.7264844867409,
+    "dof": 97,
+    "reduced_chi2": 3.2652214895540297
+  },
+  "rabi_delta_m2": {
+    "rid": 106284,
+    "delta_m": 2,
+    "y0": 0.4968548724164243,
+    "y0_err": 0.0037015710733396385,
+    "amplitude": 0.4940427989949665,
+    "amplitude_err": 0.004083929504695933,
+    "frequency_hz": 120971.94443994487,
+    "frequency_hz_err": 160.71862742405492,
+    "frequency_khz": 120.97194443994486,
+    "frequency_khz_err": 0.1607186274240549,
+    "omega_rad_s": 760089.1438860068,
+    "omega_rad_s_err": 1009.824918420892,
+    "chi2": 51.171844106321664,
+    "dof": 48,
+    "reduced_chi2": 1.066080085548368,
+    "damped": false,
+    "gamma": 0.0,
+    "gamma_err": 0.0
+  },
+  "spectrum_delta_m1": {
+    "rid": 106274,
+    "delta_m": 1,
+    "f0_mhz": 6.9808827033538075,
+    "f0_mhz_err": 8.302756443279976e-05,
+    "width_khz": 8.440761686304072,
+    "width_khz_err": 0.13795018916084545,
+    "depth": 0.9240981677539338,
+    "depth_err": 0.01734119854015474,
+    "y0": 0.9927388887684101,
+    "y0_err": 0.0017006313672805007,
+    "chi2": 416.8376747401921,
+    "dof": 97,
+    "reduced_chi2": 4.297295615878269
+  },
+  "rabi_delta_m1": {
+    "rid": 106283,
+    "delta_m": 1,
+    "y0": 0.49660880498332516,
+    "y0_err": 0.003813943466115675,
+    "amplitude": 0.49108143673419724,
+    "amplitude_err": 0.004216170534146773,
+    "frequency_hz": 4623.047446700091,
+    "frequency_hz_err": 6.187657587586015,
+    "frequency_khz": 4.623047446700092,
+    "frequency_khz_err": 0.0061876575875860155,
+    "omega_rad_s": 29047.463791500115,
+    "omega_rad_s_err": 38.87819924017873,
+    "chi2": 34.110229526826394,
+    "dof": 48,
+    "reduced_chi2": 0.7106297818088833,
+    "damped": false,
+    "gamma": 0.0,
+    "gamma_err": 0.0
+  },
+  "polarization_ratio": {
+    "omega_delta_m2_khz": 120.97194443994486,
+    "omega_delta_m2_khz_err": 0.16071862742405493,
+    "omega_delta_m1_khz": 4.623047446700092,
+    "omega_delta_m1_khz_err": 0.006187657587586015,
+    "rabi_frequency_ratio_m2_over_m1": 26.16714317442146,
+    "rabi_frequency_ratio_m2_over_m1_err": 0.04934770970556532,
+    "rabi_frequency_ratio_m1_over_m2": 0.03821586458003203,
+    "rabi_frequency_ratio_m1_over_m2_err": 7.206997641554011e-05,
+    "clebsch_gordan_factors": {
+      "cg_abs_m52_q1": 0.8164965809277259,
+      "cg_emit_m12_qm1": 0.2581988897471611,
+      "cg_prod_m2": 0.2108185106778919,
+      "cg_emit_m32_q0": -0.5163977794943222,
+      "cg_prod_m1_path1": -0.4216370213557838,
+      "cg_abs_m52_q0": 0.0,
+      "cg_prod_m1_path2": 0.0,
+      "cg_ratio_path1_to_m2": 2.0
+    },
+    "single_active_pathway_model": {
+      "description": "Rigorous dipole selection rule on P3/2 intermediate manifold: Only Pathway 1 (sigma+ from H on Beam 1, pi from V on Beam 2) has non-zero amplitude. Pathway 2 (pi from V on Beam 1, sigma- from H on Beam 2) couples to m_i = -5/2, which does not exist in P3/2 (J=3/2), so CG = 0.",
+      "power_ratio_P_V_over_P_H": 0.0001825565381999183,
+      "power_ratio_P_V_over_P_H_err": 6.885541147455958e-07,
+      "power_ratio_P_V_over_P_H_ppm": 182.55653819991832,
+      "power_ratio_P_V_over_P_H_ppm_err": 0.6885541147455958,
+      "power_ratio_P_H_over_P_V": 5477.755055285374,
+      "power_ratio_P_H_over_P_V_err": 20.660617363125045,
+      "suppression_db": -37.38602608327524,
+      "suppression_db_err": 0.016380418662316883
+    },
+    "two_pathway_constructive_model": {
+      "description": "Constructive addition of two pathways with equal amplitude (2x Omega_1).",
+      "power_ratio_P_V_over_P_H": 4.563913454997958e-05,
+      "power_ratio_P_V_over_P_H_err": 1.7213852868639896e-07,
+      "power_ratio_P_V_over_P_H_ppm": 45.63913454997958,
+      "power_ratio_P_H_over_P_V": 21911.020221141494,
+      "power_ratio_P_H_over_P_V_err": 82.64246945250018,
+      "suppression_db": -43.406625996554865
+    },
+    "two_pathway_intensity_sum_model": {
+      "description": "Incoherent addition of two pathways in intensity (2x P_1).",
+      "power_ratio_P_V_over_P_H": 9.127826909995916e-05,
+      "power_ratio_P_V_over_P_H_err": 3.442770573727979e-07,
+      "power_ratio_P_V_over_P_H_ppm": 91.27826909995916,
+      "power_ratio_P_H_over_P_V": 10955.510110570747,
+      "power_ratio_P_H_over_P_V_err": 41.32123472625009,
+      "suppression_db": -40.39632603991505
+    }
+  },
+  "spectrum_slices": {
+    "2": {
+      "spectrum_rid": 106287,
+      "rabi_rid": 106284,
+      "probe_time_s": 4e-06,
+      "resonance_hz": 13892530.026592012,
+      "rabi_probe_hz": 13910000.0,
+      "measured_rabi_frequency_hz": 120971.94443994487,
+      "optical_calibration": {
+        "zeeman_hz": 6823621.202826578,
+        "nominal_kappa_hz": [
+          -19772.695392417845,
+          -23787.305819167465
+        ],
+        "power_scale": 0.9062170486329927,
+        "kappa_hz": [
+          -17918.353662036072,
+          -21556.46207437635
+        ],
+        "cross_hz": 19653.404568953014,
+        "vertical_field_ratio": 0.013647964535548996,
+        "vertical_power_ratio": 0.00018626693596360313,
+        "power_scale_source": "Common intensity transfer from archived Jz2 calibration to measured strong Rabi flop",
+        "polarization_assumption": "Equal real vertical field components in the two beams"
+      },
+      "floquet_order": 6,
+      "maximum_norm_error": 1.6620149700941056e-11,
+      "model": "Full periodic spin-5/2 optical Raman Hamiltonian; archived Jz2 light shifts transferred using strong Rabi calibration, pi component from weak Rabi calibration; no secondary-dip fit"
+    },
+    "1": {
+      "spectrum_rid": 106274,
+      "rabi_rid": 106283,
+      "probe_time_s": 9.999999999999999e-05,
+      "resonance_hz": 6980882.703353807,
+      "rabi_probe_hz": 6981000.0,
+      "measured_rabi_frequency_hz": 4623.047446700091,
+      "optical_calibration": {
+        "zeeman_hz": 6823621.202826578,
+        "nominal_kappa_hz": [
+          -19772.695392417845,
+          -23787.305819167465
+        ],
+        "power_scale": 0.9062170486329927,
+        "kappa_hz": [
+          -17918.353662036072,
+          -21556.46207437635
+        ],
+        "cross_hz": 19653.404568953014,
+        "vertical_field_ratio": 0.013647964535548996,
+        "vertical_power_ratio": 0.00018626693596360313,
+        "power_scale_source": "Common intensity transfer from archived Jz2 calibration to measured strong Rabi flop",
+        "polarization_assumption": "Equal real vertical field components in the two beams"
+      },
+      "floquet_order": 6,
+      "maximum_norm_error": 6.655262818622276e-08,
+      "model": "Full periodic spin-5/2 optical Raman Hamiltonian; archived Jz2 light shifts transferred using strong Rabi calibration, pi component from weak Rabi calibration; no secondary-dip fit",
+      "secondary_dip": {
+        "frequency_hz": 6942057.887617395,
+        "survival": 0.31420161784514056,
+        "zero_pi_survival": 0.3918171282120019,
+        "interpretation": "Persists without pi leakage: off-resonant sigma Raman terms supply most of the secondary resonance"
+      }
+    }
+  }
+}

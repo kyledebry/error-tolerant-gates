@@ -1,0 +1,54 @@
+{
+ "description": "Beam-path displacement of the Raman optical path versus time, six interferometer records. Measured outside the experiment-control system, so they carry no run IDs. Each file holds two float64 arrays: time_s (s, relative to the record trigger, 40 ns sampling = 25 MS/s, 250000 samples spanning 10 ms) and displacement_m (optical path displacement in m). No pickled objects or other metadata are embedded. The module src.analysis.error_channels.beam_path_displacement converts them to the Raman beat phase 2*pi*x(t)/lambda, lambda = 859 nm/sqrt(2), and samples gate-length windows from them.",
+ "measurement": "Oscilloscope traces of an optical interferometer built to measure vibrations of the ion trap relative to the Raman beam path. 'med' in the file names denotes the oscilloscope's medium sample-rate setting; the bandwidth of the interferometer electronics is lower than the sampling rate. Recorded before 13 Oct 2026.",
+ "files": [
+  {
+   "file": "interferometer_med_000_displacement.npz",
+   "sha256": "7e8fbca6847bc24f1a5d559425afb44618366ac804df4ddf626b1c11fe2389ca",
+   "samples": 250000,
+   "first_time_s": -0.00499003625,
+   "last_time_s": 0.00500992375,
+   "sample_interval_s": 4e-08
+  },
+  {
+   "file": "interferometer_med_001_displacement.npz",
+   "sha256": "782dc72de025894674714d049d7ffdbc641bf7865b32ed383bab44569db3ce8a",
+   "samples": 250000,
+   "first_time_s": -0.0049900075,
+   "last_time_s": 0.0050099525,
+   "sample_interval_s": 4e-08
+  },
+  {
+   "file": "interferometer_med_002_displacement.npz",
+   "sha256": "6faa444b8a4af2217a431e72ff12dd132227080feff0b6e3bb08016faa5c6c3a",
+   "samples": 250000,
+   "first_time_s": -0.00499000375,
+   "last_time_s": 0.00500995625,
+   "sample_interval_s": 4e-08
+  },
+  {
+   "file": "interferometer_med_003_displacement.npz",
+   "sha256": "28eb9da1603b682eac290cbaa1832e7dc3d757da7f3899bf20a9bec8fc2c544f",
+   "samples": 250000,
+   "first_time_s": -0.0049900025,
+   "last_time_s": 0.0050099575,
+   "sample_interval_s": 4e-08
+  },
+  {
+   "file": "interferometer_med_004_displacement.npz",
+   "sha256": "5156ef12f424ae46a59594eecd85d34a4f6d3c892074ef98ca9767c4719e8e4b",
+   "samples": 250000,
+   "first_time_s": -0.0049900025,
+   "last_time_s": 0.0050099575,
+   "sample_interval_s": 4e-08
+  },
+  {
+   "file": "interferometer_med_005_displacement.npz",
+   "sha256": "8baaf816c09c18900de8313af76f3e35a7cd9d4da44b79f510be58a1c6b56eef",
+   "samples": 250000,
+   "first_time_s": -0.0049900025,
+   "last_time_s": 0.0050099575,
+   "sample_interval_s": 4e-08
+  }
+ ]
+}

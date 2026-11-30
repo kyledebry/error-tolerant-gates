@@ -1,0 +1,1478 @@
+66604:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.bell_state_budget_table
+  notes: Fine-resolution (+/-400 Hz) motional frequency calibration, measurement 1/15
+  local_file: 000066604-MotionalFreqCalExpt.h5
+66607:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.bell_state_budget_table
+  notes: Fine-resolution (+/-400 Hz) motional frequency calibration, measurement 2/15
+  local_file: 000066607-MotionalFreqCalExpt.h5
+66610:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.bell_state_budget_table
+  notes: Fine-resolution (+/-400 Hz) motional frequency calibration, measurement 3/15
+  local_file: 000066610-MotionalFreqCalExpt.h5
+66613:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.bell_state_budget_table
+  notes: Fine-resolution (+/-400 Hz) motional frequency calibration, measurement 4/15
+  local_file: 000066613-MotionalFreqCalExpt.h5
+66616:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.bell_state_budget_table
+  notes: Fine-resolution (+/-400 Hz) motional frequency calibration, measurement 5/15
+  local_file: 000066616-MotionalFreqCalExpt.h5
+66619:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.bell_state_budget_table
+  notes: Fine-resolution (+/-400 Hz) motional frequency calibration, measurement 6/15
+  local_file: 000066619-MotionalFreqCalExpt.h5
+66622:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.bell_state_budget_table
+  notes: Fine-resolution (+/-400 Hz) motional frequency calibration, measurement 7/15
+  local_file: 000066622-MotionalFreqCalExpt.h5
+66625:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.bell_state_budget_table
+  notes: Fine-resolution (+/-400 Hz) motional frequency calibration, measurement 8/15
+  local_file: 000066625-MotionalFreqCalExpt.h5
+66628:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.bell_state_budget_table
+  notes: Fine-resolution (+/-400 Hz) motional frequency calibration, measurement 9/15
+  local_file: 000066628-MotionalFreqCalExpt.h5
+66631:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.bell_state_budget_table
+  notes: Fine-resolution (+/-400 Hz) motional frequency calibration, measurement 10/15
+  local_file: 000066631-MotionalFreqCalExpt.h5
+66634:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.bell_state_budget_table
+  notes: Fine-resolution (+/-400 Hz) motional frequency calibration, measurement 11/15
+  local_file: 000066634-MotionalFreqCalExpt.h5
+66637:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.bell_state_budget_table
+  notes: Fine-resolution (+/-400 Hz) motional frequency calibration, measurement 12/15
+  local_file: 000066637-MotionalFreqCalExpt.h5
+66640:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.bell_state_budget_table
+  notes: Fine-resolution (+/-400 Hz) motional frequency calibration, measurement 13/15
+  local_file: 000066640-MotionalFreqCalExpt.h5
+66643:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.bell_state_budget_table
+  notes: Fine-resolution (+/-400 Hz) motional frequency calibration, measurement 14/15
+  local_file: 000066643-MotionalFreqCalExpt.h5
+66646:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.bell_state_budget_table
+  notes: Fine-resolution (+/-400 Hz) motional frequency calibration, measurement 15/15
+  local_file: 000066646-MotionalFreqCalExpt.h5
+99057:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_overview
+  local_file: 000099057-MotionalCoherentStateAlphaVsPulseTime.h5
+99060:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_overview
+  local_file: 000099060-MotionalCoherentStateAlphaVsPulseTime.h5
+99061:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_overview
+  local_file: 000099061-MotionalCoherentStateAlphaVsPulseTime.h5
+99062:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_overview
+  local_file: 000099062-MotionalCoherentStateAlphaVsPulseTime.h5
+99063:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_overview
+  local_file: 000099063-MotionalCoherentStateAlphaVsPulseTime.h5
+99064:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_overview
+  local_file: 000099064-MotionalCoherentStateAlphaVsPulseTime.h5
+99590:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099590-MotionalCoherentStateAlphaVsPulseTime.h5
+99593:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099593-MotionalCoherentStateAlphaVsPulseTime.h5
+99602:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099602-MotionalCoherentStateAlphaVsPulseTime.h5
+99605:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099605-MotionalCoherentStateAlphaVsPulseTime.h5
+99614:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099614-MotionalCoherentStateAlphaVsPulseTime.h5
+99615:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099615-MotionalCoherentStateAlphaVsPulseTime.h5
+99623:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099623-MotionalCoherentStateAlphaVsPulseTime.h5
+99624:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099624-MotionalCoherentStateAlphaVsPulseTime.h5
+99644:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099644-MotionalCoherentStateAlphaVsPulseTime.h5
+99648:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099648-MotionalCoherentStateAlphaVsPulseTime.h5
+99656:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099656-MotionalCoherentStateAlphaVsPulseTime.h5
+99657:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099657-MotionalCoherentStateAlphaVsPulseTime.h5
+99665:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099665-MotionalCoherentStateAlphaVsPulseTime.h5
+99666:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099666-MotionalCoherentStateAlphaVsPulseTime.h5
+99674:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099674-MotionalCoherentStateAlphaVsPulseTime.h5
+99675:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099675-MotionalCoherentStateAlphaVsPulseTime.h5
+99682:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099682-MotionalCoherentStateAlphaVsPulseTime.h5
+99683:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099683-MotionalCoherentStateAlphaVsPulseTime.h5
+99691:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099691-MotionalCoherentStateAlphaVsPulseTime.h5
+99692:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099692-MotionalCoherentStateAlphaVsPulseTime.h5
+99701:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099701-MotionalCoherentStateAlphaVsPulseTime.h5
+99702:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099702-MotionalCoherentStateAlphaVsPulseTime.h5
+99709:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099709-MotionalCoherentStateAlphaVsPulseTime.h5
+99710:
+  class_name: MotionalCoherentStateAlphaVsPulseTimeND
+  script_file: NDScan/motional_cat.py
+  figures:
+  - supplement.fig_two_ion_displacement_rates
+  local_file: 000099710-MotionalCoherentStateAlphaVsPulseTime.h5
+106274:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.fig_polarization_ratio
+  local_file: 000106274-MotionalCatState.h5
+106283:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.fig_polarization_ratio
+  local_file: 000106283-MotionalCatState.h5
+106284:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.fig_polarization_ratio
+  local_file: 000106284-MotionalCatState.h5
+106287:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.fig_polarization_ratio
+  local_file: 000106287-MotionalCatState.h5
+106521:
+  class_name: SidebandThermometryND
+  script_file: NDScan/thermometry.py
+  figures:
+  - methods.fig_error_correction_sequence
+  - supplement.bell_state_budget_table
+  local_file: 000106521-SidebandThermometry.h5
+106522:
+  class_name: SidebandThermometryND
+  script_file: NDScan/thermometry.py
+  figures:
+  - methods.fig_error_correction_sequence
+  - supplement.bell_state_budget_table
+  local_file: 000106522-SidebandThermometry.h5
+106701:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.bell_state_budget_table
+  - supplement.ssb_error_budget_table
+  local_file: 000106701-QuenchTest.h5
+107226:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  - supplement.bell_state_budget_table
+  local_file: 000107226-RamanRabiND.h5
+107228:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  - supplement.bell_state_budget_table
+  local_file: 000107228-RamanRabiND.h5
+107333:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  - supplement.bell_state_budget_table
+  local_file: 000107333-RamanRabiND.h5
+107334:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  - supplement.bell_state_budget_table
+  local_file: 000107334-RamanRabiND.h5
+107604:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_entangling_gate_implementation
+  local_file: 000107604-LogicalQubitGate.h5
+107615:
+  class_name: LogicalQubitGateExperiment
+  script_file: NDScan/logical_qubit_gate.py
+  qubit_state: 0.0
+  m_j: 2.5
+  m_j_str: 5/2
+  figures:
+  - supplement.bell_state_budget_table
+  local_file: 000107615-LogicalQubitGate.h5
+107616:
+  class_name: LogicalQubitGateExperiment
+  script_file: NDScan/logical_qubit_gate.py
+  figures:
+  - main.fig_logical_entangling_gate
+  - supplement.bell_state_budget_table
+  local_file: 000107616-LogicalQubitGate.h5
+  qubit_state: 0.0
+  m_j: 2.5
+  m_j_str: 5/2
+107669:
+  class_name: LogicalQubitGateExperiment
+  script_file: NDScan/logical_qubit_gate.py
+  figures:
+  - supplement.bell_state_budget_table
+  - methods.fig_error_budget_calibrations
+  local_file: 000107669-LogicalQubitGate.h5
+  qubit_state: 0.0
+  m_j: 2.5
+  m_j_str: 5/2
+108363:
+  class_name: RamanScatteringND
+  script_file: NDScan/raman_scattering.py
+  figures:
+  - supplement.bell_state_budget_table
+  local_file: 000108363-RamanScattering.h5
+108366:
+  class_name: RamanScatteringND
+  script_file: NDScan/raman_scattering.py
+  figures:
+  - supplement.bell_state_budget_table
+  local_file: 000108366-RamanScattering.h5
+108367:
+  class_name: RamanScatteringND
+  script_file: NDScan/raman_scattering.py
+  figures:
+  - supplement.bell_state_budget_table
+  local_file: 000108367-RamanScattering.h5
+108368:
+  class_name: RamanScatteringND
+  script_file: NDScan/raman_scattering.py
+  figures:
+  - supplement.bell_state_budget_table
+  local_file: 000108368-RamanScattering.h5
+108369:
+  class_name: RamanScatteringND
+  script_file: NDScan/raman_scattering.py
+  figures:
+  - supplement.bell_state_budget_table
+  local_file: 000108369-RamanScattering.h5
+108370:
+  class_name: RamanScatteringND
+  script_file: NDScan/raman_scattering.py
+  figures:
+  - supplement.bell_state_budget_table
+  local_file: 000108370-RamanScattering.h5
+108996:
+  class_name: SidebandCoolingScanND
+  script_file: NDScan/sideband_cooling_scan.py
+  figures:
+  - supplement.bell_state_budget_table
+  local_file: 000108996-SidebandCoolingScan.h5
+109002:
+  class_name: RFSpectroscopyND
+  script_file: NDScan/rf_spectroscopy.py
+  figures:
+  - supplement.bell_state_budget_table
+  local_file: 000109002-RFSpectroscopy.h5
+109009:
+  class_name: RFSpectroscopyND
+  script_file: NDScan/rf_spectroscopy.py
+  figures:
+  - supplement.bell_state_budget_table
+  local_file: 000109009-RFSpectroscopy.h5
+109114:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.fig_raman_internal_transitions
+  local_file: 000109114-MotionalCatState.h5
+109119:
+  class_name: ''
+  script_file: ''
+  figures:
+  - supplement.fig_raman_internal_transitions
+  local_file: 000109119-MotionalCatState.h5
+109367:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_correction_sequence
+  local_file: 000109367-RamanLineSpectroscopy.h5
+109369:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_correction_sequence
+  local_file: 000109369-RamanLineSpectroscopy.h5
+109371:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_correction_sequence
+  local_file: 000109371-RamanLineSpectroscopy.h5
+109373:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_correction_sequence
+  local_file: 000109373-RamanLineSpectroscopy.h5
+110246:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_single_qubit_gates
+  notes: Single-ion recovery calibration for logical Clifford RB
+  local_file: 000110246-RamanQubitRecovery.h5
+110247:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_single_qubit_gates
+  notes: Single-ion recovery calibration for logical Clifford RB
+  local_file: 000110247-RamanQubitRecovery.h5
+110248:
+  class_name: ''
+  script_file: ''
+  figures: []
+  local_file: 000110248-RamanQubitRecovery.h5
+110249:
+  class_name: ''
+  script_file: ''
+  figures: []
+  local_file: 000110249-RamanQubitRecovery.h5
+110251:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_single_qubit_gates
+  notes: Single-ion recovery calibration for logical Clifford RB
+  local_file: 000110251-RBQEC.h5
+110252:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_single_qubit_gates
+  notes: Single-ion recovery calibration for logical Clifford RB
+  local_file: 000110252-RBQEC.h5
+110392:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000110392-ErasureSPAMTesting.h5
+110642:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000110642-RBQECThermometry.h5
+110712:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_single_qubit_gates
+  local_file: 000110712-RBQECOddRobust.h5
+110720:
+  class_name: ''
+  script_file: ''
+  figures: []
+  local_file: 000110720-RBQECOddRobust.h5
+110728:
+  class_name: ''
+  script_file: ''
+  figures: []
+  local_file: 000110728-RBQECOddRobust.h5
+110736:
+  class_name: ''
+  script_file: ''
+  figures: []
+  local_file: 000110736-RBQECOddRobust.h5
+110744:
+  class_name: RamanQubitRecoveryND
+  script_file: NDScan/raman_spin_flip.py
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000110744-RamanQubitRecovery.h5
+110745:
+  class_name: RamanQubitRecoveryND
+  script_file: NDScan/raman_spin_flip.py
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000110745-RamanQubitRecovery.h5
+110746:
+  class_name: RamanQubitRecoveryND
+  script_file: NDScan/raman_spin_flip.py
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000110746-RamanQubitRecovery.h5
+110747:
+  class_name: RamanQubitRecoveryND
+  script_file: NDScan/raman_spin_flip.py
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000110747-RamanQubitRecovery.h5
+110757:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000110757-RBQECOddRobust.h5
+110765:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000110765-RBQECOddRobust.h5
+110773:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000110773-RBQECOddRobust.h5
+110781:
+  class_name: RamanQubitRecoveryND
+  script_file: NDScan/raman_spin_flip.py
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000110781-RamanQubitRecovery.h5
+110782:
+  class_name: RamanQubitRecoveryND
+  script_file: NDScan/raman_spin_flip.py
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000110782-RamanQubitRecovery.h5
+110783:
+  class_name: RamanQubitRecoveryND
+  script_file: NDScan/raman_spin_flip.py
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000110783-RamanQubitRecovery.h5
+110784:
+  class_name: RamanQubitRecoveryND
+  script_file: NDScan/raman_spin_flip.py
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000110784-RamanQubitRecovery.h5
+110794:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000110794-RBQECOddRobust.h5
+110802:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000110802-RBQECOddRobust.h5
+111199:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000111199-RBQECGateProcess.h5
+112428:
+  class_name: ErasureSPAMTestingND
+  script_file: NDScan/readout_erasures.py
+  figures:
+  - supplement.bell_state_budget_table
+  local_file: 000112428-ErasureSPAMTesting.h5
+112769:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_correction_sequence
+  local_file: 000112769-LogicalGateQEC.h5
+112930:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_correction_sequence
+  local_file: 000112930-LogicalGateQEC.h5
+112965:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  - supplement.bell_state_budget_table
+  local_file: 000112965-LogicalGateQEC.h5
+112968:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  - supplement.bell_state_budget_table
+  local_file: 000112968-LogicalGateQEC.h5
+112971:
+  class_name: ''
+  script_file: ''
+  qubit_state: 0.0
+  m_j: 2.5
+  m_j_str: 5/2
+  figures:
+  - main.fig_logical_entangling_gate
+  - supplement.fig_logical_gate_sequence_timed
+  - supplement.bell_state_budget_table
+  local_file: 000112971-LogicalGateQEC.h5
+113477:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113477-TickleAxialKick.h5
+113530:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113530-LogicalGateQEC.h5
+113531:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113531-LogicalGateQEC.h5
+113532:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113532-LogicalGateQEC.h5
+113533:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113533-LogicalGateQEC.h5
+113539:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113539-LogicalGateQEC.h5
+113540:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113540-LogicalGateQEC.h5
+113541:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113541-LogicalGateQEC.h5
+113542:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113542-LogicalGateQEC.h5
+113548:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113548-LogicalGateQEC.h5
+113549:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113549-LogicalGateQEC.h5
+113550:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113550-LogicalGateQEC.h5
+113551:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113551-LogicalGateQEC.h5
+113559:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113559-LogicalGateQEC.h5
+113560:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113560-LogicalGateQEC.h5
+113561:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113561-LogicalGateQEC.h5
+113574:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113574-LogicalGateQEC.h5
+113575:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113575-LogicalGateQEC.h5
+113576:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113576-LogicalGateQEC.h5
+113577:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113577-LogicalGateQEC.h5
+113585:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113585-LogicalGateQEC.h5
+113586:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113586-LogicalGateQEC.h5
+113587:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113587-LogicalGateQEC.h5
+113588:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000113588-LogicalGateQEC.h5
+114147:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000114147-RBQECXDetect.h5
+114149:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000114149-RBQECXDetect.h5
+114150:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_clifford_rb
+  local_file: 000114150-RBQECXDetect.h5
+114204:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  local_file: 000114204-LogicalGateQEC.h5
+117596:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117596-LogicalGateQEC.h5
+117626:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117626-LogicalGateQEC.h5
+117863:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117863-LogicalGateQEC.h5
+117864:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117864-LogicalGateQEC.h5
+117866:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117866-LogicalGateQEC.h5
+117868:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117868-LogicalGateQEC.h5
+117869:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117869-LogicalGateQEC.h5
+117871:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117871-LogicalGateQEC.h5
+117872:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117872-LogicalGateQEC.h5
+117873:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117873-LogicalGateQEC.h5
+117874:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117874-LogicalGateQEC.h5
+117881:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117881-LogicalGateQEC.h5
+117882:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117882-LogicalGateQEC.h5
+117934:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117934-LogicalGateQEC.h5
+117937:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117937-LogicalGateQEC.h5
+117969:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117969-LogicalGateQEC.h5
+117971:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117971-LogicalGateQEC.h5
+117974:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117974-LogicalGateQEC.h5
+117977:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117977-LogicalGateQEC.h5
+117978:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117978-LogicalGateQEC.h5
+117981:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117981-LogicalGateQEC.h5
+117984:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117984-LogicalGateQEC.h5
+117988:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117988-LogicalGateQEC.h5
+117991:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117991-LogicalGateQEC.h5
+117993:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000117993-LogicalGateQEC.h5
+118020:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000118020-LogicalGateQEC.h5
+118021:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000118021-LogicalGateQEC.h5
+118023:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000118023-LogicalGateQEC.h5
+118025:
+  class_name: ''
+  script_file: ''
+  figures:
+  - main.fig_logical_entangling_gate
+  local_file: 000118025-LogicalGateQEC.h5
+120602:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_entangling_gate_implementation
+  local_file: 000120602-LogicalQubitGate.h5
+120603:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_entangling_gate_implementation
+  local_file: 000120603-LogicalQubitGate.h5
+120604:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_entangling_gate_implementation
+  local_file: 000120604-LogicalQubitGate.h5
+120613:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_entangling_gate_implementation
+  local_file: 000120613-LogicalQubitGate.h5
+120614:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_entangling_gate_implementation
+  local_file: 000120614-LogicalQubitGate.h5
+120615:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_entangling_gate_implementation
+  local_file: 000120615-LogicalQubitGate.h5
+123873:
+  class_name: RFSpectroscopyND
+  script_file: NDScan/rf_spectroscopy.py
+  figures:
+  - supplement.bell_state_budget_table
+  - supplement.ssb_error_budget_table
+  local_file: 000123873-RFSpectroscopy.h5
+129089:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  local_file: 000129089-RamanRabiND.h5
+129090:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  local_file: 000129090-RamanRabiND.h5
+136521:
+  class_name: RamanScatteringND
+  script_file: NDScan/raman_scattering.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000136521-RamanScattering.h5
+136528:
+  class_name: RamanScatteringND
+  script_file: NDScan/raman_scattering.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000136528-RamanScattering.h5
+136565:
+  class_name: RamanScatteringND
+  script_file: NDScan/raman_scattering.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000136565-RamanScattering.h5
+136567:
+  class_name: RamanScatteringND
+  script_file: NDScan/raman_scattering.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000136567-RamanScattering.h5
+136569:
+  class_name: RamanScatteringND
+  script_file: NDScan/raman_scattering.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000136569-RamanScattering.h5
+136571:
+  class_name: RamanScatteringND
+  script_file: NDScan/raman_scattering.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000136571-RamanScattering.h5
+145871:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145871-RamanScattering.h5
+145874:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145874-RamanScattering.h5
+145877:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145877-RamanScattering.h5
+145880:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145880-RamanScattering.h5
+145883:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145883-RamanScattering.h5
+145886:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145886-RamanScattering.h5
+145889:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145889-RamanScattering.h5
+145892:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145892-RamanScattering.h5
+145895:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145895-RamanScattering.h5
+145898:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145898-RamanScattering.h5
+145901:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145901-RamanScattering.h5
+145904:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145904-RamanScattering.h5
+145907:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145907-RamanScattering.h5
+145910:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145910-RamanScattering.h5
+145913:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145913-RamanScattering.h5
+145916:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145916-RamanScattering.h5
+145919:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145919-RamanScattering.h5
+145922:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145922-RamanScattering.h5
+145925:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145925-RamanScattering.h5
+145928:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145928-RamanScattering.h5
+145931:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145931-RamanScattering.h5
+145934:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145934-RamanScattering.h5
+145937:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145937-RamanScattering.h5
+145940:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145940-RamanScattering.h5
+145943:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145943-RamanScattering.h5
+145946:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145946-RamanScattering.h5
+145949:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145949-RamanScattering.h5
+145952:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145952-RamanScattering.h5
+145955:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145955-RamanScattering.h5
+145958:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145958-RamanScattering.h5
+145961:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145961-RamanScattering.h5
+145964:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145964-RamanScattering.h5
+145967:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145967-RamanScattering.h5
+145970:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145970-RamanScattering.h5
+145973:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145973-RamanScattering.h5
+145976:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145976-RamanScattering.h5
+145979:
+  class_name: ''
+  script_file: ''
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000145979-RFSpectroscopy.h5
+146168:
+  class_name: RamanRabiNDScan
+  script_file: raman_rabi_ndscan.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000146168-RamanRabiND.h5
+146171:
+  class_name: RamanRabiNDScan
+  script_file: raman_rabi_ndscan.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000146171-RamanRabiND.h5
+146174:
+  class_name: RamanRabiNDScan
+  script_file: raman_rabi_ndscan.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000146174-RamanRabiND.h5
+146177:
+  class_name: RamanRabiNDScan
+  script_file: raman_rabi_ndscan.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000146177-RamanRabiND.h5
+146180:
+  class_name: RamanRabiNDScan
+  script_file: raman_rabi_ndscan.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000146180-RamanRabiND.h5
+146183:
+  class_name: RamanRabiNDScan
+  script_file: raman_rabi_ndscan.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000146183-RamanRabiND.h5
+146191:
+  class_name: RamanRabiNDScan
+  script_file: raman_rabi_ndscan.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000146191-RamanRabiND.h5
+146194:
+  class_name: RamanRabiNDScan
+  script_file: raman_rabi_ndscan.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000146194-RamanRabiND.h5
+146197:
+  class_name: RamanRabiNDScan
+  script_file: raman_rabi_ndscan.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000146197-RamanRabiND.h5
+146200:
+  class_name: RamanRabiNDScan
+  script_file: raman_rabi_ndscan.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000146200-RamanRabiND.h5
+146203:
+  class_name: RamanRabiNDScan
+  script_file: raman_rabi_ndscan.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000146203-RamanRabiND.h5
+146206:
+  class_name: RamanRabiNDScan
+  script_file: raman_rabi_ndscan.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000146206-RamanRabiND.h5
+146209:
+  class_name: RamanRabiNDScan
+  script_file: raman_rabi_ndscan.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000146209-RamanRabiND.h5
+146212:
+  class_name: RamanRabiNDScan
+  script_file: raman_rabi_ndscan.py
+  figures:
+  - methods.fig_error_budget_calibrations
+  - supplement.ssb_error_budget_table
+  local_file: 000146212-RamanRabiND.h5

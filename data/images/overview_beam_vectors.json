@@ -1,0 +1,63 @@
+{
+ "description": "Start and end points, in axes fractions of the trap image data/images/trap_beams_and_ions.png, of the arrows drawn on it in the overview figure (fig_logical_overview): per Raman beam the wave vector k and the polarization epsilon, and the projected magnetic-field direction.",
+ "beams": [
+  {
+   "beam": 1,
+   "k": [
+    [
+     0.9070531725883484,
+     0.3529551327228546
+    ],
+    [
+     0.7637913823127747,
+     0.42805856466293335
+    ]
+   ],
+   "epsilon": [
+    [
+     0.8078216910362244,
+     0.35109078884124756
+    ],
+    [
+     0.8576903939247131,
+     0.429702490568161
+    ]
+   ]
+  },
+  {
+   "beam": 2,
+   "k": [
+    [
+     0.1916818916797638,
+     0.2539777159690857
+    ],
+    [
+     0.3073689937591553,
+     0.3692447245121002
+    ]
+   ],
+   "epsilon": [
+    [
+     0.2077297419309616,
+     0.3452630341053009
+    ],
+    [
+     0.2979215681552887,
+     0.28115010261535645
+    ]
+   ]
+  }
+ ],
+ "magnetic_field": {
+  "projected": [
+   [
+    0.05339440703392029,
+    0.48140624165534973
+   ],
+   [
+    0.03601517900824547,
+    0.7040659785270691
+   ]
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+==============================================================================================================================
+LOGICAL SINGLE-QUBIT CLIFFORD RANDOMIZED BENCHMARKING REPORT
+Run IDs: 110712, 110720, 110728, 110736
+Leakage-aware RB with Simultaneous Subspace Population Readout across 6-Level Manifold
+==============================================================================================================================
+
+Metric                             Logical (110712)       1st Order (110712)     2nd Order (110712)     3-block average
+------------------------------------------------------------------------------------------------------------------------------
+Total Fidelity F_6:                99.776% +/- 0.020%     99.571% +/- 0.029%     99.486% +/- 0.040%     99.611% +/- 0.018%
+Total Infidelity r_6:              0.224% +/- 0.020%      0.429% +/- 0.029%      0.514% +/- 0.040%      0.389% +/- 0.018%
+Leakage Rate per Clifford:         0.203% +/- 0.027%      0.360% +/- 0.037%      0.341% +/- 0.044%
+Error-Detected Fidelity F_ED:      99.979% +/- 0.013%     99.930% +/- 0.020%     99.826% +/- 0.027%
+In-Subspace Error:                 0.021% +/- 0.013%      0.070% +/- 0.020%      0.174% +/- 0.027%
+Leakage Fraction of Infidelity:    90.658% +/- 6.080%     83.851% +/- 4.808%     66.270% +/- 5.481%
+------------------------------------------------------------------------------------------------------------------------------
+Model Fit Parameters (per-subspace T_inf recorded in JSON):
+Initial Pop T_0:                   0.99608 +/- 0.00308    0.99563 +/- 0.00364    0.99736 +/- 0.00395
+Decay Parameter lambda:            0.99715 +/- 0.00166    0.99524 +/- 0.00146    0.99393 +/- 0.00211
+Polarization Contrast b:           1.00000 +/- 0.00387    1.00000 +/- 0.00439    1.00000 +/- 0.00566
+Survival Parameter p:              0.99958 +/- 0.00026    0.99861 +/- 0.00039    0.99652 +/- 0.00055
+Reduced Chi-squared (chi2/dof):    0.783 (22.69/29)       0.974 (28.26/29)       1.186 (34.40/29)
+==============================================================================================================================
+3-block average: arithmetic mean of the three non-post-selected per-Clifford fidelities/errors.
+Statistical uncertainty: sqrt(sigma_logical^2 + sigma_first^2 + sigma_second^2) / 3.
+Assumes independent block fits; shared systematic uncertainties are not included.
+QEC error-per-Clifford slopes and uncertainties: results/rb_qec_results.txt.

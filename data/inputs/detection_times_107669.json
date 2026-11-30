@@ -1,0 +1,7 @@
+{
+ "description": "Detection durations (s) of the 2026-10-07 gate sequence as used by the Bell-state reference run RID 107669: time.detect (erasure detection after the erasure-conversion pulses) and time.detect_2br (final readout detection). They were set in the control system's dataset store 0.7 s before the run was built and are archived in no run file (the archived runs before and after hold 0.00039 s and 0.00133 s).",
+ "values_s": {
+  "time.detect": 0.0004,
+  "time.detect_2br": 0.00134
+ }
+}

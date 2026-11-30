@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "error-tolerant-gates"
+version = "1.0.0"
+description = "Data and figure code for the multi-level trapped-ion logical entangling gate manuscript"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "cmasher>=1.9.2",
+    "colorspacious>=1.1.2",
+    "fonttools>=4.38.0",
+    "h5py>=3.8.0",
+    "juliacall==0.9.36",
+    "matplotlib>=3.7.0",
+    "numpy>=1.23.0",
+    "pandas>=2.0.0",
+    "pyyaml>=6.0",
+    "scipy>=1.10.0",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*", "figures*", "config*", "registry*"]

@@ -1,0 +1,2577 @@
+{
+ "description": "Odd-robust logical single-qubit Clifford library C00-C23 (variant 'fast') as programmed in the RBQECOddRobust runs from 2026-10-14 (Clifford RB 110712-110736, QEC sigma scans 110757-110802). Experiment-control input: command angle, phase and pulse type of each pulse and the laser power scale of each gate; durations follow from the calibrated pi times archived with each run.",
+ "gates": {
+  "C00": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "I"
+   }
+  },
+  "C01": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 3.141592653589793,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "X"
+   }
+  },
+  "C02": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 3.141592653589793,
+      "phase_turns": 0.25
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "Y"
+   }
+  },
+  "C03": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 3.141592653589793,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "Z"
+   }
+  },
+  "C04": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.5689291619054868,
+      "phase_turns": 0.7500021311708382
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 3.140891687171084,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0005949639422776076,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.5689291606896123,
+      "phase_turns": 0.0037984910234108494
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 1.5469163130791548,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "X90"
+   }
+  },
+  "C05": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.568929161421095,
+      "phase_turns": 0.2500021311999157
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 3.1408916873806567,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.000594963942317306,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.5689291606640725,
+      "phase_turns": 0.5037984910826416
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 7.830101619895651,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "Xm90"
+   }
+  },
+  "C06": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.5689291614209555,
+      "phase_turns": 0.7500021311999238
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 3.1408916873807056,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0005949639423173152,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.568929160664062,
+      "phase_turns": 0.0037984910826582563
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 4.688508966305756,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "ZX90"
+   }
+  },
+  "C07": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.5689291618909653,
+      "phase_turns": 0.25000213117195136
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 3.1408916871703134,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0005949639422774617,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.5689291606798916,
+      "phase_turns": 0.5037984910261337
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 4.688508966651714,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "X90Z"
+   }
+  },
+  "C08": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.005221603825366309,
+      "phase_turns": 0.28674360798564896
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.01745193632711,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00038215617631624164,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.07037712587815759,
+      "phase_turns": 0.7791340742695753
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.7904202361593682,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003391506578816195,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.026291751190567487,
+      "phase_turns": 0.2595573563818516
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.214674988884192,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00023009001645117326,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 2.7372263516133453,
+      "phase_turns": 0.48992194521221843
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.9723546287789226,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003736136111604398,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.426711265706352,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00027025502426702763,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.23778550722221004,
+      "phase_turns": 0.024367768167456737
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.634569938645064,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00030962868875642385,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.13621039537602314,
+      "phase_turns": 0.2831676340976667
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.6998337745655956,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0005114164721345532,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.13674295767859826,
+      "phase_turns": 0.22287679736878374
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6578634353597996,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003140410633350938,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.24201191798851726,
+      "phase_turns": 0.4593718564831774
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.2873711107223187,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00024386049169989498,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.9784052156749947,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00037475974461275975,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.40073247966889414,
+      "phase_turns": 0.49134832116859545
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": -47.40952749736621,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "C08"
+   }
+  },
+  "C09": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.07948569699396026,
+      "phase_turns": 0.06334745616060312
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.5298842332773415,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00028979858120445345,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.686797642463548,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00031952193043899193,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.41604411781348155,
+      "phase_turns": 0.8268073505777788
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 3.2749308747899732,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0006203543381996171,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.24597686977005276,
+      "phase_turns": 0.8539841464072672
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4924464367866574,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00028270692023401554,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.160689189992036,
+      "phase_turns": 0.09338243764017651
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4348099272409085,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00027178911460623047,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6184077078335386,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00030656715543488273,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.15846643423465817,
+      "phase_turns": 0.08647101357151933
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6465413274186123,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003118963711118327,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.23916998054464997,
+      "phase_turns": 0.3070076657054879
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.807219854339133,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00034233292841384335,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.3382742460376582,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002535028267683743,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.131157185396661,
+      "phase_turns": 0.8220237246189899
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.680515976320155,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003183320247609292,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4126097472466959,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002675838417333777,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.5807599730709092,
+      "phase_turns": 0.0737317518298068
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": -49.159683568351795,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "C09"
+   }
+  },
+  "C10": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.07948577374812181,
+      "phase_turns": 0.5633475124481384
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.5270284502591975,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002892576240203187,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6896521867626686,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003200626529785649,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.41604403982610955,
+      "phase_turns": 0.32680765035013887
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 3.274934565068401,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0006203550372312363,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.24597691969055013,
+      "phase_turns": 0.3539844240359114
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4924446517374919,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002827065821007736,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.16068918511296082,
+      "phase_turns": 0.5933830977502775
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4304341858009977,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002709602390394255,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6227817019044144,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00030739570000601086,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.15846672179143476,
+      "phase_turns": 0.5864713456240178
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6465435648459423,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003118967949368854,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.23917006380705638,
+      "phase_turns": 0.807007826568574
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.8076925765197192,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00034242247389333646,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.3377996286482772,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00025341292228863273,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.1311571769115674,
+      "phase_turns": 0.322023697409857
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.65947482253661,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003143463006252451,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4336507023687148,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002715695282375685,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.5807598774741465,
+      "phase_turns": 0.5737318738490359
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": -42.87649904637449,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "C10"
+   }
+  },
+  "C11": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.17599639061575542,
+      "phase_turns": 0.31310755887646363
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.2278162392866576,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002325793000446964,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.22313736170379825,
+      "phase_turns": 0.5986403461788155
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 0.99537782577305,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00018854961401455983,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.911052618854135,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003620014674996559,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.17315434746101502,
+      "phase_turns": 0.548673436838569
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6687663820086671,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00031610635585923533,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.1947226413537839,
+      "phase_turns": 0.7826799520275882
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 3.093886435525653,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0005860599644865412,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.19629497954369907,
+      "phase_turns": 0.8041845264738645
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6851965529553463,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00031921864378646903,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.17534456427131354,
+      "phase_turns": 0.03874326073206072
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.861177504881363,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0005419790357028956,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.22294745203656557,
+      "phase_turns": 0.9922059393094899
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.2633782711067802,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00023931564397324442,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.1727298739144878,
+      "phase_turns": 0.2736596208476869
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": -50.70390797146759,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "S"
+   }
+  },
+  "C12": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.5807598986160378,
+      "phase_turns": 0.7502748897677453
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.285962704167349,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00024359370404857385,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.8071629909131661,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00034232215704970407,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.131157182677459,
+      "phase_turns": 0.0019830406100021587
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.344591282732751,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002546994325192112,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.800902992375606,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.000341136355761563,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.23916997760456216,
+      "phase_turns": 0.5169989886355922
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6465415341552265,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.000311896410272951,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.15846659505104166,
+      "phase_turns": 0.7375356166210487
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6348105610198949,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00030967426869071905,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4184059584567166,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002686817900280843,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.16068926516379756,
+      "phase_turns": 0.7306236967249375
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4924449955189478,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002827066472216344,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.24597683693655745,
+      "phase_turns": 0.9700223969280349
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 3.2749335537716187,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0006203548456661711,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.41604412378619793,
+      "phase_turns": 0.9971991581573434
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.7576712669946915,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00033294717882523315,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4590095231118638,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00027637312717174374,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.07948572185222058,
+      "phase_turns": 0.7606591374243526
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": -46.01809155021888,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "C12"
+   }
+  },
+  "C13": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.02147447598996,
+      "phase_turns": 0.24255916556880983
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.509630839780437,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00047538724884908806,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.6906381678049901,
+      "phase_turns": 0.7542940294616172
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.8760697068449603,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003553748234398362,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.4482838280177827,
+      "phase_turns": 0.758898421350155
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.9785783652054858,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003747925434920351,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.0633288551473595,
+      "phase_turns": 0.7576233672906372
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.0174519363933636,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00038215617632879177,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.4083657559790228,
+      "phase_turns": 0.2498221813516582
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.5621869360722775,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0004853426963317989,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.16012707500220358,
+      "phase_turns": 0.2213081279295944
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.2336613329760495,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0004231116780653566,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.7521490723397984,
+      "phase_turns": 0.24692006001260403
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.416420007370288,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00045773077105960126,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.5616895512491596,
+      "phase_turns": 0.7629290510962768
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 3.11089895458325,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "C13"
+   }
+  },
+  "C14": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.0214599461062202,
+      "phase_turns": 0.7425784653439658
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.509505947807785,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0004753635911659175,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.6907268420817425,
+      "phase_turns": 0.25429194212319756
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.8762315537121819,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00035540548131019855,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.44834392698810127,
+      "phase_turns": 0.25886558623951805
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.9787935996437884,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00037483331431213354,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.06315944115654053,
+      "phase_turns": 0.2576236296246852
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.017451936391743,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003821561763284848,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.4083960992448437,
+      "phase_turns": 0.7498230898028447
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.5624271636750278,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00048538820148632557,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.16008756290887122,
+      "phase_turns": 0.7214349632804522
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.233898135432589,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0004231565344109795,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.752191319161258,
+      "phase_turns": 0.7469358821142371
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.4161859193486763,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00045768642889627647,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.5613621709759044,
+      "phase_turns": 0.2629045267186636
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 6.252493581370744,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "Ym90"
+   }
+  },
+  "C15": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.5807599177274543,
+      "phase_turns": 0.250274887391727
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.3490346818362053,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002555411241504451,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.7440909310398682,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003303747213762425,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.1311571950598307,
+      "phase_turns": 0.5019829172385998
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.2736159493085581,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00024125491790859792,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.8718770487321714,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00035458062846342373,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.2391702285605189,
+      "phase_turns": 0.016999382080949924
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6465430209808778,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.000311896691915153,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.15846664543832512,
+      "phase_turns": 0.23753554267039498
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.619858831250437,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003068420347350431,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4333573843385334,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002715139664197921,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.1606892522863486,
+      "phase_turns": 0.2306239409700636
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4924454653212347,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002827067362140125,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.24597675779239475,
+      "phase_turns": 0.4700227942906958
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 3.2749330481598373,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0006203547498905735,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.4160441688163919,
+      "phase_turns": 0.49719931576944976
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.7558852674592706,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00033260886555934113,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4607958738490914,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002767115069640978,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.07948576648036021,
+      "phase_turns": 0.26065931971015166
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": -42.876498323282,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "C15"
+   }
+  },
+  "C16": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.580759891411281,
+      "phase_turns": 0.25027489063258734
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.3532361528941115,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.000256336988520486,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.7398896119168064,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00032957888578648536,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.131157133864352,
+      "phase_turns": 0.5019830531038317
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.3430111236505784,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002544001106162003,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.8024835075176213,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003414357451112703,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.2391699283129513,
+      "phase_turns": 0.01699892192660094
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6465408117159424,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003118962734247667,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.15846658507497918,
+      "phase_turns": 0.23753565462537785
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6191001158678247,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00030669831494459335,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.43411741158343,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002716579347099783,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.1606892418037094,
+      "phase_turns": 0.2306235692992021
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4924439087209393,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002827064413547367,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.2459768504060272,
+      "phase_turns": 0.4700223927465098
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 3.2749340362257726,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0006203549370551313,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.41604415949649065,
+      "phase_turns": 0.4971991434112135
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.7589852517378588,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00033319608060878734,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4576960404778239,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00027612432050029643,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.07948570644408239,
+      "phase_turns": 0.26065901083727017
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": -46.01809163972819,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "C16"
+   }
+  },
+  "C17": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.0215141715424039,
+      "phase_turns": 0.7425526249216454
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.509821045450286,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00047542327859046335,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.690720183917447,
+      "phase_turns": 0.2543295005975143
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.8764801568078255,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00035545257299389167,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.4481756799727235,
+      "phase_turns": 0.25894776752366583
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.9779492468622941,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00037467337264282904,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.0632753617132638,
+      "phase_turns": 0.2582692263411562
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.017451936470709,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00038215617634344286,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.4084955919125668,
+      "phase_turns": 0.7498367602007457
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.5620860432777133,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0004853235846970213,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.16002053444563738,
+      "phase_turns": 0.7214092945060738
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.233644112499051,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00042310841607357105,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.7522733599497208,
+      "phase_turns": 0.7469359095918737
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.416567600278851,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0004577587288714194,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.5616757637474669,
+      "phase_turns": 0.26296287967441206
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": -3.172401282579725,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "H"
+   }
+  },
+  "C18": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.0215521735888216,
+      "phase_turns": 0.24259204670895976
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.5097621161997417,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00047541211590715197,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.6908928319592882,
+      "phase_turns": 0.7542820655086719
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.8766153702029804,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00035547818581427597,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.44807095331654045,
+      "phase_turns": 0.7588613661529859
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.977795933902391,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00037464433130931254,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.06325757113227226,
+      "phase_turns": 0.7575036481431549
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.0174519363935466,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003821561763288264,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.408430924840829,
+      "phase_turns": 0.24982841619725626
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.56245021964745,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0004853925688678247,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.16005940045117278,
+      "phase_turns": 0.22151119720886167
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.2332973508504845,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0004230427306892885,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.7523565861292283,
+      "phase_turns": 0.24695229187943726
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.4163902636707437,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0004577251368542541,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.5618021794928414,
+      "phase_turns": 0.7628840047855666
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 6.252439927221791,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "Y90"
+   }
+  },
+  "C19": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.5807599213746069,
+      "phase_turns": 0.750274888016154
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.2769047573960215,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00024187790094016943,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.816221056436142,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003440379826526597,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.131157151857265,
+      "phase_turns": 0.001982964642729432
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.344909150994673,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002547596447688123,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.80058568964219,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00034107625063729537,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.2391700137460329,
+      "phase_turns": 0.5169990172543555
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6465409209761284,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.000311896294121396,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.15846649964993254,
+      "phase_turns": 0.737535783069839
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.618327965954931,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003065520503159591,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4348888215229068,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00027180405916902217,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.16068922140405859,
+      "phase_turns": 0.7306238917016491
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4924455999215043,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002827067617106915,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.24597688318881603,
+      "phase_turns": 0.9700224600848936
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 3.2749325963253413,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0006203546643017472,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.41604415987187227,
+      "phase_turns": 0.9971992572645291
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.75757095078077,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00033292817640934185,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.459110228242521,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002763922032582539,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.0794856346825761,
+      "phase_turns": 0.7606593965574747
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": -49.159683811834995,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "C19"
+   }
+  },
+  "C20": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.17599585965004672,
+      "phase_turns": 0.3169057998384686
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.227818444302023,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00023257971773010718,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.22313793495330386,
+      "phase_turns": 0.6024386984350014
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 0.9886669693329997,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00018727840889152438,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.9177649405444204,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00036327295017796646,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.1731543076734773,
+      "phase_turns": 0.5524719781919081
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.668761793781928,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00031610548673360455,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.19472252398913492,
+      "phase_turns": 0.7864784618522694
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 3.093888632761075,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0005860603806982349,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.1962947264446123,
+      "phase_turns": 0.807982836074937
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6851968122297418,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00031921869289956554,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.17534467514165336,
+      "phase_turns": 0.042541957505221606
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.861179145635095,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0005419793465029504,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.2229475401863282,
+      "phase_turns": 0.9960042309818677
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.26337257071307,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00023931456417519595,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.1727299963669209,
+      "phase_turns": 0.2774576927075608
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": -47.5623153760862,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "S_dagger"
+   }
+  },
+  "C21": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.07948566131360484,
+      "phase_turns": 0.5633481932699387
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.529579595513081,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002897408751441231,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6871005930794547,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003195793169109583,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.4160441945389704,
+      "phase_turns": 0.32680775438575765
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 3.2749350278134783,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0006203551248868013,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.2459769991329583,
+      "phase_turns": 0.3539844772340751
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4924436737355644,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00028270639684259207,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.16068919307377344,
+      "phase_turns": 0.5933833797576453
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4344748262718259,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00027172563804814324,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.61874208885737,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003066304956172183,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.15846659804129204,
+      "phase_turns": 0.5864712350784577
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6465414235046727,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00031189638931295105,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.2391700336294669,
+      "phase_turns": 0.8070079777944428
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.808925504026582,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003426560213961115,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.3365685292596976,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002531797210774746,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.1311572432328783,
+      "phase_turns": 0.3220236843790226
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.7937569768791277,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003397827205602197,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.2993687239876517,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00024613314163412234,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.5807598995412393,
+      "phase_turns": 0.5737319127918348
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": -46.018091946932756,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "C21"
+   }
+  },
+  "C22": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.07948575537483062,
+      "phase_turns": 0.06334750014943442
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.5286118117629068,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002895575525425741,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6880678917308432,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00031976254762258727,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.4160440664881953,
+      "phase_turns": 0.826807581369119
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 3.274935112580828,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0006203551409438709,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.2459769207278858,
+      "phase_turns": 0.8539843358432689
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.49244381672763,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00028270642392888844,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.16068919850347285,
+      "phase_turns": 0.09338304497977357
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4318184023458191,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002712224444939583,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6213986303477679,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.000307133711441058,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.15846678380775173,
+      "phase_turns": 0.08647132431411782
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.646543131917804,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00031189671292939915,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.23917006765499396,
+      "phase_turns": 0.3070077981672392
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.8104061643315084,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003429364957263124,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.3350855455954782,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002528988066445443,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.1311571762998212,
+      "phase_turns": 0.8220237187133905
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6878156654205045,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00031971476961083407,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4053098371852055,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002662010550278712,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 1.580759903626265,
+      "phase_turns": 0.07373185044361798
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": -46.01809155294527,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "C22"
+   }
+  },
+  "C23": {
+   "fast": {
+    "power_scale": 1.0,
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.006408946372712192,
+      "phase_turns": 0.28124766179513155
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.017451936389919,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003821561763281392,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.06807186264486235,
+      "phase_turns": 0.7753613095239965
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.7793398694402827,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0003370517575304882,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.02743464917626961,
+      "phase_turns": 0.2681877730525286
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.2163338048362795,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0002304042379451516,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 2.737382673912916,
+      "phase_turns": 0.49020203205053964
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.9855388914487941,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.000376111042360035,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.4160075934988852,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00026822747933785576,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.23750414221189659,
+      "phase_turns": 0.02422483504191519
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6195382391606274,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00030678130652388093,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.13667447003018351,
+      "phase_turns": 0.2836033762414647
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.715693020812932,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.0005144206125534689,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.13665840652845845,
+      "phase_turns": 0.2177967561333061
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.6363823313269905,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00030997200154858363,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.24073385822813634,
+      "phase_turns": 0.4595777923219311
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.3143034811921277,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00024896216055878863,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.9744484767485173,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 0.00037401023866835687,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.39920275336787026,
+      "phase_turns": 0.4915494968168623
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": -44.27212864070477,
+      "phase_turns": 0.0
+     }
+    ],
+    "name": "C23"
+   }
+  }
+ }
+}

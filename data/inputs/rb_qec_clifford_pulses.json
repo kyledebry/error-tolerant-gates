@@ -1,0 +1,355 @@
+{
+ "description": "Standard logical single-qubit Clifford library of the J=5/2 D5/2 code (variant 'best', in use from 2026-10-12), as used by the logical Clifford RB runs with error correction (RBQECOddRobust, from 2026-10-14): the Pauli action of each Clifford C00-C23, from which the inverting Clifford of each sequence is found (pauli_action lists U X U^dag, U Y U^dag, U Z U^dag on the logical qubit), and the pulse list of the SWAP_INNER recovery map. Those runs play C00-C23 from rb_odd_robust_clifford_pulses.json; the pulse lists of the standard C00-C23 are not used here and not included. Experiment-control input: command angles and phases of each pulse; durations follow from the calibrated pi times of each run.",
+ "schema_version": 1,
+ "units": {
+  "angle_rad": "radians",
+  "phase_turns": "turns",
+  "rf_off_gap_us": "microseconds"
+ },
+ "conventions": {
+  "basis_m": [
+   -2.5,
+   -1.5,
+   -0.5,
+   0.5,
+   1.5,
+   2.5
+  ],
+  "logical_pairs": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "rf_unitary": "exp(-i*angle_rad*(cos(2*pi*phase_turns)*Jx + sin(2*pi*phase_turns)*Jy))",
+  "jz2_unitary": "exp(+i*angle_rad*Jz^2/2)",
+  "virtual_z": "Accumulate angle_rad/(2*pi) in the frame; subtract accumulated frame from later RF phase_turns.",
+  "operation_order": "chronological; execute pulse_operations from first to last",
+  "pulse_type_codes": {
+   "RF": 0,
+   "JZ2": 1,
+   "VIRTUAL_Z": 2
+  },
+  "rf_off_gap_us": 4.0,
+  "laser_time_counts_toward_rf_gap": true,
+  "independent_manifold_global_phases_allowed": true,
+  "command_angles_ready_to_use": true,
+  "notes": [
+   "JZ2 angle_rad is the angle of jz2_unitary as written, with no further sign change or factor of two.",
+   "RF angles are nonnegative; frame updates between pulses are absorbed into the RF phases, with one final virtual Z per gate.",
+   "Pulse durations follow from the calibrated pi times of each run; they are not stored here."
+  ]
+ },
+ "gates": {
+  "C00": {
+   "best": {
+    "pauli_action": [
+     "+X",
+     "+Y",
+     "+Z"
+    ]
+   }
+  },
+  "C01": {
+   "best": {
+    "pauli_action": [
+     "+X",
+     "-Y",
+     "-Z"
+    ]
+   }
+  },
+  "C02": {
+   "best": {
+    "pauli_action": [
+     "-X",
+     "+Y",
+     "-Z"
+    ]
+   }
+  },
+  "C03": {
+   "best": {
+    "pauli_action": [
+     "-X",
+     "-Y",
+     "+Z"
+    ]
+   }
+  },
+  "C04": {
+   "best": {
+    "pauli_action": [
+     "+X",
+     "+Z",
+     "-Y"
+    ]
+   }
+  },
+  "C05": {
+   "best": {
+    "pauli_action": [
+     "+X",
+     "-Z",
+     "+Y"
+    ]
+   }
+  },
+  "C06": {
+   "best": {
+    "pauli_action": [
+     "-X",
+     "+Z",
+     "+Y"
+    ]
+   }
+  },
+  "C07": {
+   "best": {
+    "pauli_action": [
+     "-X",
+     "-Z",
+     "-Y"
+    ]
+   }
+  },
+  "C08": {
+   "best": {
+    "pauli_action": [
+     "-Y",
+     "-X",
+     "-Z"
+    ]
+   }
+  },
+  "C09": {
+   "best": {
+    "pauli_action": [
+     "+Z",
+     "-X",
+     "-Y"
+    ]
+   }
+  },
+  "C10": {
+   "best": {
+    "pauli_action": [
+     "-Z",
+     "-X",
+     "+Y"
+    ]
+   }
+  },
+  "C11": {
+   "best": {
+    "pauli_action": [
+     "+Y",
+     "-X",
+     "+Z"
+    ]
+   }
+  },
+  "C12": {
+   "best": {
+    "pauli_action": [
+     "-Y",
+     "+Z",
+     "-X"
+    ]
+   }
+  },
+  "C13": {
+   "best": {
+    "pauli_action": [
+     "-Z",
+     "-Y",
+     "-X"
+    ]
+   }
+  },
+  "C14": {
+   "best": {
+    "pauli_action": [
+     "+Z",
+     "+Y",
+     "-X"
+    ]
+   }
+  },
+  "C15": {
+   "best": {
+    "pauli_action": [
+     "+Y",
+     "-Z",
+     "-X"
+    ]
+   }
+  },
+  "C16": {
+   "best": {
+    "pauli_action": [
+     "-Y",
+     "-Z",
+     "+X"
+    ]
+   }
+  },
+  "C17": {
+   "best": {
+    "pauli_action": [
+     "+Z",
+     "-Y",
+     "+X"
+    ]
+   }
+  },
+  "C18": {
+   "best": {
+    "pauli_action": [
+     "-Z",
+     "+Y",
+     "+X"
+    ]
+   }
+  },
+  "C19": {
+   "best": {
+    "pauli_action": [
+     "+Y",
+     "+Z",
+     "+X"
+    ]
+   }
+  },
+  "C20": {
+   "best": {
+    "pauli_action": [
+     "-Y",
+     "+X",
+     "+Z"
+    ]
+   }
+  },
+  "C21": {
+   "best": {
+    "pauli_action": [
+     "-Z",
+     "+X",
+     "-Y"
+    ]
+   }
+  },
+  "C22": {
+   "best": {
+    "pauli_action": [
+     "+Z",
+     "+X",
+     "+Y"
+    ]
+   }
+  },
+  "C23": {
+   "best": {
+    "pauli_action": [
+     "+Y",
+     "+X",
+     "-Z"
+    ]
+   }
+  },
+  "SWAP_INNER": {
+   "best": {
+    "pulse_operations": [
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.10991437751206304,
+      "phase_turns": 0.5000000693612092
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.4759938430551847,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.21176331874296342,
+      "phase_turns": 1.3002302877400128e-07
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.637187330212879,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.2708596731123802,
+      "phase_turns": 0.5000001808032268
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.5622644033901953,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.21039039255314163,
+      "phase_turns": 0.9999998161396297
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.5383880297785772,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.13320830865405744,
+      "phase_turns": 0.9999996407397037
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.9171318495998266,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.13342370255079483,
+      "phase_turns": 0.4999995689105589
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 1.3489930099698935,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.1903713453804988,
+      "phase_turns": 0.49999996635327526
+     },
+     {
+      "pulse_type": "JZ2",
+      "angle_rad": 2.457080383299357,
+      "phase_turns": 0.0
+     },
+     {
+      "pulse_type": "RF",
+      "angle_rad": 0.14863340436934364,
+      "phase_turns": 5.512133854799991e-08
+     },
+     {
+      "pulse_type": "VIRTUAL_Z",
+      "angle_rad": 12.566370584827242,
+      "phase_turns": 0.0
+     }
+    ]
+   }
+  }
+ }
+}

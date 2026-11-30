@@ -1,0 +1,875 @@
+{
+  "components": [
+    {
+      "key": "raman_intensity",
+      "label": "Raman intensity noise",
+      "group": "code_detected",
+      "raw": {
+        "value": 0.02812777169458569,
+        "low": 0.02708352380629023,
+        "high": 0.029188470549194902,
+        "kind": "calibrated_model"
+      },
+      "detected": {
+        "value": 1.1316742842396411e-09,
+        "low": 9.329018587151383e-10,
+        "high": 1.3672670800429087e-09,
+        "kind": "calibrated_model"
+      },
+      "basis": "Shot-to-shot fractional spread of each beam's Rabi rate from the one-ion single-beam Jz^2 Rabi decay to 150 pi: 0.210 +- 0.004 % and 0.223 +- 0.004 % (errors scaled by sqrt(chi2/dof); the fits are poor, chi2/dof about 5). Independent Gaussian fluctuations of the two beams, common to both ions; joint local Jz^2 and geometric-force error at the mean beam areas 22.15 and 24.78 rad. A non-Gaussian tail is not included.",
+      "source": "One-ion RamanRabiND scans, RIDs 146191-146212 (18-19 November); exposure-weighted beam areas of the 69 SSB blocks"
+    },
+    {
+      "key": "raman_illumination",
+      "label": "Unequal illumination",
+      "group": "code_detected",
+      "raw": {
+        "value": 0.011157840526977035,
+        "low": 0.00025422030248147594,
+        "high": 0.02516300936153312,
+        "kind": "calibrated_model"
+      },
+      "detected": {
+        "value": 7.73256719714356e-20,
+        "low": 1.9110695712093988e-27,
+        "high": 3.492538299339754e-19,
+        "kind": "calibrated_model"
+      },
+      "basis": "Static fractional half-difference of the two ions' Rabi rates in each beam, from the two-ion decay with the one-ion width held: 0.125 +- 0.009 % and 0.141 +- 0.010 % (Raman1 from two of four subsets). The sign between the beams is unknown: the range runs from opposite ions brighter (lower end) to the same ion brighter in both beams (upper end), the value is their mean. Light shift and force at the mean beam areas 22.15 and 24.78 rad.",
+      "source": "Two-ion RamanRabiND scans RIDs 146168-146183 (18 November) with the one-ion scans; exposure-weighted beam areas of the 69 SSB blocks"
+    },
+    {
+      "key": "d52_returns",
+      "label": "Scattering returns\nto $D_{5/2}$",
+      "group": "undetectable",
+      "raw": {
+        "value": 9.853994062283909e-05,
+        "low": 9.603519161468215e-05,
+        "high": 0.00010104468963099602,
+        "kind": "calibrated_model"
+      },
+      "detected": {
+        "value": 1.522446012948146e-05,
+        "low": 1.4837475408686885e-05,
+        "high": 1.5611444850276034e-05,
+        "kind": "calibrated_model"
+      },
+      "basis": "Clebsch-Gordan return channel of Raman scattering during the gate (returns during each loop, echo and compensation), at the measured loss 2.056e-3 per gate: one gate on the twelve input states and one ideal check. Raw: full raw error minus the orthogonal loss (0.0479 of the loss); detected: wrong among accepted (0.00740 of the loss). Range from the loss.",
+      "source": "Six-sublevel scattering scans of 13 November (RIDs 136521-136571) and 18 November (RIDs 145871-145976); beam areas of the 69 SSB blocks"
+    },
+    {
+      "key": "scattering_loss",
+      "label": "Raman loss to\nother manifolds",
+      "group": "code_detected",
+      "raw": {
+        "value": 0.0020564019080936153,
+        "low": 0.0020041310156299792,
+        "high": 0.0021086728005572514,
+        "kind": "calibrated_model"
+      },
+      "detected": {
+        "value": 0.0,
+        "low": null,
+        "high": null,
+        "kind": "calibrated_model"
+      },
+      "basis": "Bright loss out of D5/2 per gate for two ions in the binomial code: 2/3 (a_0 + a_1) kappa / (chi_0 + chi_1), where 2/3 is two ions times the code average of 1/4 + m^2/15, a_b the exposure-weighted beam areas (22.15 and 24.78 rad, compensation included) and kappa / (chi_0 + chi_1) = 6.572 +- 0.167 x 1e-5 per rad the measured scattering constant over the beams' summed Jz^2 coupling, natural decay subtracted.",
+      "source": "Six-sublevel scattering scans of 13 November (RIDs 136521-136571, m = -5/2 scan cut at its ion loss) and 18 November (RIDs 145871-145976), each normalised by its own beam pi times, combined by inverse variance; beam areas of the 69 SSB blocks"
+    },
+    {
+      "key": "line_field",
+      "label": "60 Hz magnetic field",
+      "group": "undetectable",
+      "raw": {
+        "value": 6.76557368203084e-05,
+        "low": 6.433910640513933e-05,
+        "high": 7.097236723547746e-05,
+        "kind": "sequence_model",
+        "uncorrected": 6.940925367660273e-05
+      },
+      "detected": {
+        "value": 1.061440805442747e-06,
+        "low": 3.655503557491773e-08,
+        "high": 2.0863265753105767e-06,
+        "kind": "sequence_model",
+        "uncorrected": 2.5963367665428767e-06
+      },
+      "basis": "Field-check residuals before each block and the block's own 60 Hz feed-forward table, including table updates. Time-resolved replay of the block programs with four-pulse deferred checks (frame error between pulses and in-pulse detuning, RF phase feed-forward on every pulse), phase-averaged quadratic response. The noise of each check is removed from the squared residual (it adds 2 sigma^2 where the table was left alone and is imprinted by a table update); uncertainty: one standard deviation over 2000 draws of the check noise, common to the blocks that share a check.",
+      "source": "Feed-forward-on FF60RamseyCheck field checks during the data set (19 used), 60 Hz feed-forward table of each of the 69 blocks"
+    },
+    {
+      "key": "line_harmonics",
+      "label": "Line harmonics\n(120, 180 Hz)",
+      "group": "undetectable",
+      "raw": {
+        "value": 1.826597840830747e-06,
+        "low": 6.134228166033406e-07,
+        "high": 3.0397728650581533e-06,
+        "kind": "calibrated_model"
+      },
+      "detected": {
+        "value": 1.555005778249993e-06,
+        "low": 5.153674374120365e-07,
+        "high": 2.5946441190879493e-06,
+        "kind": "calibrated_model"
+      },
+      "basis": "The blocks fed forward 60 and 180 Hz. Residual 120 and 180 Hz components of the mains-cycle field checks before and after each block run with its 180 Hz table: rms 0.13 Hz (120 Hz, not fed forward) and 1.04 Hz (180 Hz) after the fit-noise correction and the 2 ms Ramsey window gain, exposure-weighted; times the replay response per Hz^2.",
+      "source": "Mains-cycle FF60RamseyCheck field checks during the data set; 180 Hz table of each block"
+    },
+    {
+      "key": "ion_splitting",
+      "label": "Ion\u2013ion Zeeman\nsplitting",
+      "group": "undetectable",
+      "raw": {
+        "value": 2.778664535332059e-06,
+        "low": 2.206087372904059e-06,
+        "high": 3.4172260459480683e-06,
+        "kind": "calibrated_model"
+      },
+      "detected": {
+        "value": 1.7564690858267694e-06,
+        "low": 1.3945268465558276e-06,
+        "high": 2.16012233701915e-06,
+        "kind": "calibrated_model"
+      },
+      "basis": "Static splitting 2.92(32) Hz of the two ions' RF line on every RF pulse of the block programs (four-pulse deferred checks, the blocks' RF pi time), minus the ideal programs; range from the splitting's 68 % interval.",
+      "source": "S1/2 Ramsey phase scans RIDs 138772/138773 (15 November), scaled to the D5/2 line"
+    },
+    {
+      "key": "rf_over_rotation",
+      "label": "RF over-rotation",
+      "group": "undetectable",
+      "raw": {
+        "value": 8.858668256744517e-06,
+        "low": 3.2307365917030006e-06,
+        "high": 1.4486599921786033e-05,
+        "kind": "calibrated_model"
+      },
+      "detected": {
+        "value": 7.574813973902989e-08,
+        "low": 2.9539790154626206e-08,
+        "high": 1.2195648932343359e-07,
+        "kind": "calibrated_model"
+      },
+      "basis": "Finite-RF replay of the block programs as a function of |e| at the residual over-rotation of the pulse-train-calibrated RF pi time: Gaussian with the rms 0.036 % of the 10 pulse-train readings taken during the data set. Ion splitting subtracted. Uncertainty: one standard deviation over 4000 bootstrap draws of that rms.",
+      "source": "RF pulse-train run pairs (RFSpectroscopy, 21-25 November, RIDs 150425-155365)"
+    },
+    {
+      "key": "rf_offset",
+      "label": "RF common offset",
+      "group": "undetectable",
+      "raw": {
+        "value": 1.7313658371862656e-06,
+        "low": 1.0805450528746534e-06,
+        "high": 2.382186621497878e-06,
+        "kind": "calibrated_model"
+      },
+      "detected": {
+        "value": 1.2580066565917883e-06,
+        "low": 7.817973801156805e-07,
+        "high": 1.7342159330678962e-06,
+        "kind": "calibrated_model"
+      },
+      "basis": "a d^2 + b(e) d with a and b from the replay at +-2 Hz, at the residual over-rotation; offset of the carrier from the applied RF over 59 blocks: mean +0.23 +- 0.15 Hz, mean square 0.95 +- 0.37 Hz^2 (Ramsey noise 0.5 Hz^2 removed). Uncertainty: 4000 joint draws.",
+      "source": "D5/2 Ramsey carrier before and after each block and the block's servo record (RFSpectroscopy and GateHistoricalFixedSSB runs, 20-26 November)"
+    },
+    {
+      "key": "transverse_field",
+      "label": "Transverse field\nnoise (spin flips)",
+      "group": "undetectable",
+      "raw": {
+        "value": 9.665670829797749e-06,
+        "low": 5.608084755062849e-06,
+        "high": 1.372325690453265e-05,
+        "kind": "calibrated_model"
+      },
+      "detected": {
+        "value": 1.646756055886447e-06,
+        "low": 9.453813100318553e-07,
+        "high": 2.348130801741039e-06,
+        "kind": "calibrated_model"
+      },
+      "basis": "Common spin-flip rate, separate readout floors for the three interleaved three-round measurements (A, B, C); no heating correction. The inconsistent first single-round measurement is excluded. gamma = 0.0134676 +/- 0.0056536 /s per ion; chi2 = 10.73 for 5 degrees of freedom, statistical error scaled by sqrt(chi2/dof). Raw: 2 ions x 0.3588 ms x gamma (mean inserted-gate duration). Detected: 17.0 % of 2 gamma T remains undetected (gate-channel model with noise during the two 117.55 us loops, the 110.2 us echo gap and the 13.57 us compensation, common field); 12.8 % for independent noise per ion sets the other end, combined with the rate uncertainty in quadrature. Assumes white noise near the Zeeman frequency.",
+      "source": "Joint fit of three three-round SpinFlipT1 measurements (17-18 November), RIDs 142420-145583 (twelve runs); gate timing of the 69 SSB blocks"
+    },
+    {
+      "key": "motion_thermal",
+      "label": "COM thermal and\nbeyond Lamb\u2013Dicke",
+      "raw": {
+        "value": 0.0004319970707343801,
+        "low": 0.00041442027685223426,
+        "high": 0.0004501761869891707,
+        "kind": "isolated_channel_model"
+      },
+      "detected": {
+        "value": 1.3579235513816457e-09,
+        "low": 1.3112093633083077e-09,
+        "high": 1.4056069641554814e-09,
+        "kind": "isolated_channel_model"
+      },
+      "basis": "Exact all-orders, two-loop propagation at n-bar 0.0410 +/- 0.0102. The range propagates COM thermometry at fixed gate settings.",
+      "source": "Exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration; COM thermometry RID 142379",
+      "group": "code_detected"
+    },
+    {
+      "key": "motion_heating",
+      "label": "COM motional heating",
+      "raw": {
+        "value": 0.003374838816641801,
+        "low": 0.0032169117913891654,
+        "high": 0.003532693269623799,
+        "kind": "isolated_channel_model"
+      },
+      "detected": {
+        "value": 7.993605777301127e-15,
+        "low": 6.217248937900877e-15,
+        "high": 1.0103029524088925e-14,
+        "kind": "isolated_channel_model"
+      },
+      "basis": "First-order linear-force channel at 23.5 +/- 1.1 quanta/s.",
+      "source": "Exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration; thermometry RIDs 142379/142378",
+      "group": "code_detected"
+    },
+    {
+      "key": "motion_vibration",
+      "label": "Beam-path vibration",
+      "raw": {
+        "value": 0.0013429215463259159,
+        "low": 0.0012059265455523643,
+        "high": 0.0014799165470994675,
+        "kind": "isolated_channel_model"
+      },
+      "detected": {
+        "value": 5.262685288357791e-11,
+        "low": 2.595232449780911e-11,
+        "high": 7.930138126934671e-11,
+        "kind": "isolated_channel_model"
+      },
+      "basis": "Mean over 200 propagated windows from 6 interferometer records. SEM conditional on those records; the detected SEM retains the covariance of wrong and accepted probabilities.",
+      "source": "Interferometer records propagated at the exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration",
+      "group": "code_detected"
+    },
+    {
+      "key": "motion_mode_drift",
+      "label": "Mode-frequency drift",
+      "raw": {
+        "value": 0.0003022595440912261,
+        "low": 0.00029285931017292784,
+        "high": 0.00031180800952605687,
+        "kind": "isolated_channel_model"
+      },
+      "detected": {
+        "value": 2.330708943565543e-13,
+        "low": 2.118580375927185e-13,
+        "high": 2.560319209336884e-13,
+        "kind": "isolated_channel_model"
+      },
+      "basis": "Gaussian COM offsets of 28.10 +/- 0.44 Hz rms: exposure-weighted precision of the latest motional-frequency scan before each of the 69 SSB blocks (42 distinct scans, all standard 11-point scans). Uncertainty: sampling of the matched scans.",
+      "source": "MotionalCatContrastVsPulseTime scans RIDs 147756-155538; exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration",
+      "group": "code_detected"
+    },
+    {
+      "key": "spin_dephasing",
+      "label": "Spin dephasing",
+      "group": "code_detected",
+      "raw": {
+        "value": 0.000942270355147501,
+        "low": 0.0008393113873582659,
+        "high": 0.0010452091650453592,
+        "kind": "calibrated_model"
+      },
+      "detected": {
+        "value": 1.408439158638682e-17,
+        "low": 7.894473229613154e-18,
+        "high": 2.3660795991497526e-17,
+        "kind": "calibrated_model"
+      },
+      "basis": "White-noise spin-echo dephasing rate 0.526 +- 0.057 /s (inverse-variance mean of 0.501 +- 0.064 /s and 0.631 +- 0.132 /s), independent on the two ions, over the mean inserted-gate duration 358.8 us.",
+      "source": "Spin-echo calibrations RID 123873 (4 November) and RID 145979 (18 November); gate durations of the 69 SSB blocks"
+    },
+    {
+      "key": "d52_decay",
+      "label": "$D_{5/2}$ decay",
+      "group": "code_detected",
+      "raw": {
+        "value": 0.0006195838362483588,
+        "low": 0.0005909040751567445,
+        "high": 0.0006511895777595382,
+        "kind": "calibrated_model"
+      },
+      "detected": {
+        "value": 0.0,
+        "low": null,
+        "high": null,
+        "kind": "calibrated_model"
+      },
+      "basis": "Natural decay of either ion out of D5/2 during the mean inserted-gate duration 358.8 us, 1 - exp(-2 T / tau); preparation, checks and readout do not depend on the number of inserted gates and are not charged per gate.",
+      "source": "D5/2 lifetime 1.158(56) s (RID 106701); gate durations of the 69 SSB blocks"
+    },
+    {
+      "key": "spectator_modes",
+      "label": "Spectator modes",
+      "raw": {
+        "value": 4.1339516873223704e-07,
+        "low": 3.3189531019246353e-10,
+        "high": 3.4559792284390947e-06,
+        "kind": "calibrated_model"
+      },
+      "detected": {
+        "value": 2.5674172631643587e-22,
+        "low": 3.49154159839572e-31,
+        "high": 1.1880172640043441e-20,
+        "kind": "calibrated_model"
+      },
+      "basis": "Latest both-mode-cooled stretch thermometry, propagated with one mean-phase calibration held fixed for uncertainty excursions. Driven COM temperature remains in the COM thermal row.",
+      "source": "RID 142495",
+      "group": "code_detected"
+    },
+    {
+      "key": "missed_flags",
+      "label": "Missed erasure flags",
+      "group": "undetectable",
+      "raw": null,
+      "detected": {
+        "value": 7.756949083940037e-10,
+        "low": 4.5793615495538793e-10,
+        "high": 1.866293140276431e-09,
+        "kind": "calibrated_model"
+      },
+      "basis": "Two attempts per deshelving stage, failures matched to the blocks; the replay follows the repeated deshelving maps of every check, one final four-line stage and one final double fluorescence event; a leaked branch is propagated through the following checks. Single-ion detection miss 1.76e-04 +- 4.7e-05 measured on two bright ions, squared once at final readout; missed bright events assumed 50 % wrong. The Rabi residual includes preparation and readout, so it is a conservative transfer estimate. No separate raw value: the leakage is allocated to its generating rows (total raw leakage 4.852e-02).",
+      "source": "Deshelving Rabi scans of the four lines matched to the 69 SSB blocks; per-block pi times; detection histograms RIDs 145985, 145988, 145991, 145994 (18 November)"
+    }
+  ],
+  "groups": [
+    {
+      "key": "undetectable",
+      "title": "Undetected errors"
+    },
+    {
+      "key": "code_detected",
+      "title": "Detectable errors"
+    }
+  ],
+  "benchmark": {
+    "key": "benchmark",
+    "label": "Measured SSB",
+    "raw": {
+      "value": 0.06316204239971032,
+      "low": 0.062054228150160325,
+      "high": 0.06425874217991112,
+      "kind": "measurement"
+    },
+    "detected": {
+      "value": 1.866018085654805e-05,
+      "low": 5.6941705157926055e-06,
+      "high": 3.16261911973035e-05,
+      "kind": "measurement"
+    },
+    "basis": "69 SSB blocks through RID 155626; two-offset estimator, observed-information 1 sigma",
+    "source": "ssb"
+  },
+  "prediction": {
+    "key": "prediction",
+    "label": "Combined estimate",
+    "raw": {
+      "value": 0.048547355338757286,
+      "low": 0.0375911708516291,
+      "high": 0.06259472554983553,
+      "kind": "sum"
+    },
+    "detected": {
+      "value": 2.25812048118938e-05,
+      "low": 2.0811223104704302e-05,
+      "high": 2.436018488793007e-05,
+      "kind": "sum"
+    },
+    "basis": "First-order sum of distinct isolated allocations. Uncertainty from calibration inputs and window sampling, rows added in quadrature (scattering loss and returns share one input and add linearly); model completeness is not included"
+  },
+  "pool": {
+    "name": "ssb",
+    "blocks": 69,
+    "first_rid": 147781,
+    "last_rid": 155626
+  },
+  "calibration_inputs": {
+    "field": {
+      "detected": {
+        "value": 1.061440805442747e-06,
+        "low": 3.655503557491773e-08,
+        "high": 2.0863265753105767e-06,
+        "kind": "sequence_model",
+        "uncorrected": 2.5963367665428767e-06
+      },
+      "raw": {
+        "value": 6.76557368203084e-05,
+        "low": 6.433910640513933e-05,
+        "high": 7.097236723547746e-05,
+        "kind": "sequence_model",
+        "uncorrected": 6.940925367660273e-05
+      },
+      "rms_amplitude_hz": 1.0650491591365518,
+      "rids": [
+        147735,
+        147736,
+        147737,
+        147738,
+        147739,
+        147740,
+        147983,
+        147984,
+        147985,
+        147986,
+        147987,
+        147988,
+        147990,
+        147991,
+        147992,
+        147993,
+        147994,
+        147995,
+        147997,
+        147998,
+        147999,
+        148000,
+        148001,
+        148002,
+        148004,
+        148005,
+        148006,
+        148007,
+        148008,
+        148009,
+        148394,
+        148395,
+        148396,
+        148397,
+        148398,
+        148399,
+        150105,
+        150106,
+        150107,
+        150108,
+        150109,
+        150110,
+        150584,
+        150585,
+        150586,
+        150587,
+        150588,
+        150589,
+        151249,
+        151250,
+        151251,
+        151252,
+        151253,
+        151254,
+        151446,
+        151447,
+        151448,
+        151449,
+        151450,
+        151451,
+        151453,
+        151454,
+        151455,
+        151456,
+        151457,
+        151458,
+        151460,
+        151461,
+        151462,
+        151463,
+        151464,
+        151465,
+        151467,
+        151468,
+        151469,
+        151470,
+        151471,
+        151472,
+        151611,
+        151612,
+        151613,
+        151614,
+        151615,
+        151616,
+        151906,
+        151907,
+        151908,
+        151909,
+        151910,
+        151911,
+        151913,
+        151914,
+        151915,
+        151916,
+        151917,
+        151918,
+        151920,
+        151921,
+        151922,
+        151923,
+        151924,
+        151925,
+        151927,
+        151928,
+        151929,
+        151930,
+        151931,
+        151932,
+        151938,
+        151939,
+        151940,
+        151941,
+        151942,
+        151943,
+        152253,
+        152254,
+        152255,
+        152256,
+        152257,
+        152258,
+        152332,
+        152333,
+        152334,
+        152335,
+        152336,
+        152337,
+        152339,
+        152340,
+        152341,
+        152342,
+        152343,
+        152344,
+        152346,
+        152347,
+        152348,
+        152349,
+        152350,
+        152351,
+        152353,
+        152354,
+        152355,
+        152356,
+        152357,
+        152358,
+        152654,
+        152655,
+        152656,
+        152657,
+        152658,
+        152659,
+        153581,
+        153582,
+        153583,
+        153584,
+        153585,
+        153586,
+        153903,
+        153904,
+        153905,
+        153906,
+        153907,
+        153908,
+        154311,
+        154312,
+        154313,
+        154314,
+        154315,
+        154316,
+        154318,
+        154319,
+        154320,
+        154321,
+        154322,
+        154323,
+        154325,
+        154326,
+        154327,
+        154328,
+        154329,
+        154330,
+        154332,
+        154333,
+        154334,
+        154335,
+        154336,
+        154337,
+        154363,
+        154364,
+        154365,
+        154366,
+        154367,
+        154368,
+        154992,
+        154993,
+        154994,
+        154995,
+        154996,
+        154997,
+        155330,
+        155331,
+        155332,
+        155333,
+        155334,
+        155335,
+        155498,
+        155499,
+        155500,
+        155501,
+        155502,
+        155503,
+        155505,
+        155506,
+        155507,
+        155508,
+        155509,
+        155510,
+        155512,
+        155513,
+        155514,
+        155515,
+        155516,
+        155517,
+        155519,
+        155520,
+        155521,
+        155522,
+        155523,
+        155524
+      ],
+      "latest_check": {
+        "rids": [
+          155498,
+          155499,
+          155500,
+          155501,
+          155502,
+          155503,
+          155505,
+          155506,
+          155507,
+          155508,
+          155509,
+          155510,
+          155512,
+          155513,
+          155514,
+          155515,
+          155516,
+          155517,
+          155519,
+          155520,
+          155521,
+          155522,
+          155523,
+          155524
+        ],
+        "utc": "2026-11-26T00:24:00.666984+00:00",
+        "mode": 1,
+        "ff_table": {
+          "amplitude_hz": 10.4424803902355,
+          "phase_rad": 2.0240314177444176
+        },
+        "ff180_table": {
+          "amplitude_hz": 2.3641765277426043,
+          "phase_rad": 1.4914250812846057
+        },
+        "harmonics": {
+          "60": {
+            "amplitude_hz": 0.7270347656417268,
+            "amplitude_err_hz": 0.49229190579486753,
+            "phase_rad": -2.4741388802516453
+          },
+          "120": {
+            "amplitude_hz": 0.3801216986223387,
+            "amplitude_err_hz": 0.4922493579030231,
+            "phase_rad": 3.0349124563527194
+          },
+          "180": {
+            "amplitude_hz": 0.7231052333074351,
+            "amplitude_err_hz": 0.4921761411088924,
+            "phase_rad": -1.3216860447566203
+          }
+        },
+        "amplitude_hz": 0.7270347656417268,
+        "amplitude_err_hz": 0.49229190579486753,
+        "phase_rad": -2.4741388802516453,
+        "chi2": 5.954664281728548,
+        "dof": 17,
+        "points": [
+          {
+            "rid": 155498,
+            "time_s": 0.007577791,
+            "centre_hz": -0.6729457762311797,
+            "centre_err_hz": 1.702501758466607
+          },
+          {
+            "rid": 155499,
+            "time_s": 0.015911125,
+            "centre_hz": 0.33980305315299797,
+            "centre_err_hz": 1.708869534618666
+          },
+          {
+            "rid": 155500,
+            "time_s": 0.008272234,
+            "centre_hz": 1.2408465262875494,
+            "centre_err_hz": 1.7068380469144468
+          },
+          {
+            "rid": 155501,
+            "time_s": 0.009661128000000001,
+            "centre_hz": 1.1690095104830158,
+            "centre_err_hz": 1.7038445703658758
+          },
+          {
+            "rid": 155502,
+            "time_s": 0.018688901,
+            "centre_hz": -0.3125294419345038,
+            "centre_err_hz": 1.7039204413080327
+          },
+          {
+            "rid": 155503,
+            "time_s": 0.016605573000000002,
+            "centre_hz": -1.698737507874017,
+            "centre_err_hz": 1.7015102230640626
+          },
+          {
+            "rid": 155505,
+            "time_s": 0.006188905000000001,
+            "centre_hz": -0.26789342905079516,
+            "centre_err_hz": 1.6995637001915054
+          },
+          {
+            "rid": 155506,
+            "time_s": 0.013827797,
+            "centre_hz": 1.4708559965477928,
+            "centre_err_hz": 1.7064060281785667
+          },
+          {
+            "rid": 155507,
+            "time_s": 0.014522234000000002,
+            "centre_hz": -0.5025542053627713,
+            "centre_err_hz": 1.7096101920930866
+          },
+          {
+            "rid": 155508,
+            "time_s": 0.013133345000000001,
+            "centre_hz": 2.282012460569826,
+            "centre_err_hz": 1.7035115906459446
+          },
+          {
+            "rid": 155509,
+            "time_s": 0.015216679,
+            "centre_hz": -0.7912973160769535,
+            "centre_err_hz": 1.7025339405783533
+          },
+          {
+            "rid": 155510,
+            "time_s": 0.011050019000000001,
+            "centre_hz": -1.951725615077106,
+            "centre_err_hz": 1.7056806071308792
+          },
+          {
+            "rid": 155512,
+            "time_s": 0.010355572,
+            "centre_hz": -0.3297991170522729,
+            "centre_err_hz": 1.7067434882294716
+          },
+          {
+            "rid": 155513,
+            "time_s": 0.004800015,
+            "centre_hz": -1.8263099322096625,
+            "centre_err_hz": 1.7021207993337184
+          },
+          {
+            "rid": 155514,
+            "time_s": 0.012438906999999999,
+            "centre_hz": 0.7966555419835192,
+            "centre_err_hz": 1.707183832905254
+          },
+          {
+            "rid": 155515,
+            "time_s": 0.008966682,
+            "centre_hz": 0.9651331711716696,
+            "centre_err_hz": 1.7032698605029837
+          },
+          {
+            "rid": 155516,
+            "time_s": 0.005494462,
+            "centre_hz": -0.7818925389166589,
+            "centre_err_hz": 1.704094878846311
+          },
+          {
+            "rid": 155517,
+            "time_s": 0.017994461000000003,
+            "centre_hz": -0.8174827562529351,
+            "centre_err_hz": 1.6998519778729748
+          },
+          {
+            "rid": 155519,
+            "time_s": 0.011744457,
+            "centre_hz": -0.4981540877383148,
+            "centre_err_hz": 1.7033735396157246
+          },
+          {
+            "rid": 155520,
+            "time_s": 0.004105571000000001,
+            "centre_hz": 0.17142094033081634,
+            "centre_err_hz": 1.7112225868195612
+          },
+          {
+            "rid": 155521,
+            "time_s": 0.017300013000000003,
+            "centre_hz": -0.8767562154961476,
+            "centre_err_hz": 1.7063076343540804
+          },
+          {
+            "rid": 155522,
+            "time_s": 0.003411124,
+            "centre_hz": -0.18639321671096698,
+            "centre_err_hz": 1.7078359767841689
+          },
+          {
+            "rid": 155523,
+            "time_s": 0.006883352000000001,
+            "centre_hz": 1.2688118379418019,
+            "centre_err_hz": 1.7029394535189224
+          },
+          {
+            "rid": 155524,
+            "time_s": 0.019383346000000003,
+            "centre_hz": -2.175230863137193,
+            "centre_err_hz": 1.7059326243478319
+          }
+        ]
+      },
+      "checks_used": 19,
+      "residual_after_table_updates_rms_hz": 1.0045788694121283,
+      "residual_noise_corrected_rms_hz": 0.0,
+      "table_update_fraction": 0.11787041307773669
+    },
+    "raw_ssb": {
+      "error": 0.06316204239971032,
+      "low": 0.062054228150160325,
+      "high": 0.06425874217991112,
+      "fidelity": 0.9368379576002897,
+      "fidelity_low": 0.9357412578200889,
+      "fidelity_high": 0.9379457718498396,
+      "model": "P(correct and accepted | n_added) = A F_raw^n_added",
+      "interval": "68.27% percentile interval from 1000 block bootstrap replicates"
+    },
+    "train_calibrated_exposure_fraction": 1.0
+  },
+  "calibration_scope": "Settings of the 69 SSB blocks (20-26 Nov); field, RF-train, RF-carrier and motional-frequency checks taken during the data set; scattering (13 and 18 Nov), D5/2 lifetime, spin echo (4 and 18 Nov), Raman Rabi widths (18-19 Nov), spin flips (17-18 Nov), Zeeman splitting (15 Nov), detection miss (18 Nov), COM and stretch thermometry, COM heating and beam-path interferometer records.",
+  "notes": [
+    "Isolated first-order allocations, each evaluated at the exposure-weighted operating point of the blocks. Raman intensity noise and unequal illumination are separate one- and two-ion calibrations, not a joint fit. 60 Hz, line harmonics and RF rows are replays of the block programs with the deferred checks. COM motion uses isolated channels and excludes inter-gate motional memory and RF-motion cross terms. No parameter is fitted to the measured SSB error.",
+    "Exactly one final double fluorescence check; deshelving repeats during deferred mid checks and at final readout. No mid-check fluorescence waits or RF detection-wait echo pair.",
+    "Driven COM temperature and beyond-Lamb-Dicke error share one allocation. Heating, vibration, mode-frequency drift and spectator modes have separate rows.",
+    "Mode-frequency precision uses the matched scans of the SSB pool. Vibration SEM quantifies window sampling conditional on the six interferometer records.",
+    "Raman intensity and unequal illumination are separated using the single- and two-ion Rabi scans. Each row includes both light-shift and force errors.",
+    "Missed flags use the 18 November measured single-ion fluorescence miss probability (14 missed ions in 2 x 39857 bright-ion trials), squared once at final readout assuming independent checks, and independent repeated deshelving failures. Its raw value is omitted to avoid counting the generating leakage twice.",
+    "Lifetime (QuenchTest RID 106701), spin-echo dephasing (inverse-variance mean of RIDs 123873, 4 November, and 145979, 18 November) and vibration (the six interferometer displacement records) are fixed calibration runs named in the code, not matched in time to the SSB blocks. All exposure-dependent terms are recalculated at the SSB operating point.",
+    "Raw measurement is a binomial correct-and-accepted/attempted decay, with 68.27% block-bootstrap interval. Raw/detected allocations are model estimates, not independently measured fidelities."
+  ]
+}

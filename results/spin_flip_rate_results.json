@@ -1,0 +1,283 @@
+{
+  "rids": [
+    142420,
+    142423,
+    142426,
+    142429,
+    143720,
+    143723,
+    143726,
+    143731,
+    145572,
+    145575,
+    145578,
+    145583
+  ],
+  "gamma_per_ion_s_inv": 0.013467575183436109,
+  "gamma_error_s_inv": 0.005653600922999684,
+  "fit_chi2": 10.729916734122787,
+  "fit_dof": 5,
+  "fit_p_value": 0.05700584423377264,
+  "per_measurement": {
+    "A": {
+      "gamma": 0.009743135838531746,
+      "gamma_err": 0.005405958068328699,
+      "gamma_err_scaled": 0.01023090825555873,
+      "chi2": 3.5816490988188994,
+      "dof": 1,
+      "p_value": 0.05842112842558644,
+      "covariance": [
+        [
+          1.7400434431591122e-06,
+          -4.0914310502786096e-06
+        ],
+        [
+          -4.0914310502786096e-06,
+          2.922438263652816e-05
+        ]
+      ],
+      "measurements": [
+        {
+          "name": "Three-round readout (A)",
+          "protocol": "A",
+          "points": {
+            "0.02": {
+              "flipped": 8,
+              "ion_samples": 2030,
+              "fraction": 0.003940886699507389
+            },
+            "0.3": {
+              "flipped": 2,
+              "ion_samples": 948,
+              "fraction": 0.002109704641350211
+            },
+            "0.6": {
+              "flipped": 11,
+              "ion_samples": 916,
+              "fraction": 0.012008733624454149
+            }
+          },
+          "rids": [
+            142420,
+            142423,
+            142426,
+            142429
+          ],
+          "f0": 0.003205865837624017,
+          "gamma": 0.009743135838531746
+        }
+      ],
+      "rids": [
+        142420,
+        142423,
+        142426,
+        142429
+      ],
+      "model_description": "Common spin-flip rate, separate readout floors for the three interleaved three-round measurements (A, B, C); no heating correction. The inconsistent first single-round measurement is excluded."
+    },
+    "B": {
+      "gamma": 0.03375774700933733,
+      "gamma_err": 0.009020688851849546,
+      "gamma_err_scaled": 0.009020688851849546,
+      "chi2": 0.019784176374003228,
+      "dof": 1,
+      "p_value": 0.8881415208817607,
+      "covariance": [
+        [
+          4.389520582137323e-06,
+          -1.060766848075654e-05
+        ],
+        [
+          -1.060766848075654e-05,
+          8.137282736188268e-05
+        ]
+      ],
+      "measurements": [
+        {
+          "name": "Three-round readout (B)",
+          "protocol": "B",
+          "points": {
+            "0.02": {
+              "flipped": 15,
+              "ion_samples": 1878,
+              "fraction": 0.007987220447284345
+            },
+            "0.3": {
+              "flipped": 17,
+              "ion_samples": 1006,
+              "fraction": 0.016898608349900597
+            },
+            "0.6": {
+              "flipped": 26,
+              "ion_samples": 932,
+              "fraction": 0.027896995708154508
+            }
+          },
+          "rids": [
+            143720,
+            143723,
+            143726,
+            143731
+          ],
+          "f0": 0.007250876132268479,
+          "gamma": 0.03375774700933733
+        }
+      ],
+      "rids": [
+        143720,
+        143723,
+        143726,
+        143731
+      ],
+      "model_description": "Common spin-flip rate, separate readout floors for the three interleaved three-round measurements (A, B, C); no heating correction. The inconsistent first single-round measurement is excluded."
+    },
+    "C": {
+      "gamma": 0.006477513268325617,
+      "gamma_err": 0.006247634558582658,
+      "gamma_err_scaled": 0.006247634558582658,
+      "chi2": 0.0006391544815627509,
+      "dof": 1,
+      "p_value": 0.979830426301493,
+      "covariance": [
+        [
+          3.144140453479747e-06,
+          -7.033644560473047e-06
+        ],
+        [
+          -7.033644560473047e-06,
+          3.9032937577596325e-05
+        ]
+      ],
+      "measurements": [
+        {
+          "name": "Three-round readout (C)",
+          "protocol": "C",
+          "points": {
+            "0.02": {
+              "flipped": 13,
+              "ion_samples": 2040,
+              "fraction": 0.006372549019607843
+            },
+            "0.3": {
+              "flipped": 8,
+              "ion_samples": 986,
+              "fraction": 0.008113590263691683
+            },
+            "0.6": {
+              "flipped": 9,
+              "ion_samples": 886,
+              "fraction": 0.010158013544018058
+            }
+          },
+          "rids": [
+            145572,
+            145575,
+            145578,
+            145583
+          ],
+          "f0": 0.006231147727928368,
+          "gamma": 0.006477513268325617
+        }
+      ],
+      "rids": [
+        145572,
+        145575,
+        145578,
+        145583
+      ],
+      "model_description": "Common spin-flip rate, separate readout floors for the three interleaved three-round measurements (A, B, C); no heating correction. The inconsistent first single-round measurement is excluded."
+    }
+  },
+  "measurements": [
+    {
+      "name": "Three-round readout (A)",
+      "protocol": "A",
+      "points": {
+        "0.02": {
+          "flipped": 8,
+          "ion_samples": 2030,
+          "fraction": 0.003940886699507389
+        },
+        "0.3": {
+          "flipped": 2,
+          "ion_samples": 948,
+          "fraction": 0.002109704641350211
+        },
+        "0.6": {
+          "flipped": 11,
+          "ion_samples": 916,
+          "fraction": 0.012008733624454149
+        }
+      },
+      "rids": [
+        142420,
+        142423,
+        142426,
+        142429
+      ],
+      "f0": 0.0028143023851160396,
+      "gamma": 0.013467575183436109
+    },
+    {
+      "name": "Three-round readout (B)",
+      "protocol": "B",
+      "points": {
+        "0.02": {
+          "flipped": 15,
+          "ion_samples": 1878,
+          "fraction": 0.007987220447284345
+        },
+        "0.3": {
+          "flipped": 17,
+          "ion_samples": 1006,
+          "fraction": 0.016898608349900597
+        },
+        "0.6": {
+          "flipped": 26,
+          "ion_samples": 932,
+          "fraction": 0.027896995708154508
+        }
+      },
+      "rids": [
+        143720,
+        143723,
+        143726,
+        143731
+      ],
+      "f0": 0.011044931681681587,
+      "gamma": 0.013467575183436109
+    },
+    {
+      "name": "Three-round readout (C)",
+      "protocol": "C",
+      "points": {
+        "0.02": {
+          "flipped": 13,
+          "ion_samples": 2040,
+          "fraction": 0.006372549019607843
+        },
+        "0.3": {
+          "flipped": 8,
+          "ion_samples": 986,
+          "fraction": 0.008113590263691683
+        },
+        "0.6": {
+          "flipped": 9,
+          "ion_samples": 886,
+          "fraction": 0.010158013544018058
+        }
+      },
+      "rids": [
+        145572,
+        145575,
+        145578,
+        145583
+      ],
+      "f0": 0.005210764020112718,
+      "gamma": 0.013467575183436109
+    }
+  ],
+  "model": "Common spin-flip rate, separate readout floors for the three interleaved three-round measurements (A, B, C); no heating correction. The inconsistent first single-round measurement is excluded.",
+  "error_bars": "68.27% Wilson binomial intervals on pooled ion-sample counts",
+  "source": "SpinFlipT1 runs, counts summed per measurement and dark wait"
+}

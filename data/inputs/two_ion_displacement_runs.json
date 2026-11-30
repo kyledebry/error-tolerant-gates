@@ -1,0 +1,65 @@
+{
+ "description": "Axial trap-frequency scan of two ions prepared in |-5/2>|-5/2> (2026-08-23/24). At each trap setting one MotionalCoherentStateAlphaVsPulseTime run drives the COM mode (state_prep SB) and one the stretch mode (state_prep SB2_str); these are the runs used. com_frequency_mhz is the axial COM frequency of each setting as entered by hand in the experiment's datasets (kHz precision); the displacement runs do not record it.",
+ "points": [
+  {
+   "com_frequency_mhz": 1.614,
+   "com_drive_rid": 99593,
+   "stretch_drive_rid": 99590
+  },
+  {
+   "com_frequency_mhz": 1.664,
+   "com_drive_rid": 99602,
+   "stretch_drive_rid": 99605
+  },
+  {
+   "com_frequency_mhz": 1.701,
+   "com_drive_rid": 99614,
+   "stretch_drive_rid": 99615
+  },
+  {
+   "com_frequency_mhz": 1.746,
+   "com_drive_rid": 99624,
+   "stretch_drive_rid": 99623
+  },
+  {
+   "com_frequency_mhz": 1.79,
+   "com_drive_rid": 99648,
+   "stretch_drive_rid": 99644
+  },
+  {
+   "com_frequency_mhz": 1.834,
+   "com_drive_rid": 99657,
+   "stretch_drive_rid": 99656
+  },
+  {
+   "com_frequency_mhz": 1.88,
+   "com_drive_rid": 99666,
+   "stretch_drive_rid": 99665
+  },
+  {
+   "com_frequency_mhz": 1.925,
+   "com_drive_rid": 99675,
+   "stretch_drive_rid": 99674
+  },
+  {
+   "com_frequency_mhz": 1.971,
+   "com_drive_rid": 99683,
+   "stretch_drive_rid": 99682
+  },
+  {
+   "com_frequency_mhz": 2.017,
+   "com_drive_rid": 99692,
+   "stretch_drive_rid": 99691
+  },
+  {
+   "com_frequency_mhz": 2.067,
+   "com_drive_rid": 99702,
+   "stretch_drive_rid": 99701
+  },
+  {
+   "com_frequency_mhz": 2.109,
+   "com_drive_rid": 99710,
+   "stretch_drive_rid": 99709
+  }
+ ]
+}

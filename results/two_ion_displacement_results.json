@@ -1,0 +1,28 @@
+{
+  "A_s-1": 200221.12425811574,
+  "A_err_s-1": 883.9127019144806,
+  "lambda_eff_m": 5.825248350862295e-07,
+  "lambda_eff_err_m": 7.885811951871856e-11,
+  "lambda_eff_nm": 582.5248350862295,
+  "lambda_eff_err_nm": 0.07885811951871856,
+  "lambda_nom_m": 6.07263303683007e-07,
+  "lambda_nom_nm": 607.2633036830069,
+  "lambda_ratio": 0.959262368651719,
+  "lambda_ratio_err": 0.0001298581999611205,
+  "com_nodes_mhz": [
+    1.8012465216221611
+  ],
+  "str_nodes_mhz": [
+    1.611744252186525,
+    2.031029888721975
+  ],
+  "n_points": 12,
+  "n_rates_fitted": 23,
+  "upper_limits_s-1": [
+    {
+      "mode": "Stretch",
+      "com_frequency_mhz": 1.614,
+      "rate_upper_95_s-1": 7503.162939326753
+    }
+  ]
+}

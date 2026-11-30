@@ -1,0 +1,3634 @@
+{
+ "meta": {
+  "description": "Numbers quoted in the manuscript text, computed by the analysis functions of this repository. value/uncertainty/low/high are in 'units' ('1': a fraction or probability). 'manuscript' is the value formatted as the manuscript quotes it; 'source' names the producing function and the data set.",
+  "generated_by": "scripts/make_manuscript_numbers.py",
+  "entries": 252
+ },
+ "numbers": [
+  {
+   "key": "ssb_detected_error_abstract",
+   "section": "Abstract",
+   "context": null,
+   "description": "SSB error-detected (conditional) logical error per entangling gate, two-offset binomial maximum likelihood, observed-information 1σ",
+   "value": 1.866018085654805e-05,
+   "uncertainty": 1.2966010340755446e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.benchmarking.ssb.quoted_fit",
+    "data": "SSB pool, 69 blocks, RIDs 147781-155626 (20-26 Nov 2026)"
+   },
+   "manuscript": "1.9(1.3) × 10⁻⁵"
+  },
+  {
+   "key": "erasure_conversion_fraction_abstract",
+   "section": "Abstract",
+   "context": null,
+   "description": "Fraction of all errors flagged as erasures",
+   "value": 0.999704608756571,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.benchmarking.ssb.quoted_fit and src.analysis.benchmarking.ssb.analyze_ssb (acceptance fit A0 γ^n)",
+    "data": "SSB pool, 69 blocks, RIDs 147781-155626 (20-26 Nov 2026)"
+   },
+   "manuscript": "99.97%"
+  },
+  {
+   "key": "xdetect_undetected_error_abstract",
+   "section": "Abstract",
+   "context": null,
+   "description": "Detection-only Clifford undetected error per gate",
+   "value": 1.486270738138007e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.single_qubit.xdetect_clifford_rb.analyze_xdetect_rb (per_clifford; 68 % parametric bootstrap)",
+    "data": "RBQECXDetect RIDs 114147, 114149, 114150"
+   },
+   "manuscript": "1.5 × 10⁻⁵"
+  },
+  {
+   "key": "ssb_detected_error",
+   "section": "Introduction",
+   "context": "also Randomized benchmarking; Discussion; Methods (SSB, Error budget); SSB budget table",
+   "description": "SSB error-detected logical error per entangling gate",
+   "value": 1.866018085654805e-05,
+   "uncertainty": 1.2966010340755446e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.benchmarking.ssb.quoted_fit",
+    "data": "SSB pool, 69 blocks, RIDs 147781-155626 (20-26 Nov 2026)"
+   },
+   "manuscript": "0.19(13) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_detected_error_upper95",
+   "section": "Introduction",
+   "context": null,
+   "description": "SSB error per gate, one-sided 95 % upper bound (value + 1.645σ of the two-offset estimator)",
+   "value": 3.9987971266056686e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.benchmarking.ssb.analyze_ssb (upper_95)",
+    "data": "SSB pool, 69 blocks, RIDs 147781-155626 (20-26 Nov 2026)"
+   },
+   "manuscript": "4 × 10⁻⁵"
+  },
+  {
+   "key": "ssb_budget_detected_total_intro",
+   "section": "Introduction",
+   "context": null,
+   "description": "Error budget prediction of the SSB conditional error per gate",
+   "value": 2.25812048118938e-05,
+   "low": 2.0811223104704302e-05,
+   "high": 2.436018488793007e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (prediction)",
+    "data": "SSB budget rows at the SSB operating point (see the SSB budget table entries)"
+   },
+   "manuscript": "2.26(18) × 10⁻⁵"
+  },
+  {
+   "key": "xdetect_undetected_error_intro",
+   "section": "Introduction",
+   "context": null,
+   "description": "Detection-only Clifford undetected error per gate",
+   "value": 1.486270738138007e-05,
+   "low": 1.221019255011484e-05,
+   "high": 1.7629080209498948e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.single_qubit.xdetect_clifford_rb.analyze_xdetect_rb (per_clifford; 68 % parametric bootstrap)",
+    "data": "RBQECXDetect RIDs 114147, 114149, 114150"
+   },
+   "manuscript": "1.49(27) × 10⁻⁵"
+  },
+  {
+   "key": "bell_raw_fidelity",
+   "section": "Logical Bell states",
+   "context": "also Methods: Entangling gate; Supplementary: Bell-state error budget",
+   "description": "Raw logical Bell-state fidelity",
+   "value": 0.9215000313553587,
+   "low": 0.9104569028822801,
+   "high": 0.9325431598284374,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.measured_bell_benchmark",
+    "data": "raw: populations RID 107615, parity scan RID 107616"
+   },
+   "manuscript": "92.2(1.1)%"
+  },
+  {
+   "key": "bell_detected_fidelity",
+   "section": "Logical Bell states",
+   "context": "also Methods: Entangling gate; Supplementary: Bell-state error budget",
+   "description": "Error-detected logical Bell-state fidelity",
+   "value": 0.9975515651149487,
+   "low": 0.9951677363765714,
+   "high": 0.9983672029843971,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.measured_bell_benchmark",
+    "data": "detected: populations RID 112971, parity scans RIDs 112965/112968 (parametric bootstrap, 1000)"
+   },
+   "manuscript": "99.76(+0.08/−0.24)%"
+  },
+  {
+   "key": "bell_predicted_raw_fidelity",
+   "section": "Logical Bell states",
+   "context": "also Supplementary: Bell-state error budget",
+   "description": "Predicted raw Bell-state fidelity (1 − budget total)",
+   "value": 0.9145186707398544,
+   "low": 0.882137067219882,
+   "high": 0.9340127616946223,
+   "units": "1",
+   "source": {
+    "function": "scripts/make_bell_budget_table.py totals: rows of bell_state_budget plus the spin-flip row, linear errors",
+    "data": "Bell budget rows at the mean loop time of the raw and detected acquisitions"
+   },
+   "manuscript": "91.5(+1.9/−3.2)%"
+  },
+  {
+   "key": "bell_predicted_raw_error",
+   "section": "Logical Bell states",
+   "context": null,
+   "description": "Predicted raw Bell-state error (budget total)",
+   "value": 0.08548132926014565,
+   "low": 0.06598723830537774,
+   "high": 0.11786293278011797,
+   "units": "1",
+   "source": {
+    "function": "scripts/make_bell_budget_table.py totals: rows of bell_state_budget plus the spin-flip row, linear errors",
+    "data": "Bell budget rows at the mean loop time of the raw and detected acquisitions"
+   },
+   "manuscript": "8.5(+3.2/−1.9)%"
+  },
+  {
+   "key": "bell_predicted_detected_fidelity",
+   "section": "Logical Bell states",
+   "context": "also Supplementary: Bell-state error budget",
+   "description": "Predicted error-detected Bell-state fidelity",
+   "value": 0.998427038800638,
+   "low": 0.9980464338084156,
+   "high": 0.998807643792285,
+   "units": "1",
+   "source": {
+    "function": "scripts/make_bell_budget_table.py totals: rows of bell_state_budget plus the spin-flip row, linear errors",
+    "data": "Bell budget rows at the mean loop time of the raw and detected acquisitions"
+   },
+   "manuscript": "99.84(4)%"
+  },
+  {
+   "key": "bell_raman_pulse_area_pp",
+   "section": "Logical Bell states",
+   "context": null,
+   "description": "Raman pulse-area noise share of the predicted raw error",
+   "value": 0.050003605215422464,
+   "low": 0.04703136673749819,
+   "high": 0.05303861748721528,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (raman_beam_noise, raw)",
+    "data": "single-ion Jz² Rabi decays RIDs 107226/107228"
+   },
+   "manuscript": "5.0(3) percentage points"
+  },
+  {
+   "key": "bell_unequal_illumination_pp",
+   "section": "Logical Bell states",
+   "context": null,
+   "description": "Unequal illumination share of the predicted raw error",
+   "value": 0.020048575100296506,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (unequal_illumination, raw)",
+    "data": "two-ion and single-ion Jz² Rabi decays RIDs 107333/107334, 107226/107228"
+   },
+   "manuscript": "2.0 percentage points"
+  },
+  {
+   "key": "bell_spam_detected",
+   "section": "Logical Bell states",
+   "context": "also Supplementary: Bell-state error budget (729 nm readout)",
+   "description": "SPAM (readout) error on accepted trials",
+   "value": 0.0015127141185897843,
+   "low": 0.0011340430527288716,
+   "high": 0.001891385184450697,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (quadrupole_spam, error_detected)",
+    "data": "two-ion 729 nm SPAM calibration RID 112428"
+   },
+   "manuscript": "0.15(4)%"
+  },
+  {
+   "key": "bell_detected_acceptance",
+   "section": "Logical Bell states",
+   "context": null,
+   "description": "Fraction of error-detected Bell trials accepted (1 − fitted erasure fraction at the gate time)",
+   "value": 0.8958333333333334,
+   "uncertainty": 0.008818350763333538,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.benchmarking.bell_state_fidelity.fit_direct_logical_gate_fidelity (erasure_at_parity_time)",
+    "data": "populations RID 112971, parity scans RIDs 112965/112968"
+   },
+   "manuscript": "89.6(9)%"
+  },
+  {
+   "key": "ssb_rejection_per_gate",
+   "section": "Randomized benchmarking",
+   "context": "also Discussion ('6.3(2)% of trials are flagged')",
+   "description": "SSB fraction of trials rejected (flagged) per inserted entangling gate, 1 − γ of the accepted-fraction fit",
+   "value": 0.06315240961770818,
+   "uncertainty": 0.001976965710497456,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.benchmarking.ssb.analyze_ssb (acceptance fit A0 γ^n)",
+    "data": "SSB pool, 69 blocks, RIDs 147781-155626 (20-26 Nov 2026)"
+   },
+   "manuscript": "6.32(20)%"
+  },
+  {
+   "key": "ssb_rejection_per_gate_approx",
+   "section": "Randomized benchmarking",
+   "context": "also Discussion ('about 6% per two-ion entangling gate')",
+   "description": "Approximate erasure rejection per entangling gate",
+   "value": 0.06315240961770818,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.benchmarking.ssb.analyze_ssb (acceptance fit A0 γ^n)",
+    "data": "SSB pool, 69 blocks, RIDs 147781-155626 (20-26 Nov 2026)"
+   },
+   "manuscript": "6%"
+  },
+  {
+   "key": "slerb_error",
+   "section": "Randomized benchmarking",
+   "context": null,
+   "description": "SLERB error-detected infidelity per entangling gate (inversion counted)",
+   "value": 8.433612116426754e-05,
+   "low": 7.47998259092568e-05,
+   "high": 9.38758698842311e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.benchmarking.slerb.analyze_slerb (fit.eps_2q)",
+    "data": "SLERB series, 113 blocks, RIDs 142296-145538 (17-18 Nov 2026); 68 % block-bootstrap interval"
+   },
+   "manuscript": "0.84(10) × 10⁻⁴"
+  },
+  {
+   "key": "slerb_rejection_per_gate",
+   "section": "Randomized benchmarking",
+   "context": null,
+   "description": "SLERB fraction rejected per entangling gate, 1 − ρ of the accepted-fraction fit c ρ^gates",
+   "value": 0.06252672338124832,
+   "low": 0.061235284461601105,
+   "high": 0.06367075179831526,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.benchmarking.slerb.analyze_slerb (acceptance_fit); interval: 400 block resamples",
+    "data": "SLERB series, 113 blocks, RIDs 142296-145538 (17-18 Nov 2026); 68 % block-bootstrap interval"
+   },
+   "manuscript": "6.25(12)%"
+  },
+  {
+   "key": "slerb_gate_free_error",
+   "section": "Randomized benchmarking",
+   "context": null,
+   "description": "Undetected error per gate-free slot (one RF pulse and one leakage check, no entangling gate)",
+   "value": 5.673897264394594e-05,
+   "uncertainty": 1.11511918753102e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.benchmarking.slerb.gate_free_comparison",
+    "data": "gate-free comparison runs taken between the SLERB blocks (data/inputs/slerb_selection.json)"
+   },
+   "manuscript": "0.57(11) × 10⁻⁴"
+  },
+  {
+   "key": "power_fidelity_raw_max",
+   "section": "Correcting entangling-gate errors",
+   "context": null,
+   "description": "Bell fidelity at the largest power offset, raw",
+   "value": 0.5645669803693162,
+   "low": 0.5526426987716997,
+   "high": 0.5789237767805486,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_injection.power_sweep.analyze_power_sweep (fidelity raw)",
+    "data": "injected Raman power sweep runs of src.analysis.error_injection.power_sweep.DATA_RIDS"
+   },
+   "manuscript": "56.5(1.3)%"
+  },
+  {
+   "key": "power_fidelity_corrected_max",
+   "section": "Correcting entangling-gate errors",
+   "context": null,
+   "description": "Bell fidelity at the largest power offset, corrected",
+   "value": 0.7262426957666722,
+   "low": 0.7141357058571035,
+   "high": 0.73831033025889,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_injection.power_sweep.analyze_power_sweep (fidelity corrected)",
+    "data": "injected Raman power sweep runs of src.analysis.error_injection.power_sweep.DATA_RIDS"
+   },
+   "manuscript": "72.6(1.2)%"
+  },
+  {
+   "key": "power_detected_fidelity_min",
+   "section": "Correcting entangling-gate errors",
+   "context": null,
+   "description": "Lowest error-detected Bell fidelity over the power range",
+   "value": 0.9910116534523843,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_injection.power_sweep.analyze_power_sweep (fidelity detected)",
+    "data": "injected Raman power sweep runs of src.analysis.error_injection.power_sweep.DATA_RIDS"
+   },
+   "manuscript": "99.1%"
+  },
+  {
+   "key": "power_rejected_no_noise",
+   "section": "Correcting entangling-gate errors",
+   "context": null,
+   "description": "Rejected fraction with no added power noise",
+   "value": 0.11326530612244898,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_injection.power_sweep.analyze_power_sweep (detected_erasure)",
+    "data": "injected Raman power sweep runs of src.analysis.error_injection.power_sweep.DATA_RIDS"
+   },
+   "manuscript": "11%"
+  },
+  {
+   "key": "power_rejected_max",
+   "section": "Correcting entangling-gate errors",
+   "context": null,
+   "description": "Largest rejected fraction over the power range",
+   "value": 0.6128236744759556,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_injection.power_sweep.analyze_power_sweep (detected_erasure)",
+    "data": "injected Raman power sweep runs of src.analysis.error_injection.power_sweep.DATA_RIDS"
+   },
+   "manuscript": "61%"
+  },
+  {
+   "key": "power_breakeven",
+   "section": "Correcting entangling-gate errors",
+   "context": null,
+   "description": "Power offset at which correction becomes beneficial (crossover of the corrected and raw predictions; 68 % calibration-bootstrap interval)",
+   "value": 0.004684702965161519,
+   "low": 0.003861602383412934,
+   "high": 0.005372280139509667,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_injection.power_model.analyze_power_model (breakeven)",
+    "data": "power-model calibration runs of src.analysis.error_injection.power_model"
+   },
+   "manuscript": "0.47(8)%"
+  },
+  {
+   "key": "kick_quoted_alpha",
+   "section": "Correcting entangling-gate errors",
+   "context": null,
+   "description": "Mid-gate kick displacement |α| of the quoted point (kick time times the calibrated displacement rate)",
+   "value": 1.1146105387634635,
+   "uncertainty": 0.07578930479231158,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_injection.kick_sweep.analyze_kick_sweep (alpha)",
+    "data": "kick sweep RIDs 113559-113588; displacement calibration RID 113477"
+   },
+   "manuscript": "1.11(8)"
+  },
+  {
+   "key": "kick_fidelity_raw",
+   "section": "Correcting entangling-gate errors",
+   "context": null,
+   "description": "Bell fidelity at the quoted kick, raw",
+   "value": 0.6428396216731775,
+   "low": 0.6263236326556227,
+   "high": 0.6621073904906223,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_injection.kick_sweep.analyze_kick_sweep (fidelity raw)",
+    "data": "kick sweep RIDs 113559-113588; displacement calibration RID 113477"
+   },
+   "manuscript": "64.3(1.8)%"
+  },
+  {
+   "key": "kick_fidelity_corrected",
+   "section": "Correcting entangling-gate errors",
+   "context": null,
+   "description": "Bell fidelity at the quoted kick, corrected",
+   "value": 0.7354008773293861,
+   "low": 0.718619396829081,
+   "high": 0.7536010624758088,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_injection.kick_sweep.analyze_kick_sweep (fidelity corrected)",
+    "data": "kick sweep RIDs 113559-113588; displacement calibration RID 113477"
+   },
+   "manuscript": "73.5(1.7)%"
+  },
+  {
+   "key": "kick_detected_fidelity_min",
+   "section": "Correcting entangling-gate errors",
+   "context": null,
+   "description": "Lowest error-detected Bell fidelity over the kick range",
+   "value": 0.993192390831031,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_injection.kick_sweep.analyze_kick_sweep (fidelity detected)",
+    "data": "kick sweep RIDs 113559-113588; displacement calibration RID 113477"
+   },
+   "manuscript": "99.3%"
+  },
+  {
+   "key": "kick_rejected_no_kick",
+   "section": "Correcting entangling-gate errors",
+   "context": null,
+   "description": "Rejected fraction without a kick",
+   "value": 0.08705882352941176,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_injection.kick_sweep.analyze_kick_sweep (erasure detected)",
+    "data": "kick sweep RIDs 113559-113588; displacement calibration RID 113477"
+   },
+   "manuscript": "9%"
+  },
+  {
+   "key": "kick_rejected_max",
+   "section": "Correcting entangling-gate errors",
+   "context": null,
+   "description": "Largest rejected fraction over the kick range",
+   "value": 0.60875,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_injection.kick_sweep.analyze_kick_sweep (erasure detected)",
+    "data": "kick sweep RIDs 113559-113588; displacement calibration RID 113477"
+   },
+   "manuscript": "61%"
+  },
+  {
+   "key": "kick_breakeven",
+   "section": "Correcting entangling-gate errors",
+   "context": "also the Fig. 2 caption",
+   "description": "Kick |α| above which recovery lowers the error (crossover of the corrected and raw predictions; 68 % interval)",
+   "value": 0.7068828044748571,
+   "low": 0.632285287636948,
+   "high": 0.7728195299566366,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_injection.kick_model.analyze_kick_model (breakeven, times the displacement rate with its error, as Fig. 2)",
+    "data": "kick-model calibration runs of src.analysis.error_injection.kick_model"
+   },
+   "manuscript": "0.71(7)"
+  },
+  {
+   "key": "clifford_fidelity_logical",
+   "section": "Universal single-qubit gates",
+   "context": null,
+   "description": "Error-tolerant logical Clifford fidelity, logical shell",
+   "value": 0.9977604770494108,
+   "uncertainty": 0.00020041603932082194,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.single_qubit.clifford_rb.fit_clifford_rb (logical)",
+    "data": "Clifford RB RIDs 110712, 110720, 110728, 110736"
+   },
+   "manuscript": "99.776(20)%"
+  },
+  {
+   "key": "clifford_fidelity_three_shell",
+   "section": "Universal single-qubit gates",
+   "context": null,
+   "description": "Error-tolerant logical Clifford fidelity averaged over the three shells (mean; errors in quadrature / 3)",
+   "value": 0.9961102722558656,
+   "uncertainty": 0.0001788206374838241,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.single_qubit.clifford_rb.fit_clifford_rb (three-block average)",
+    "data": "Clifford RB RIDs 110712, 110720, 110728, 110736"
+   },
+   "manuscript": "99.611(18)%"
+  },
+  {
+   "key": "xdetect_undetected_error",
+   "section": "Universal single-qubit gates",
+   "context": null,
+   "description": "Detection-only Clifford undetected error per gate",
+   "value": 1.486270738138007e-05,
+   "low": 1.221019255011484e-05,
+   "high": 1.7629080209498948e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.single_qubit.xdetect_clifford_rb.analyze_xdetect_rb (per_clifford; 68 % parametric bootstrap)",
+    "data": "RBQECXDetect RIDs 114147, 114149, 114150"
+   },
+   "manuscript": "1.49(27) × 10⁻⁵"
+  },
+  {
+   "key": "xdetect_erasure_per_clifford",
+   "section": "Universal single-qubit gates",
+   "context": null,
+   "description": "Detection-only Clifford erasure probability per Clifford",
+   "value": 0.0010066575286143964,
+   "low": 0.0009898989818556939,
+   "high": 0.0010237384273001752,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.single_qubit.xdetect_clifford_rb.analyze_xdetect_rb (per_clifford; 68 % parametric bootstrap)",
+    "data": "RBQECXDetect RIDs 114147, 114149, 114150"
+   },
+   "manuscript": "1.007(17) × 10⁻³"
+  },
+  {
+   "key": "t_gate_fidelity_average",
+   "section": "Universal single-qubit gates",
+   "context": null,
+   "description": "Logical T gate average fidelity over the three shells",
+   "value": 0.995,
+   "low": 0.9936791293666947,
+   "high": 0.996045947000981,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.single_qubit.t_gate.analyze_t_gate_calibration (Wilson 1σ intervals)",
+    "data": "RID 111199"
+   },
+   "manuscript": "99.50(12)%"
+  },
+  {
+   "key": "t_gate_fidelity_detected",
+   "section": "Universal single-qubit gates",
+   "context": null,
+   "description": "Logical T gate fidelity with error detection (logical shell)",
+   "value": 0.9974874371859297,
+   "low": 0.9955642813008106,
+   "high": 0.9985779781134155,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.single_qubit.t_gate.analyze_t_gate_calibration (Wilson 1σ intervals)",
+    "data": "RID 111199"
+   },
+   "manuscript": "99.75(+0.11/−0.19)%"
+  },
+  {
+   "key": "clifford_injected_fidelity_qec_off",
+   "section": "Universal single-qubit gates",
+   "context": null,
+   "description": "Logical fidelity after 15 Cliffords at σ = 0.125 rad, raw",
+   "value": 0.738,
+   "uncertainty": 0.013905250806799567,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.single_qubit.rb_qec.analyze_rb_qec (endpoint_summary, 15 Cliffords)",
+    "data": "interleaved QEC scans RIDs 110757, 110765, 110773, 110794, 110802"
+   },
+   "manuscript": "73.8(1.4)%"
+  },
+  {
+   "key": "clifford_injected_fidelity_qec_on",
+   "section": "Universal single-qubit gates",
+   "context": null,
+   "description": "Logical fidelity after 15 Cliffords at σ = 0.125 rad, with recovery",
+   "value": 0.881,
+   "uncertainty": 0.010239091756596383,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.single_qubit.rb_qec.analyze_rb_qec (endpoint_summary, 15 Cliffords)",
+    "data": "interleaved QEC scans RIDs 110757, 110765, 110773, 110794, 110802"
+   },
+   "manuscript": "88.1(1.0)%"
+  },
+  {
+   "key": "clifford_injected_fidelity_qec_off_post",
+   "section": "Universal single-qubit gates",
+   "context": null,
+   "description": "Logical fidelity after 15 Cliffords at σ = 0.125 rad, error detected",
+   "value": 0.9972972972972973,
+   "uncertainty": 0.001908515094504281,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.single_qubit.rb_qec.analyze_rb_qec (endpoint_summary, 15 Cliffords)",
+    "data": "interleaved QEC scans RIDs 110757, 110765, 110773, 110794, 110802"
+   },
+   "manuscript": "99.73(19)%"
+  },
+  {
+   "key": "single_ion_recovery_overhead",
+   "section": "Universal single-qubit gates",
+   "context": "also Methods: Local recovery",
+   "description": "Single-ion recovery overhead at no injected noise (σ = 0 QEC-on minus QEC-off intercept)",
+   "value": 0.039,
+   "uncertainty": 0.008,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.single_qubit.rb_qec.odd_robust_error_sources (healthy)",
+    "data": "interleaved QEC scans RIDs 110757, 110765, 110773, 110794, 110802"
+   },
+   "manuscript": "3.9(8)%"
+  },
+  {
+   "key": "clifford_mean_pulses",
+   "section": "Universal single-qubit gates",
+   "context": null,
+   "description": "Mean number of RF and Jz² pulses per error-tolerant logical Clifford",
+   "value": 12.333333333333334,
+   "units": "pulses",
+   "source": {
+    "function": "figures.methods.fig_single_qubit_gates.clifford_summary (24 Cliffords, variant 'fast', timing of RID 110712)",
+    "data": "data/inputs/rb_odd_robust_clifford_pulses.json; archive of RID 110712"
+   },
+   "manuscript": "12.33 pulses"
+  },
+  {
+   "key": "clifford_mean_duration",
+   "section": "Universal single-qubit gates",
+   "context": null,
+   "description": "Mean duration of an error-tolerant logical Clifford",
+   "value": 99.76145770708575,
+   "units": "µs",
+   "source": {
+    "function": "figures.methods.fig_single_qubit_gates.clifford_summary (24 Cliffords, variant 'fast', timing of RID 110712)",
+    "data": "data/inputs/rb_odd_robust_clifford_pulses.json; archive of RID 110712"
+   },
+   "manuscript": "99.8 µs"
+  },
+  {
+   "key": "erasure_conversion_fraction",
+   "section": "Discussion",
+   "context": null,
+   "description": "Fraction of gate errors converted to erasures, flagged / (flagged + undetected) per gate",
+   "value": 0.999704608756571,
+   "uncertainty": 0.00020539985319667435,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.benchmarking.ssb.quoted_fit and src.analysis.benchmarking.ssb.analyze_ssb (acceptance fit A0 γ^n)",
+    "data": "SSB pool, 69 blocks, RIDs 147781-155626 (20-26 Nov 2026)"
+   },
+   "manuscript": "99.970(21)%"
+  },
+  {
+   "key": "erasure_detected_over",
+   "section": "Discussion",
+   "context": null,
+   "description": "Fraction of all errors detected as erasures (lower bound quoted)",
+   "value": 0.999704608756571,
+   "uncertainty": 0.00020539985319667435,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.benchmarking.ssb.quoted_fit and src.analysis.benchmarking.ssb.analyze_ssb (acceptance fit A0 γ^n)",
+    "data": "SSB pool, 69 blocks, RIDs 147781-155626 (20-26 Nov 2026)"
+   },
+   "manuscript": "99.970(21)%"
+  },
+  {
+   "key": "ssb_loop_time",
+   "section": "Methods: Entangling gate",
+   "context": "also Methods: Randomized benchmarking ('t_loop ≈ 115 µs')",
+   "description": "Loop duration t_loop of the SSB gate (exposure-weighted)",
+   "value": 117.55012249447947,
+   "units": "µs",
+   "source": {
+    "function": "src.analysis.error_budget.spin_flip_rows.ssb_timing (loop)",
+    "data": "settings of the 69 SSB blocks"
+   },
+   "manuscript": "118 µs"
+  },
+  {
+   "key": "eta_com_two_ion",
+   "section": "Methods: Entangling gate",
+   "context": null,
+   "description": "Two-ion COM Lamb-Dicke parameter at the operating COM frequency",
+   "value": 0.06109963483328497,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_channels.ssb_motion.gate_parameters (eta)",
+    "data": "settings of the 69 SSB blocks"
+   },
+   "manuscript": "0.061"
+  },
+  {
+   "key": "eta_single_ion",
+   "section": "Methods: Entangling gate",
+   "context": null,
+   "description": "Single-ion Lamb-Dicke parameter in the same trap",
+   "value": 0.08640793223727518,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_channels.ssb_motion.ld_param (n_ions=1)",
+    "data": "settings of the 69 SSB blocks"
+   },
+   "manuscript": "0.086"
+  },
+  {
+   "key": "bell_loop_time",
+   "section": "Methods: Entangling gate",
+   "context": "also Methods: Randomized benchmarking",
+   "description": "Loop duration in the Bell-state measurements (mean of the raw and detected acquisitions)",
+   "value": 47.43,
+   "units": "µs",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.mean_loop_time_s",
+    "data": "RIDs 107616, 112965/112968"
+   },
+   "manuscript": "47 µs"
+  },
+  {
+   "key": "bell_com_occupation",
+   "section": "Methods: Local recovery",
+   "context": null,
+   "description": "COM occupation during the two-ion recovery experiments",
+   "value": 0.036194796997012564,
+   "uncertainty": 0.011235146829541607,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_channels.spectator_modes.analyze_logical_gate_spectators (thermometry com)",
+    "data": "COM thermometry RID 106521"
+   },
+   "manuscript": "0.036(11)"
+  },
+  {
+   "key": "ssb_detected_error_every_point",
+   "section": "Methods: Randomized benchmarking",
+   "context": null,
+   "description": "SSB error-detected logical error per entangling gate with every recorded scan point counted (including the point in progress when a block was ended early to recalibrate), same estimator",
+   "value": 1.793318902644031e-05,
+   "uncertainty": 1.2914207840693444e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.benchmarking.ssb.fit_two_offset on src.analysis.benchmarking.ssb_blocks.block_counts (every_point=True)",
+    "data": "SSB pool, 69 blocks, RIDs 147781-155626 (20-26 Nov 2026)"
+   },
+   "manuscript": "0.18(13) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_detected_error_upper95_methods",
+   "section": "Methods: Randomized benchmarking",
+   "context": null,
+   "description": "SSB error per gate, one-sided 95 % upper bound",
+   "value": 3.9987971266056686e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.benchmarking.ssb.analyze_ssb (upper_95)",
+    "data": "SSB pool, 69 blocks, RIDs 147781-155626 (20-26 Nov 2026)"
+   },
+   "manuscript": "0.40 × 10⁻⁴"
+  },
+  {
+   "key": "ssb_fidelity",
+   "section": "Methods: Randomized benchmarking",
+   "context": null,
+   "description": "SSB fidelity per entangling gate F_SSB = 1 - r",
+   "value": 0.9999813398191435,
+   "uncertainty": 1.2966010340755446e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.benchmarking.ssb.quoted_fit",
+    "data": "SSB pool, 69 blocks, RIDs 147781-155626 (20-26 Nov 2026)"
+   },
+   "manuscript": "99.9981(13)%"
+  },
+  {
+   "key": "ssb_raw_error",
+   "section": "Methods: Randomized benchmarking",
+   "context": "also Methods: Error budget",
+   "description": "SSB raw error per gate (decay of correct and accepted out of attempted; 68 % block-bootstrap interval)",
+   "value": 0.06316204239971032,
+   "low": 0.062054228150160325,
+   "high": 0.06425874217991112,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.raw_ssb_result",
+    "data": "SSB pool, 69 blocks, RIDs 147781-155626 (20-26 Nov 2026)"
+   },
+   "manuscript": "6.32(11)%"
+  },
+  {
+   "key": "ssb_attempted_trials",
+   "section": "Methods: Randomized benchmarking",
+   "context": null,
+   "description": "SSB trial attempts (all gate counts)",
+   "value": 0.671616,
+   "units": "million trials",
+   "source": {
+    "function": "src.analysis.benchmarking.ssb.analyze_ssb (cells)",
+    "data": "SSB pool, 69 blocks, RIDs 147781-155626 (20-26 Nov 2026)"
+   },
+   "manuscript": "0.67 million"
+  },
+  {
+   "key": "ssb_accepted_trials",
+   "section": "Methods: Randomized benchmarking",
+   "context": null,
+   "description": "SSB accepted trials",
+   "value": 0.297158,
+   "units": "million trials",
+   "source": {
+    "function": "src.analysis.benchmarking.ssb.analyze_ssb (cells)",
+    "data": "SSB pool, 69 blocks, RIDs 147781-155626 (20-26 Nov 2026)"
+   },
+   "manuscript": "0.30 million"
+  },
+  {
+   "key": "slerb_error_methods",
+   "section": "Methods: Randomized benchmarking",
+   "context": null,
+   "description": "SLERB error-detected infidelity per entangling gate (inversion counted)",
+   "value": 8.433612116426754e-05,
+   "low": 7.47998259092568e-05,
+   "high": 9.38758698842311e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.benchmarking.slerb.analyze_slerb (fit.eps_2q)",
+    "data": "SLERB series, 113 blocks, RIDs 142296-145538 (17-18 Nov 2026); 68 % block-bootstrap interval"
+   },
+   "manuscript": "0.84(10) × 10⁻⁴"
+  },
+  {
+   "key": "slerb_erasure_fraction_methods",
+   "section": "Methods: Randomized benchmarking",
+   "context": null,
+   "description": "SLERB erasure fraction per gate",
+   "value": 0.06252672338124832,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.benchmarking.slerb.analyze_slerb (acceptance_fit); interval: 400 block resamples",
+    "data": "SLERB series, 113 blocks, RIDs 142296-145538 (17-18 Nov 2026); 68 % block-bootstrap interval"
+   },
+   "manuscript": "6.3%"
+  },
+  {
+   "key": "slerb_gate_free_error_methods",
+   "section": "Methods: Randomized benchmarking",
+   "context": null,
+   "description": "Undetected error per gate-free slot",
+   "value": 5.673897264394594e-05,
+   "uncertainty": 1.11511918753102e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.benchmarking.slerb.gate_free_comparison",
+    "data": "gate-free comparison runs taken between the SLERB blocks (data/inputs/slerb_selection.json)"
+   },
+   "manuscript": "0.57(11) × 10⁻⁴"
+  },
+  {
+   "key": "slerb_attempted_trials",
+   "section": "Methods: Randomized benchmarking",
+   "context": null,
+   "description": "SLERB attempted trials",
+   "value": 1038720.0,
+   "units": "trials",
+   "source": {
+    "function": "src.analysis.benchmarking.slerb.analyze_slerb (cells)",
+    "data": "SLERB series, 113 blocks, RIDs 142296-145538 (17-18 Nov 2026); 68 % block-bootstrap interval"
+   },
+   "manuscript": "1038720 trials"
+  },
+  {
+   "key": "slerb_accepted_trials",
+   "section": "Methods: Randomized benchmarking",
+   "context": null,
+   "description": "SLERB accepted trials",
+   "value": 626.56,
+   "units": "thousand trials",
+   "source": {
+    "function": "src.analysis.benchmarking.slerb.analyze_slerb (cells)",
+    "data": "SLERB series, 113 blocks, RIDs 142296-145538 (17-18 Nov 2026); 68 % block-bootstrap interval"
+   },
+   "manuscript": "627 thousand"
+  },
+  {
+   "key": "ssb_budget_detected_total_methods",
+   "section": "Methods: Randomized benchmarking",
+   "context": null,
+   "description": "Error budget prediction of the SSB conditional error per gate",
+   "value": 2.25812048118938e-05,
+   "low": 2.0811223104704302e-05,
+   "high": 2.436018488793007e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (prediction)",
+    "data": "SSB budget rows at the SSB operating point (see the SSB budget table entries)"
+   },
+   "manuscript": "0.226(18) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_budget_rf_detected",
+   "section": "Methods: Randomized benchmarking",
+   "context": null,
+   "description": "Detected error per gate from RF pulse amplitude and frequency imperfections (sum of the 60 Hz, 120/180 Hz, ion-splitting, RF over-rotation and RF common-detuning rows)",
+   "value": 5.706670465850328e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (prediction) (rows line_field, line_harmonics, ion_splitting, rf_over_rotation, rf_offset)",
+    "data": "SSB budget rows at the SSB operating point (see the SSB budget table entries)"
+   },
+   "manuscript": "6 × 10⁻⁶"
+  },
+  {
+   "key": "ssb_budget_rf_detected_share",
+   "section": "Methods: Randomized benchmarking",
+   "context": null,
+   "description": "Share of the predicted detected total from those RF rows",
+   "value": 0.25271771428442796,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (prediction)",
+    "data": "SSB budget rows at the SSB operating point (see the SSB budget table entries)"
+   },
+   "manuscript": "0.25"
+  },
+  {
+   "key": "haar_to_ssb_ratio",
+   "section": "Methods: Randomized benchmarking",
+   "context": null,
+   "description": "Modelled ratio (1 − F_Haar) / (1 − F_SSB) for the budget's mix of detected errors",
+   "value": 0.7180207204861722,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.haar_ratio.haar_to_ssb_ratio (factor)",
+    "data": "SSB budget detected rows; channel simulations of the SSB sequence"
+   },
+   "manuscript": "0.72"
+  },
+  {
+   "key": "ssb_time_per_inserted_gate",
+   "section": "Methods: Randomized benchmarking",
+   "context": null,
+   "description": "Total time per added entangling gate (mean inserted-gate duration)",
+   "value": 358.84970746945015,
+   "units": "µs",
+   "source": {
+    "function": "src.analysis.error_budget.spin_flip_rows.ssb_timing (exposure-weighted gate_duration_s of the blocks)",
+    "data": "settings of the 69 SSB blocks"
+   },
+   "manuscript": "358.8 µs"
+  },
+  {
+   "key": "ssb_rf_echo_pulse",
+   "section": "Methods: Randomized benchmarking",
+   "context": null,
+   "description": "RF π echo pulse between the loops (exposure-weighted RF π time)",
+   "value": 54.87222401387009,
+   "units": "µs",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_program_rows.replay_timing (pi_time_s)",
+    "data": "settings of the 69 SSB blocks"
+   },
+   "manuscript": "55 µs"
+  },
+  {
+   "key": "bell_detected_infidelity_methods",
+   "section": "Methods: Randomized benchmarking",
+   "context": null,
+   "description": "Error-detected Bell-state infidelity",
+   "value": 0.0024484348850513094,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.measured_bell_benchmark",
+    "data": "detected: populations RID 112971, parity scans RIDs 112965/112968 (parametric bootstrap, 1000)"
+   },
+   "manuscript": "0.2%"
+  },
+  {
+   "key": "ssb_budget_detected_total_budget",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Error budget prediction of the SSB conditional error per gate",
+   "value": 2.25812048118938e-05,
+   "low": 2.0811223104704302e-05,
+   "high": 2.436018488793007e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (prediction)",
+    "data": "SSB budget rows at the SSB operating point (see the SSB budget table entries)"
+   },
+   "manuscript": "0.226(18) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_budget_raw_total",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Error budget prediction of the SSB raw error per gate",
+   "value": 0.048547355338757286,
+   "low": 0.0375911708516291,
+   "high": 0.06259472554983553,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (prediction)",
+    "data": "SSB budget rows at the SSB operating point (see the SSB budget table entries)"
+   },
+   "manuscript": "4.9(1.3)%"
+  },
+  {
+   "key": "ssb_budget_vs_measured_sigma",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Separation of predicted and measured conditional error, |pred − meas| / sqrt(σ_pred² + σ_meas²) (σ_pred: mean of the two sides)",
+   "value": 0.2996150718417919,
+   "units": "σ",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (prediction); src.analysis.benchmarking.ssb.quoted_fit",
+    "data": "SSB budget rows at the SSB operating point (see the SSB budget table entries); SSB pool, 69 blocks, RIDs 147781-155626 (20-26 Nov 2026)"
+   },
+   "manuscript": "0.3 σ"
+  },
+  {
+   "key": "raman_pulse_area_noise_beam1",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Single-beam shot-to-shot fractional pulse-area (Rabi-rate) spread, beam 1, one ion",
+   "value": 0.002097622219227046,
+   "uncertainty": 4.4609754008248687e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.calibrations.raman_intensity_noise.raman_rabi_split (Raman0 one_ion gaussian)",
+    "data": "one-ion RamanRabiND scans RIDs 146191-146212, two-ion scans RIDs 146168-146183 (18-19 Nov 2026)"
+   },
+   "manuscript": "0.210(4)%"
+  },
+  {
+   "key": "raman_illumination_half_difference_beam1",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Fractional half-difference of the two ions' intensities, beam 1",
+   "value": 0.0012460096550078194,
+   "uncertainty": 8.654686238310305e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.calibrations.raman_intensity_noise.raman_rabi_split (Raman0 two_ion delta_with_one_ion_sigma)",
+    "data": "one-ion RamanRabiND scans RIDs 146191-146212, two-ion scans RIDs 146168-146183 (18-19 Nov 2026)"
+   },
+   "manuscript": "0.125(9)%"
+  },
+  {
+   "key": "raman_pulse_area_noise_beam2",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Single-beam shot-to-shot fractional pulse-area (Rabi-rate) spread, beam 2, one ion",
+   "value": 0.002227060990815938,
+   "uncertainty": 4.1649086770175626e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.calibrations.raman_intensity_noise.raman_rabi_split (Raman1 one_ion gaussian)",
+    "data": "one-ion RamanRabiND scans RIDs 146191-146212, two-ion scans RIDs 146168-146183 (18-19 Nov 2026)"
+   },
+   "manuscript": "0.223(4)%"
+  },
+  {
+   "key": "raman_illumination_half_difference_beam2",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Fractional half-difference of the two ions' intensities, beam 2",
+   "value": 0.0014146558013940482,
+   "uncertainty": 9.99710645388194e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.calibrations.raman_intensity_noise.raman_rabi_split (Raman1 two_ion delta_with_one_ion_sigma)",
+    "data": "one-ion RamanRabiND scans RIDs 146191-146212, two-ion scans RIDs 146168-146183 (18-19 Nov 2026)"
+   },
+   "manuscript": "0.141(10)%"
+  },
+  {
+   "key": "raman_intensity_raw",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Raman intensity noise, raw SSB error per gate",
+   "value": 0.02812777169458569,
+   "low": 0.02708352380629023,
+   "high": 0.029188470549194902,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row raman_intensity, raw)",
+    "data": "One-ion RamanRabiND scans, RIDs 146191-146212 (18-19 November); exposure-weighted beam areas of the 69 SSB blocks"
+   },
+   "manuscript": "2.81(11)%"
+  },
+  {
+   "key": "raman_intensity_detected",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Raman intensity noise, detected SSB error per gate",
+   "value": 1.1316742842396411e-09,
+   "low": 9.329018587151383e-10,
+   "high": 1.3672670800429087e-09,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row raman_intensity, detected)",
+    "data": "One-ion RamanRabiND scans, RIDs 146191-146212 (18-19 November); exposure-weighted beam areas of the 69 SSB blocks"
+   },
+   "manuscript": "1.13(22) × 10⁻⁹"
+  },
+  {
+   "key": "raman_illumination_raw",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Unequal illumination, raw SSB error per gate (mean of the two sign cases; interval spans them)",
+   "value": 0.011157840526977035,
+   "low": 0.00025422030248147594,
+   "high": 0.02516300936153312,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row raman_illumination, raw)",
+    "data": "Two-ion RamanRabiND scans RIDs 146168-146183 (18 November) with the one-ion scans; exposure-weighted beam areas of the 69 SSB blocks"
+   },
+   "manuscript": "1.1(1.2)%"
+  },
+  {
+   "key": "raman_illumination_detected",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Unequal illumination, detected SSB error per gate",
+   "value": 7.73256719714356e-20,
+   "low": 1.9110695712093988e-27,
+   "high": 3.492538299339754e-19,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row raman_illumination, detected)",
+    "data": "Two-ion RamanRabiND scans RIDs 146168-146183 (18 November) with the one-ion scans; exposure-weighted beam areas of the 69 SSB blocks"
+   },
+   "manuscript": "8(+27/−8) × 10⁻²⁰"
+  },
+  {
+   "key": "raman_illumination_raw_same",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Unequal illumination raw error if the same ion is brighter in both beams",
+   "value": 0.02201837849155203,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_raman_rows.raman_gate_error at the measured half-differences",
+    "data": "one-ion RamanRabiND scans RIDs 146191-146212, two-ion scans RIDs 146168-146183 (18-19 Nov 2026)"
+   },
+   "manuscript": "2.2%"
+  },
+  {
+   "key": "raman_illumination_raw_opposite",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Unequal illumination raw error if opposite ions are brighter",
+   "value": 0.00029730256240204154,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_raman_rows.raman_gate_error at the measured half-differences",
+    "data": "one-ion RamanRabiND scans RIDs 146191-146212, two-ion scans RIDs 146168-146183 (18-19 Nov 2026)"
+   },
+   "manuscript": "0.03%"
+  },
+  {
+   "key": "raman_scattering_rate_m1_2",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Raman scattering rate out of D5/2 for |m| = 1/2 (mean of m = ±1/2)",
+   "value": 3.569595147959675,
+   "uncertainty": 0.26141836337350927,
+   "units": "s⁻¹",
+   "source": {
+    "function": "src.analysis.calibrations.raman_scattering_sublevels.analyze_nov18_scattering (gamma_scat, ± m inverse-variance mean)",
+    "data": "18 Nov 2026 scattering scans RIDs 145871-145976"
+   },
+   "manuscript": "3.57(26) s⁻¹"
+  },
+  {
+   "key": "raman_scattering_rate_m3_2",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Raman scattering rate out of D5/2 for |m| = 3/2 (mean of m = ±3/2)",
+   "value": 5.712650662185212,
+   "uncertainty": 0.3269564089648686,
+   "units": "s⁻¹",
+   "source": {
+    "function": "src.analysis.calibrations.raman_scattering_sublevels.analyze_nov18_scattering (gamma_scat, ± m inverse-variance mean)",
+    "data": "18 Nov 2026 scattering scans RIDs 145871-145976"
+   },
+   "manuscript": "5.7(3) s⁻¹"
+  },
+  {
+   "key": "raman_scattering_rate_m5_2",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Raman scattering rate out of D5/2 for |m| = 5/2 (mean of m = ±5/2)",
+   "value": 8.788586209760787,
+   "uncertainty": 0.5286320615998668,
+   "units": "s⁻¹",
+   "source": {
+    "function": "src.analysis.calibrations.raman_scattering_sublevels.analyze_nov18_scattering (gamma_scat, ± m inverse-variance mean)",
+    "data": "18 Nov 2026 scattering scans RIDs 145871-145976"
+   },
+   "manuscript": "8.8(5) s⁻¹"
+  },
+  {
+   "key": "scattering_loss_probability",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Scattering probability out of D5/2 per gate (all detected)",
+   "value": 0.0020564019080936153,
+   "low": 0.0020041310156299792,
+   "high": 0.0021086728005572514,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row scattering_loss, raw)",
+    "data": "Six-sublevel scattering scans of 13 November (RIDs 136521-136571, m = -5/2 scan cut at its ion loss) and 18 November (RIDs 145871-145976), each normalised by its own beam pi times, combined by inverse variance; beam areas of the 69 SSB blocks"
+   },
+   "manuscript": "2.06(5) × 10⁻³"
+  },
+  {
+   "key": "scattering_return_fraction",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Fraction of scattering events returning to D5/2 (P3/2 → D5/2 branching)",
+   "value": 0.0587,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_program_rows.BRANCHING",
+    "data": "published branching ratio"
+   },
+   "manuscript": "6%"
+  },
+  {
+   "key": "scattering_returns_raw",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Scattering returns to D5/2, raw error per gate",
+   "value": 9.853994062283909e-05,
+   "low": 9.603519161468215e-05,
+   "high": 0.00010104468963099602,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row d52_returns, raw)",
+    "data": "Six-sublevel scattering scans of 13 November (RIDs 136521-136571) and 18 November (RIDs 145871-145976); beam areas of the 69 SSB blocks"
+   },
+   "manuscript": "9.85(25) × 10⁻⁵"
+  },
+  {
+   "key": "scattering_returns_detected",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Scattering returns to D5/2, detected error per gate",
+   "value": 1.522446012948146e-05,
+   "low": 1.4837475408686885e-05,
+   "high": 1.5611444850276034e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row d52_returns, detected)",
+    "data": "Six-sublevel scattering scans of 13 November (RIDs 136521-136571) and 18 November (RIDs 145871-145976); beam areas of the 69 SSB blocks"
+   },
+   "manuscript": "1.52(4) × 10⁻⁵"
+  },
+  {
+   "key": "spin_echo_dephasing_rate",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Spin-echo white-noise dephasing rate γ (inverse-variance mean)",
+   "value": 0.5256321013558463,
+   "uncertainty": 0.057480029627327185,
+   "units": "s⁻¹",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_raman_rows.spin_echo_rate",
+    "data": "spin-echo calibrations RID 123873 (4 Nov 2026) and RID 145979 (18 Nov 2026)"
+   },
+   "manuscript": "0.53(6) s⁻¹"
+  },
+  {
+   "key": "spin_echo_t2",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Spin-echo coherence time between neighbouring states T2E = 1/γ",
+   "value": 1.9024713243741038,
+   "uncertainty": 0.20804305484404298,
+   "units": "s",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_raman_rows.spin_echo_rate",
+    "data": "spin-echo calibrations RID 123873 (4 Nov 2026) and RID 145979 (18 Nov 2026)"
+   },
+   "manuscript": "1.90(21) s"
+  },
+  {
+   "key": "ssb_time_in_jx_eigenstate",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Time per inserted gate during which the ions are in the Jx eigenstate (mean inserted-gate duration)",
+   "value": 358.84970746945015,
+   "units": "µs",
+   "source": {
+    "function": "src.analysis.error_budget.spin_flip_rows.ssb_timing (exposure-weighted gate_duration_s of the blocks)",
+    "data": "settings of the 69 SSB blocks"
+   },
+   "manuscript": "359 µs"
+  },
+  {
+   "key": "spin_dephasing_raw",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Spin dephasing, raw error per gate",
+   "value": 0.000942270355147501,
+   "low": 0.0008393113873582659,
+   "high": 0.0010452091650453592,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row spin_dephasing, raw)",
+    "data": "Spin-echo calibrations RID 123873 (4 November) and RID 145979 (18 November); gate durations of the 69 SSB blocks"
+   },
+   "manuscript": "9.4(1.0) × 10⁻⁴"
+  },
+  {
+   "key": "spin_dephasing_detected",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Spin dephasing, detected error per gate",
+   "value": 1.408439158638682e-17,
+   "low": 7.894473229613154e-18,
+   "high": 2.3660795991497526e-17,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row spin_dephasing, detected)",
+    "data": "Spin-echo calibrations RID 123873 (4 November) and RID 145979 (18 November); gate durations of the 69 SSB blocks"
+   },
+   "manuscript": "1.4(+1.0/−0.6) × 10⁻¹⁷"
+  },
+  {
+   "key": "rf_common_detuning_raw",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "RF common detuning, raw error per gate",
+   "value": 1.7313658371862656e-06,
+   "low": 1.0805450528746534e-06,
+   "high": 2.382186621497878e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row rf_offset, raw)",
+    "data": "D5/2 Ramsey carrier before and after each block and the block's servo record (RFSpectroscopy and GateHistoricalFixedSSB runs, 20-26 November)"
+   },
+   "manuscript": "1.7(7) × 10⁻⁶"
+  },
+  {
+   "key": "rf_common_detuning_detected",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "RF common detuning, conditional error per gate",
+   "value": 1.2580066565917883e-06,
+   "low": 7.817973801156805e-07,
+   "high": 1.7342159330678962e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row rf_offset, detected)",
+    "data": "D5/2 Ramsey carrier before and after each block and the block's servo record (RFSpectroscopy and GateHistoricalFixedSSB runs, 20-26 November)"
+   },
+   "manuscript": "1.3(5) × 10⁻⁶"
+  },
+  {
+   "key": "line_field_60hz_detected",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Residual 60 Hz line field, conditional error per gate",
+   "value": 1.061440805442747e-06,
+   "low": 3.655503557491773e-08,
+   "high": 2.0863265753105767e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row line_field, detected)",
+    "data": "Feed-forward-on FF60RamseyCheck field checks during the data set (19 used), 60 Hz feed-forward table of each of the 69 blocks"
+   },
+   "manuscript": "0.11(10) × 10⁻⁵"
+  },
+  {
+   "key": "line_field_harmonics_detected",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Residual 120 and 180 Hz line field, conditional error per gate",
+   "value": 1.555005778249993e-06,
+   "low": 5.153674374120365e-07,
+   "high": 2.5946441190879493e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row line_harmonics, detected)",
+    "data": "Mains-cycle FF60RamseyCheck field checks during the data set; 180 Hz table of each block"
+   },
+   "manuscript": "0.16(10) × 10⁻⁵"
+  },
+  {
+   "key": "ion_separation_ssb",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Ion separation at the operating COM frequency (equilibrium two-ion distance)",
+   "value": 3.776682366987978,
+   "units": "µm",
+   "source": {
+    "function": "src.analysis.calibrations.two_ion_displacement.freq_to_distance; src.analysis.error_channels.ssb_motion.gate_parameters (exposure-weighted COM frequency of the blocks)",
+    "data": "settings of the 69 SSB blocks"
+   },
+   "manuscript": "3.8 µm"
+  },
+  {
+   "key": "ion_splitting_per_ion_detuning",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Each ion's D5/2 detuning from the midpoint (half the ion-ion splitting)",
+   "value": 1.4580365587201942,
+   "uncertainty": 0.15888149774357258,
+   "units": "Hz",
+   "source": {
+    "function": "src.analysis.calibrations.zeeman_splitting.ion_splitting_hz (value / 2)",
+    "data": "S1/2 Ramsey phase scans RIDs 138772/138773 (15 Nov 2026), scaled to D5/2"
+   },
+   "manuscript": "1.46(16) Hz"
+  },
+  {
+   "key": "rf_pi_time_ssb",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "RF π time of the SSB blocks (exposure-weighted)",
+   "value": 54.87222401387009,
+   "units": "µs",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_program_rows.replay_timing (pi_time_s)",
+    "data": "settings of the 69 SSB blocks"
+   },
+   "manuscript": "54.9 µs"
+  },
+  {
+   "key": "ion_splitting_raw",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Ion-ion Zeeman splitting, raw error per gate",
+   "value": 2.778664535332059e-06,
+   "low": 2.206087372904059e-06,
+   "high": 3.4172260459480683e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row ion_splitting, raw)",
+    "data": "S1/2 Ramsey phase scans RIDs 138772/138773 (15 November), scaled to the D5/2 line"
+   },
+   "manuscript": "2.8(6) × 10⁻⁶"
+  },
+  {
+   "key": "ion_splitting_detected",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Ion-ion Zeeman splitting, conditional error per gate",
+   "value": 1.7564690858267694e-06,
+   "low": 1.3945268465558276e-06,
+   "high": 2.16012233701915e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row ion_splitting, detected)",
+    "data": "S1/2 Ramsey phase scans RIDs 138772/138773 (15 November), scaled to the D5/2 line"
+   },
+   "manuscript": "1.8(4) × 10⁻⁶"
+  },
+  {
+   "key": "rf_over_rotation_raw",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "RF pulse-area error, raw error per gate",
+   "value": 8.858668256744517e-06,
+   "low": 3.2307365917030006e-06,
+   "high": 1.4486599921786033e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row rf_over_rotation, raw)",
+    "data": "RF pulse-train run pairs (RFSpectroscopy, 21-25 November, RIDs 150425-155365)"
+   },
+   "manuscript": "0.9(6) × 10⁻⁵"
+  },
+  {
+   "key": "rf_over_rotation_detected",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "RF pulse-area error, conditional error per gate",
+   "value": 7.574813973902989e-08,
+   "low": 2.9539790154626206e-08,
+   "high": 1.2195648932343359e-07,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row rf_over_rotation, detected)",
+    "data": "RF pulse-train run pairs (RFSpectroscopy, 21-25 November, RIDs 150425-155365)"
+   },
+   "manuscript": "8(5) × 10⁻⁸"
+  },
+  {
+   "key": "spin_flip_rate",
+   "section": "Methods: Error budget",
+   "context": "also Supplementary: Bell-state error budget (spin flips)",
+   "description": "Spin-flip rate from |+1/2> per ion",
+   "value": 0.013467575183436109,
+   "uncertainty": 0.005653600922999684,
+   "units": "s⁻¹",
+   "source": {
+    "function": "src.analysis.calibrations.spin_flip_rate.spin_flip_fit (gamma, gamma_total_error)",
+    "data": "SpinFlipT1 runs RIDs 142420-145583 (17-18 Nov 2026)"
+   },
+   "manuscript": "0.013(6) s⁻¹"
+  },
+  {
+   "key": "spin_flip_raw",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Spin flips, raw error per gate",
+   "value": 9.665670829797749e-06,
+   "low": 5.608084755062849e-06,
+   "high": 1.372325690453265e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row transverse_field, raw)",
+    "data": "Joint fit of three three-round SpinFlipT1 measurements (17-18 November), RIDs 142420-145583 (twelve runs); gate timing of the 69 SSB blocks"
+   },
+   "manuscript": "10(4) × 10⁻⁶"
+  },
+  {
+   "key": "spin_flip_detected",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Spin flips, conditional error per gate",
+   "value": 1.646756055886447e-06,
+   "low": 9.453813100318553e-07,
+   "high": 2.348130801741039e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row transverse_field, detected)",
+    "data": "Joint fit of three three-round SpinFlipT1 measurements (17-18 November), RIDs 142420-145583 (twelve runs); gate timing of the 69 SSB blocks"
+   },
+   "manuscript": "1.6(7) × 10⁻⁶"
+  },
+  {
+   "key": "spin_flip_undetected_share",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Share of spin flips that give undetected errors (common-field gate-channel model; independent noise per ion gives the other value in the note)",
+   "value": 0.1703716260241096,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.spin_flip_rows.ssb_error_shares (common, error_detected)",
+    "data": "settings of the 69 SSB blocks"
+   },
+   "manuscript": "17%",
+   "note": "independent noise per ion: 12.8%"
+  },
+  {
+   "key": "com_occupation_ssb",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "COM mean occupation (SSB data set)",
+   "value": 0.04095654107041764,
+   "uncertainty": 0.010247890575044213,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_channels.ssb_motion.sideband_thermometry",
+    "data": "SidebandThermometry RID 142379"
+   },
+   "manuscript": "0.041(10)"
+  },
+  {
+   "key": "motion_thermal_raw",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "COM thermal occupation and beyond-Lamb-Dicke, raw error per gate",
+   "value": 0.0004319970707343801,
+   "low": 0.00041442027685223426,
+   "high": 0.0004501761869891707,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row motion_thermal, raw)",
+    "data": "Exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration; COM thermometry RID 142379"
+   },
+   "manuscript": "4.32(18) × 10⁻⁴"
+  },
+  {
+   "key": "motion_thermal_detected",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "COM thermal occupation and beyond-Lamb-Dicke, detected error per gate",
+   "value": 1.3579235513816457e-09,
+   "low": 1.3112093633083077e-09,
+   "high": 1.4056069641554814e-09,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row motion_thermal, detected)",
+    "data": "Exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration; COM thermometry RID 142379"
+   },
+   "manuscript": "1.36(5) × 10⁻⁹"
+  },
+  {
+   "key": "com_heating_rate",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "COM heating rate (two ions)",
+   "value": 23.479511476680447,
+   "uncertainty": 1.103879228147003,
+   "units": "quanta/s",
+   "source": {
+    "function": "src.analysis.error_channels.ssb_motion.com_heating",
+    "data": "SidebandThermometry RIDs 142379/142378"
+   },
+   "manuscript": "23.5(1.1) quanta/s"
+  },
+  {
+   "key": "motion_heating_raw",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "COM heating, raw error per gate",
+   "value": 0.003374838816641801,
+   "low": 0.0032169117913891654,
+   "high": 0.003532693269623799,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row motion_heating, raw)",
+    "data": "Exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration; thermometry RIDs 142379/142378"
+   },
+   "manuscript": "3.37(16) × 10⁻³"
+  },
+  {
+   "key": "motion_heating_detected",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "COM heating, detected error per gate",
+   "value": 7.993605777301127e-15,
+   "low": 6.217248937900877e-15,
+   "high": 1.0103029524088925e-14,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row motion_heating, detected)",
+    "data": "Exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration; thermometry RIDs 142379/142378"
+   },
+   "manuscript": "8.0(1.9) × 10⁻¹⁵"
+  },
+  {
+   "key": "mode_frequency_spread",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "RMS spread of the COM mode frequency (matched calibration scans)",
+   "value": 28.10111392252466,
+   "uncertainty": 0.44066808790492484,
+   "units": "Hz",
+   "source": {
+    "function": "src.analysis.error_channels.ssb_motion.mode_drift_channel (precision)",
+    "data": "MotionalCatContrastVsPulseTime scans RIDs 147756-155538"
+   },
+   "manuscript": "28.1(4) Hz"
+  },
+  {
+   "key": "mode_drift_raw",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Mode-frequency variation, raw error per gate",
+   "value": 0.0003022595440912261,
+   "low": 0.00029285931017292784,
+   "high": 0.00031180800952605687,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row motion_mode_drift, raw)",
+    "data": "MotionalCatContrastVsPulseTime scans RIDs 147756-155538; exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration"
+   },
+   "manuscript": "3.02(9) × 10⁻⁴"
+  },
+  {
+   "key": "mode_drift_detected",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Mode-frequency variation, conditional error per gate",
+   "value": 2.330708943565543e-13,
+   "low": 2.118580375927185e-13,
+   "high": 2.560319209336884e-13,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row motion_mode_drift, detected)",
+    "data": "MotionalCatContrastVsPulseTime scans RIDs 147756-155538; exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration"
+   },
+   "manuscript": "2.33(22) × 10⁻¹³"
+  },
+  {
+   "key": "vibration_raw",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Beam-path vibration, raw error per gate",
+   "value": 0.0013429215463259159,
+   "low": 0.0012059265455523643,
+   "high": 0.0014799165470994675,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row motion_vibration, raw)",
+    "data": "Interferometer records propagated at the exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration"
+   },
+   "manuscript": "1.34(14) × 10⁻³"
+  },
+  {
+   "key": "vibration_detected",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Beam-path vibration, detected error per gate",
+   "value": 5.262685288357791e-11,
+   "low": 2.595232449780911e-11,
+   "high": 7.930138126934671e-11,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row motion_vibration, detected)",
+    "data": "Interferometer records propagated at the exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration"
+   },
+   "manuscript": "5.3(2.7) × 10⁻¹¹"
+  },
+  {
+   "key": "stretch_occupation_ssb",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Stretch-mode mean occupation (SSB data set)",
+   "value": 0.000803027318745318,
+   "uncertainty": 0.005838250402262439,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_channels.ssb_motion.sideband_thermometry",
+    "data": "SidebandThermometry RID 142495"
+   },
+   "manuscript": "0.001(6)"
+  },
+  {
+   "key": "spectator_raw",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Spectator Debye-Waller, raw error per gate",
+   "value": 4.1339516873223704e-07,
+   "low": 3.3189531019246353e-10,
+   "high": 3.4559792284390947e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row spectator_modes, raw)",
+    "data": "RID 142495"
+   },
+   "manuscript": "0.4(+3.0/−0.4) × 10⁻⁶"
+  },
+  {
+   "key": "spectator_detected",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Spectator Debye-Waller, detected error per gate",
+   "value": 2.5674172631643587e-22,
+   "low": 3.49154159839572e-31,
+   "high": 1.1880172640043441e-20,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row spectator_modes, detected)",
+    "data": "RID 142495"
+   },
+   "manuscript": "2.6(+116.2/−2.6) × 10⁻²²"
+  },
+  {
+   "key": "d52_lifetime",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "D5/2 lifetime",
+   "value": 1.1579983410127956,
+   "uncertainty": 0.05622132417529171,
+   "units": "s",
+   "source": {
+    "function": "src.analysis.calibrations.d52_lifetime.d52_lifetime",
+    "data": "QuenchTest RID 106701"
+   },
+   "manuscript": "1.16(6) s"
+  },
+  {
+   "key": "d52_dwell_per_gate",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Additional D5/2 dwell time per inserted gate (mean inserted-gate duration)",
+   "value": 358.84970746945015,
+   "units": "µs",
+   "source": {
+    "function": "src.analysis.error_budget.spin_flip_rows.ssb_timing (exposure-weighted gate_duration_s of the blocks)",
+    "data": "settings of the 69 SSB blocks"
+   },
+   "manuscript": "358.8 µs"
+  },
+  {
+   "key": "d52_decay_raw",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "D5/2 decay, raw error per gate",
+   "value": 0.0006195838362483588,
+   "low": 0.0005909040751567445,
+   "high": 0.0006511895777595382,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row d52_decay, raw)",
+    "data": "D5/2 lifetime 1.158(56) s (RID 106701); gate durations of the 69 SSB blocks"
+   },
+   "manuscript": "6.2(3) × 10⁻⁴"
+  },
+  {
+   "key": "detection_miss_probability",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Probability of missing a bright ion in fluorescence detection",
+   "value": 0.00017562786963394133,
+   "uncertainty": 4.693852255280053e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.calibrations.detection_miss.single_ion_miss",
+    "data": "detection histograms RIDs 145985, 145988, 145991, 145994 (18 Nov 2026)"
+   },
+   "manuscript": "1.8(5) × 10⁻⁴"
+  },
+  {
+   "key": "missed_flags_detected",
+   "section": "Methods: Error budget",
+   "context": null,
+   "description": "Missed erasure flags, conditional error per gate",
+   "value": 7.756949083940037e-10,
+   "low": 4.5793615495538793e-10,
+   "high": 1.866293140276431e-09,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row missed_flags, detected)",
+    "data": "Deshelving Rabi scans of the four lines matched to the 69 SSB blocks; per-block pi times; detection histograms RIDs 145985, 145988, 145991, 145994 (18 November)"
+   },
+   "manuscript": "8(+11/−3) × 10⁻¹⁰"
+  },
+  {
+   "key": "ssb_table_raman_intensity_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Raman intensity noise', uncorrected, per inserted gate",
+   "value": 0.02812777169458569,
+   "low": 0.02708352380629023,
+   "high": 0.029188470549194902,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row raman_intensity, raw)",
+    "data": "One-ion RamanRabiND scans, RIDs 146191-146212 (18-19 November); exposure-weighted beam areas of the 69 SSB blocks"
+   },
+   "manuscript": "281(11) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_raman_intensity_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Raman intensity noise', error detection, per inserted gate",
+   "value": 1.1316742842396411e-09,
+   "low": 9.329018587151383e-10,
+   "high": 1.3672670800429087e-09,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row raman_intensity, detected)",
+    "data": "One-ion RamanRabiND scans, RIDs 146191-146212 (18-19 November); exposure-weighted beam areas of the 69 SSB blocks"
+   },
+   "manuscript": "1.13(22) × 10⁻⁹"
+  },
+  {
+   "key": "ssb_table_raman_illumination_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Unequal illumination', uncorrected, per inserted gate",
+   "value": 0.011157840526977035,
+   "low": 0.00025422030248147594,
+   "high": 0.02516300936153312,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row raman_illumination, raw)",
+    "data": "Two-ion RamanRabiND scans RIDs 146168-146183 (18 November) with the one-ion scans; exposure-weighted beam areas of the 69 SSB blocks"
+   },
+   "manuscript": "112(125) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_raman_illumination_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Unequal illumination', error detection, per inserted gate",
+   "value": 7.73256719714356e-20,
+   "low": 1.9110695712093988e-27,
+   "high": 3.492538299339754e-19,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row raman_illumination, detected)",
+    "data": "Two-ion RamanRabiND scans RIDs 146168-146183 (18 November) with the one-ion scans; exposure-weighted beam areas of the 69 SSB blocks"
+   },
+   "manuscript": "8(+27/−8) × 10⁻²⁰"
+  },
+  {
+   "key": "ssb_table_d52_returns_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Scattering returns to $D_{5/2}$', uncorrected, per inserted gate",
+   "value": 9.853994062283909e-05,
+   "low": 9.603519161468215e-05,
+   "high": 0.00010104468963099602,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row d52_returns, raw)",
+    "data": "Six-sublevel scattering scans of 13 November (RIDs 136521-136571) and 18 November (RIDs 145871-145976); beam areas of the 69 SSB blocks"
+   },
+   "manuscript": "0.985(25) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_d52_returns_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Scattering returns to $D_{5/2}$', error detection, per inserted gate",
+   "value": 1.522446012948146e-05,
+   "low": 1.4837475408686885e-05,
+   "high": 1.5611444850276034e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row d52_returns, detected)",
+    "data": "Six-sublevel scattering scans of 13 November (RIDs 136521-136571) and 18 November (RIDs 145871-145976); beam areas of the 69 SSB blocks"
+   },
+   "manuscript": "0.152(4) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_scattering_loss_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Raman loss to other manifolds', uncorrected, per inserted gate",
+   "value": 0.0020564019080936153,
+   "low": 0.0020041310156299792,
+   "high": 0.0021086728005572514,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row scattering_loss, raw)",
+    "data": "Six-sublevel scattering scans of 13 November (RIDs 136521-136571, m = -5/2 scan cut at its ion loss) and 18 November (RIDs 145871-145976), each normalised by its own beam pi times, combined by inverse variance; beam areas of the 69 SSB blocks"
+   },
+   "manuscript": "20.6(5) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_scattering_loss_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Raman loss to other manifolds', error detection, per inserted gate",
+   "value": 0.0,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row scattering_loss, detected)",
+    "data": "Six-sublevel scattering scans of 13 November (RIDs 136521-136571, m = -5/2 scan cut at its ion loss) and 18 November (RIDs 145871-145976), each normalised by its own beam pi times, combined by inverse variance; beam areas of the 69 SSB blocks"
+   },
+   "manuscript": "0"
+  },
+  {
+   "key": "ssb_table_line_field_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row '60 Hz magnetic field', uncorrected, per inserted gate",
+   "value": 6.76557368203084e-05,
+   "low": 6.433910640513933e-05,
+   "high": 7.097236723547746e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row line_field, raw)",
+    "data": "Feed-forward-on FF60RamseyCheck field checks during the data set (19 used), 60 Hz feed-forward table of each of the 69 blocks"
+   },
+   "manuscript": "0.68(3) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_line_field_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row '60 Hz magnetic field', error detection, per inserted gate",
+   "value": 1.061440805442747e-06,
+   "low": 3.655503557491773e-08,
+   "high": 2.0863265753105767e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row line_field, detected)",
+    "data": "Feed-forward-on FF60RamseyCheck field checks during the data set (19 used), 60 Hz feed-forward table of each of the 69 blocks"
+   },
+   "manuscript": "0.011(10) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_line_harmonics_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Line harmonics (120, 180 Hz)', uncorrected, per inserted gate",
+   "value": 1.826597840830747e-06,
+   "low": 6.134228166033406e-07,
+   "high": 3.0397728650581533e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row line_harmonics, raw)",
+    "data": "Mains-cycle FF60RamseyCheck field checks during the data set; 180 Hz table of each block"
+   },
+   "manuscript": "0.018(12) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_line_harmonics_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Line harmonics (120, 180 Hz)', error detection, per inserted gate",
+   "value": 1.555005778249993e-06,
+   "low": 5.153674374120365e-07,
+   "high": 2.5946441190879493e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row line_harmonics, detected)",
+    "data": "Mains-cycle FF60RamseyCheck field checks during the data set; 180 Hz table of each block"
+   },
+   "manuscript": "0.016(10) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_ion_splitting_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Ion–ion Zeeman splitting', uncorrected, per inserted gate",
+   "value": 2.778664535332059e-06,
+   "low": 2.206087372904059e-06,
+   "high": 3.4172260459480683e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row ion_splitting, raw)",
+    "data": "S1/2 Ramsey phase scans RIDs 138772/138773 (15 November), scaled to the D5/2 line"
+   },
+   "manuscript": "0.028(6) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_ion_splitting_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Ion–ion Zeeman splitting', error detection, per inserted gate",
+   "value": 1.7564690858267694e-06,
+   "low": 1.3945268465558276e-06,
+   "high": 2.16012233701915e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row ion_splitting, detected)",
+    "data": "S1/2 Ramsey phase scans RIDs 138772/138773 (15 November), scaled to the D5/2 line"
+   },
+   "manuscript": "0.018(4) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_rf_over_rotation_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'RF over-rotation', uncorrected, per inserted gate",
+   "value": 8.858668256744517e-06,
+   "low": 3.2307365917030006e-06,
+   "high": 1.4486599921786033e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row rf_over_rotation, raw)",
+    "data": "RF pulse-train run pairs (RFSpectroscopy, 21-25 November, RIDs 150425-155365)"
+   },
+   "manuscript": "0.09(6) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_rf_over_rotation_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'RF over-rotation', error detection, per inserted gate",
+   "value": 7.574813973902989e-08,
+   "low": 2.9539790154626206e-08,
+   "high": 1.2195648932343359e-07,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row rf_over_rotation, detected)",
+    "data": "RF pulse-train run pairs (RFSpectroscopy, 21-25 November, RIDs 150425-155365)"
+   },
+   "manuscript": "8(5) × 10⁻⁸"
+  },
+  {
+   "key": "ssb_table_rf_offset_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'RF common offset', uncorrected, per inserted gate",
+   "value": 1.7313658371862656e-06,
+   "low": 1.0805450528746534e-06,
+   "high": 2.382186621497878e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row rf_offset, raw)",
+    "data": "D5/2 Ramsey carrier before and after each block and the block's servo record (RFSpectroscopy and GateHistoricalFixedSSB runs, 20-26 November)"
+   },
+   "manuscript": "0.017(7) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_rf_offset_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'RF common offset', error detection, per inserted gate",
+   "value": 1.2580066565917883e-06,
+   "low": 7.817973801156805e-07,
+   "high": 1.7342159330678962e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row rf_offset, detected)",
+    "data": "D5/2 Ramsey carrier before and after each block and the block's servo record (RFSpectroscopy and GateHistoricalFixedSSB runs, 20-26 November)"
+   },
+   "manuscript": "0.013(5) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_transverse_field_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Transverse field noise (spin flips)', uncorrected, per inserted gate",
+   "value": 9.665670829797749e-06,
+   "low": 5.608084755062849e-06,
+   "high": 1.372325690453265e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row transverse_field, raw)",
+    "data": "Joint fit of three three-round SpinFlipT1 measurements (17-18 November), RIDs 142420-145583 (twelve runs); gate timing of the 69 SSB blocks"
+   },
+   "manuscript": "0.10(4) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_transverse_field_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Transverse field noise (spin flips)', error detection, per inserted gate",
+   "value": 1.646756055886447e-06,
+   "low": 9.453813100318553e-07,
+   "high": 2.348130801741039e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row transverse_field, detected)",
+    "data": "Joint fit of three three-round SpinFlipT1 measurements (17-18 November), RIDs 142420-145583 (twelve runs); gate timing of the 69 SSB blocks"
+   },
+   "manuscript": "0.016(7) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_motion_thermal_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'COM thermal and beyond Lamb–Dicke', uncorrected, per inserted gate",
+   "value": 0.0004319970707343801,
+   "low": 0.00041442027685223426,
+   "high": 0.0004501761869891707,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row motion_thermal, raw)",
+    "data": "Exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration; COM thermometry RID 142379"
+   },
+   "manuscript": "4.32(18) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_motion_thermal_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'COM thermal and beyond Lamb–Dicke', error detection, per inserted gate",
+   "value": 1.3579235513816457e-09,
+   "low": 1.3112093633083077e-09,
+   "high": 1.4056069641554814e-09,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row motion_thermal, detected)",
+    "data": "Exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration; COM thermometry RID 142379"
+   },
+   "manuscript": "1.36(5) × 10⁻⁹"
+  },
+  {
+   "key": "ssb_table_motion_heating_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'COM motional heating', uncorrected, per inserted gate",
+   "value": 0.003374838816641801,
+   "low": 0.0032169117913891654,
+   "high": 0.003532693269623799,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row motion_heating, raw)",
+    "data": "Exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration; thermometry RIDs 142379/142378"
+   },
+   "manuscript": "33.7(1.6) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_motion_heating_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'COM motional heating', error detection, per inserted gate",
+   "value": 7.993605777301127e-15,
+   "low": 6.217248937900877e-15,
+   "high": 1.0103029524088925e-14,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row motion_heating, detected)",
+    "data": "Exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration; thermometry RIDs 142379/142378"
+   },
+   "manuscript": "8.0(1.9) × 10⁻¹⁵"
+  },
+  {
+   "key": "ssb_table_motion_vibration_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Beam-path vibration', uncorrected, per inserted gate",
+   "value": 0.0013429215463259159,
+   "low": 0.0012059265455523643,
+   "high": 0.0014799165470994675,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row motion_vibration, raw)",
+    "data": "Interferometer records propagated at the exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration"
+   },
+   "manuscript": "13.4(1.4) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_motion_vibration_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Beam-path vibration', error detection, per inserted gate",
+   "value": 5.262685288357791e-11,
+   "low": 2.595232449780911e-11,
+   "high": 7.930138126934671e-11,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row motion_vibration, detected)",
+    "data": "Interferometer records propagated at the exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration"
+   },
+   "manuscript": "5.3(2.7) × 10⁻¹¹"
+  },
+  {
+   "key": "ssb_table_motion_mode_drift_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Mode-frequency drift', uncorrected, per inserted gate",
+   "value": 0.0003022595440912261,
+   "low": 0.00029285931017292784,
+   "high": 0.00031180800952605687,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row motion_mode_drift, raw)",
+    "data": "MotionalCatContrastVsPulseTime scans RIDs 147756-155538; exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration"
+   },
+   "manuscript": "3.02(9) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_motion_mode_drift_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Mode-frequency drift', error detection, per inserted gate",
+   "value": 2.330708943565543e-13,
+   "low": 2.118580375927185e-13,
+   "high": 2.560319209336884e-13,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row motion_mode_drift, detected)",
+    "data": "MotionalCatContrastVsPulseTime scans RIDs 147756-155538; exposure-weighted settings of the 69 SSB blocks (loop 117.55 us, COM 1.80821 MHz, force gap 83.87 us), model force calibration"
+   },
+   "manuscript": "2.33(22) × 10⁻¹³"
+  },
+  {
+   "key": "ssb_table_spin_dephasing_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Spin dephasing', uncorrected, per inserted gate",
+   "value": 0.000942270355147501,
+   "low": 0.0008393113873582659,
+   "high": 0.0010452091650453592,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row spin_dephasing, raw)",
+    "data": "Spin-echo calibrations RID 123873 (4 November) and RID 145979 (18 November); gate durations of the 69 SSB blocks"
+   },
+   "manuscript": "9.4(1.0) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_spin_dephasing_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Spin dephasing', error detection, per inserted gate",
+   "value": 1.408439158638682e-17,
+   "low": 7.894473229613154e-18,
+   "high": 2.3660795991497526e-17,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row spin_dephasing, detected)",
+    "data": "Spin-echo calibrations RID 123873 (4 November) and RID 145979 (18 November); gate durations of the 69 SSB blocks"
+   },
+   "manuscript": "1.4(+1.0/−0.6) × 10⁻¹⁷"
+  },
+  {
+   "key": "ssb_table_d52_decay_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row '$D_{5/2}$ decay', uncorrected, per inserted gate",
+   "value": 0.0006195838362483588,
+   "low": 0.0005909040751567445,
+   "high": 0.0006511895777595382,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row d52_decay, raw)",
+    "data": "D5/2 lifetime 1.158(56) s (RID 106701); gate durations of the 69 SSB blocks"
+   },
+   "manuscript": "6.2(3) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_d52_decay_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row '$D_{5/2}$ decay', error detection, per inserted gate",
+   "value": 0.0,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row d52_decay, detected)",
+    "data": "D5/2 lifetime 1.158(56) s (RID 106701); gate durations of the 69 SSB blocks"
+   },
+   "manuscript": "0"
+  },
+  {
+   "key": "ssb_table_spectator_modes_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Spectator modes', uncorrected, per inserted gate",
+   "value": 4.1339516873223704e-07,
+   "low": 3.3189531019246353e-10,
+   "high": 3.4559792284390947e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row spectator_modes, raw)",
+    "data": "RID 142495"
+   },
+   "manuscript": "0.004(+0.030/−0.004) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_spectator_modes_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Spectator modes', error detection, per inserted gate",
+   "value": 2.5674172631643587e-22,
+   "low": 3.49154159839572e-31,
+   "high": 1.1880172640043441e-20,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row spectator_modes, detected)",
+    "data": "RID 142495"
+   },
+   "manuscript": "2.6(+116.2/−2.6) × 10⁻²²"
+  },
+  {
+   "key": "ssb_table_missed_flags_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget row 'Missed erasure flags', error detection, per inserted gate",
+   "value": 7.756949083940037e-10,
+   "low": 4.5793615495538793e-10,
+   "high": 1.866293140276431e-09,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (row missed_flags, detected)",
+    "data": "Deshelving Rabi scans of the four lines matched to the 69 SSB blocks; per-block pi times; detection histograms RIDs 145985, 145988, 145991, 145994 (18 November)"
+   },
+   "manuscript": "8(+11/−3) × 10⁻¹⁰"
+  },
+  {
+   "key": "ssb_table_prediction_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget table: predicted total, uncorrected",
+   "value": 0.048547355338757286,
+   "low": 0.0375911708516291,
+   "high": 0.06259472554983553,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (prediction, raw)",
+    "data": "SSB budget rows; SSB pool of 69 blocks"
+   },
+   "manuscript": "485(125) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_prediction_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget table: predicted total, error detection",
+   "value": 2.25812048118938e-05,
+   "low": 2.0811223104704302e-05,
+   "high": 2.436018488793007e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (prediction, detected)",
+    "data": "SSB budget rows; SSB pool of 69 blocks"
+   },
+   "manuscript": "0.226(18) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_benchmark_raw",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget table: measured SSB error per gate, uncorrected",
+   "value": 0.06316204239971032,
+   "low": 0.062054228150160325,
+   "high": 0.06425874217991112,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (benchmark, raw)",
+    "data": "SSB budget rows; SSB pool of 69 blocks"
+   },
+   "manuscript": "632(11) × 10⁻⁴"
+  },
+  {
+   "key": "ssb_table_benchmark_detected",
+   "section": "Supplementary: SSB error budget table",
+   "context": null,
+   "description": "SSB budget table: measured SSB error per gate, error detection",
+   "value": 1.866018085654805e-05,
+   "low": 5.6941705157926055e-06,
+   "high": 3.16261911973035e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.ssb_budget.build_ssb_budget (benchmark, detected)",
+    "data": "SSB budget rows; SSB pool of 69 blocks"
+   },
+   "manuscript": "0.19(13) × 10⁻⁴"
+  },
+  {
+   "key": "bell_preparation_failure",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "729 nm preparation failure probability (two-ion SPAM calibration; binomial error)",
+   "value": 0.003875,
+   "uncertainty": 0.0006946207935809293,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_channels.readout_spam.analyze_logical_gate_spam (preparation_rejection)",
+    "data": "two-ion 729 nm SPAM calibration RID 112428"
+   },
+   "manuscript": "0.39(7)%"
+  },
+  {
+   "key": "bell_spam_raw",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "729 nm SPAM contribution to the raw and recovered errors",
+   "value": 0.005381852351380249,
+   "low": 0.004596166109177126,
+   "high": 0.006167538593583372,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (quadrupole_spam, raw)",
+    "data": "two-ion 729 nm SPAM calibration RID 112428"
+   },
+   "manuscript": "0.54(8)%"
+  },
+  {
+   "key": "bell_rf_difference_frequency",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Ion-ion RF difference frequency (Bell experiments)",
+   "value": 36.21396571584593,
+   "uncertainty": 0.3225602509439851,
+   "units": "Hz",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (rf_control delta_f_hz)",
+    "data": "two-ion Ramsey splitting RID 109002"
+   },
+   "manuscript": "36.2(3) Hz"
+  },
+  {
+   "key": "bell_rf_per_ion_detuning",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Per-ion RF detuning (half the difference frequency)",
+   "value": 18.106982857922965,
+   "uncertainty": 0.16128012547199255,
+   "units": "Hz",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (rf_control delta_f_hz / 2)",
+    "data": "two-ion Ramsey splitting RID 109002"
+   },
+   "manuscript": "18.11(16) Hz"
+  },
+  {
+   "key": "bell_rf_pi_time",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "RF π pulse duration (Bell timeline)",
+   "value": 55.38871731842655,
+   "units": "µs",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (timing rf_pi_calibration_s)",
+    "data": "gate-era datasets of RID 107669"
+   },
+   "manuscript": "55.39 µs"
+  },
+  {
+   "key": "bell_rf_spam_raw",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "RF-detuning SPAM Bell error, uncorrected",
+   "value": 8.758558528398908e-05,
+   "low": 8.603232538639816e-05,
+   "high": 8.915274013121532e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (rf_control, raw)",
+    "data": "two-ion Ramsey splitting RID 109002"
+   },
+   "manuscript": "0.876(16) × 10⁻⁴"
+  },
+  {
+   "key": "bell_rf_spam_error_corrected",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "RF-detuning SPAM Bell error, ideal correction",
+   "value": 7.383168424335285e-05,
+   "low": 7.252234490584542e-05,
+   "high": 7.515273626823582e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (rf_control, error_corrected)",
+    "data": "two-ion Ramsey splitting RID 109002"
+   },
+   "manuscript": "0.738(13) × 10⁻⁴"
+  },
+  {
+   "key": "bell_rf_spam_error_detected",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "RF-detuning SPAM Bell error, error detection",
+   "value": 2.823836497967136e-09,
+   "low": 2.7709630145977826e-09,
+   "high": 2.87728529890785e-09,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (rf_control, error_detected)",
+    "data": "two-ion Ramsey splitting RID 109002"
+   },
+   "manuscript": "2.82(5) × 10⁻⁹"
+  },
+  {
+   "key": "bell_intensity_noise_beam1",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Single-ion fractional intensity (pulse-area) fluctuation, beam 1 (Bell experiments)",
+   "value": 0.003351552636966704,
+   "uncertainty": 0.00012808813583113011,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.calibrations.raman_beam_noise.fit_raman_area_noise",
+    "data": "single-ion Jz² Rabi decays RIDs 107226/107228"
+   },
+   "manuscript": "0.335(13)%"
+  },
+  {
+   "key": "bell_intensity_noise_beam2",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Single-ion fractional intensity (pulse-area) fluctuation, beam 2 (Bell experiments)",
+   "value": 0.002414838440296166,
+   "uncertainty": 0.00014194995468562495,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.calibrations.raman_beam_noise.fit_raman_area_noise",
+    "data": "single-ion Jz² Rabi decays RIDs 107226/107228"
+   },
+   "manuscript": "0.241(14)%"
+  },
+  {
+   "key": "bell_illumination_half_difference_beam1",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Fractional half-difference of the two ions' intensities, beam 1 (Bell experiments)",
+   "value": 0.002354289781564215,
+   "uncertainty": 0.00020261305139149445,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (unequal_illumination half_differences)",
+    "data": "two-ion and single-ion Jz² Rabi decays RIDs 107333/107334, 107226/107228"
+   },
+   "manuscript": "0.235(20)%"
+  },
+  {
+   "key": "bell_illumination_half_difference_beam2",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Fractional half-difference of the two ions' intensities, beam 2 (Bell experiments)",
+   "value": 0.0007381483666516386,
+   "uncertainty": 0.0004272111168591858,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (unequal_illumination half_differences)",
+    "data": "two-ion and single-ion Jz² Rabi decays RIDs 107333/107334, 107226/107228"
+   },
+   "manuscript": "0.07(4)%"
+  },
+  {
+   "key": "bell_unequal_illumination_raw",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Unequal illumination raw Bell error",
+   "value": 0.020048575100296506,
+   "low": 0.004656960775804686,
+   "high": 0.048264231333955854,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (unequal_illumination, raw)",
+    "data": "two-ion and single-ion Jz² Rabi decays RIDs 107333/107334, 107226/107228"
+   },
+   "manuscript": "2.0(+2.8/−1.5)%"
+  },
+  {
+   "key": "bell_unequal_illumination_corrected",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Unequal illumination Bell error after ideal correction",
+   "value": 0.00013150398552519427,
+   "low": 4.901834556814144e-06,
+   "high": 0.0005498487359230086,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (unequal_illumination, error_corrected)",
+    "data": "two-ion and single-ion Jz² Rabi decays RIDs 107333/107334, 107226/107228"
+   },
+   "manuscript": "1.3(+4.2/−1.3) × 10⁻⁴"
+  },
+  {
+   "key": "bell_beyond_ld_raw",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Beyond-Lamb-Dicke Bell infidelity, uncorrected",
+   "value": 0.00046491819996186123,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (oold, raw)",
+    "data": "waveform of RID 107669 at the mean loop time"
+   },
+   "manuscript": "4.6 × 10⁻⁴"
+  },
+  {
+   "key": "bell_beyond_ld_error_corrected",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Beyond-Lamb-Dicke Bell infidelity, ideal correction",
+   "value": 0.00024343392812932075,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (oold, error_corrected)",
+    "data": "waveform of RID 107669 at the mean loop time"
+   },
+   "manuscript": "2.43 × 10⁻⁴"
+  },
+  {
+   "key": "bell_beyond_ld_error_detected",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Beyond-Lamb-Dicke Bell infidelity, error detection",
+   "value": 8.62378612964676e-10,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (oold, error_detected)",
+    "data": "waveform of RID 107669 at the mean loop time"
+   },
+   "manuscript": "8.6 × 10⁻¹⁰"
+  },
+  {
+   "key": "bell_stretch_occupation",
+   "section": "Supplementary: Bell-state error budget",
+   "context": "also Methods: Local recovery",
+   "description": "Stretch-mode occupation (Bell experiments)",
+   "value": 0.019776703298500686,
+   "uncertainty": 0.008051528152240363,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_channels.spectator_modes.analyze_logical_gate_spectators (primary case nbar)",
+    "data": "stretch thermometry RID 106522"
+   },
+   "manuscript": "0.020(8)"
+  },
+  {
+   "key": "bell_stretch_eta",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Stretch-mode Lamb-Dicke parameter",
+   "value": 0.04651828865813942,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_channels.spectator_modes.analyze_logical_gate_spectators (sqrt eta_squared)",
+    "data": "trap geometry"
+   },
+   "manuscript": "0.047"
+  },
+  {
+   "key": "bell_spectator_raw",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Spectator Debye-Waller raw Bell error",
+   "value": 1.0455181548170303e-05,
+   "low": 6.184361178482104e-06,
+   "high": 1.485900971487848e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (spectator_modes, raw)",
+    "data": "stretch thermometry RID 106522"
+   },
+   "manuscript": "1.0(4) × 10⁻⁵"
+  },
+  {
+   "key": "bell_spectator_error_corrected",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Spectator Debye-Waller Bell error, ideal correction",
+   "value": 3.1273695684710403e-09,
+   "low": 1.6739680839375078e-09,
+   "high": 4.845239670452543e-09,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (spectator_modes, error_corrected)",
+    "data": "stretch thermometry RID 106522"
+   },
+   "manuscript": "3.1(1.6) × 10⁻⁹"
+  },
+  {
+   "key": "bell_spectator_error_detected",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Spectator Debye-Waller Bell error, error detection",
+   "value": 1.6188426132271113e-19,
+   "low": 4.203076352776533e-20,
+   "high": 4.255819872281448e-19,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (spectator_modes, error_detected)",
+    "data": "stretch thermometry RID 106522"
+   },
+   "manuscript": "1.6(+2.6/−1.2) × 10⁻¹⁹"
+  },
+  {
+   "key": "bell_spin_flip_detected",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Spin-flip Bell error after ideal detection",
+   "value": 1.4054862798762041e-06,
+   "low": 7.991382098694926e-07,
+   "high": 2.0118343498829157e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.spin_flip_rows.spin_flip_errors (Bell, error_detected)",
+    "data": "SpinFlipT1 runs RIDs 142420-145583"
+   },
+   "manuscript": "1.4(6) × 10⁻⁶"
+  },
+  {
+   "key": "bell_total_scattering_probability",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Total Raman scattering probability per Bell gate (loss out of D5/2 divided by the detected branching fraction)",
+   "value": 0.0071541247189464115,
+   "uncertainty": 0.00018325108710027198,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (scattering_loss; scattering branching)",
+    "data": "bright-loss rates RIDs 108363, 108366-108370"
+   },
+   "manuscript": "7.15(18) × 10⁻³"
+  },
+  {
+   "key": "bell_dephasing_rate",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Spin-echo decoherence rate at the time of the Bell measurements",
+   "value": 0.5008203982262791,
+   "uncertainty": 0.06387465299217311,
+   "units": "s⁻¹",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (spin_dephasing gamma_s_inv)",
+    "data": "spin echo RID 123873"
+   },
+   "manuscript": "0.50(6) s⁻¹"
+  },
+  {
+   "key": "bell_dephasing_raw",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Spin dephasing raw Bell error",
+   "value": 0.0005521376632480474,
+   "low": 0.00048175023434710696,
+   "high": 0.0006225156743750156,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (spin_dephasing, raw)",
+    "data": "spin echo RID 123873"
+   },
+   "manuscript": "5.5(7) × 10⁻⁴"
+  },
+  {
+   "key": "bell_dephasing_error_corrected",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Spin dephasing Bell error, ideal correction",
+   "value": 5.052742582352921e-11,
+   "low": 3.355963473026631e-11,
+   "high": 7.242184041585707e-11,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (spin_dephasing, error_corrected)",
+    "data": "spin echo RID 123873"
+   },
+   "manuscript": "5.1(1.9) × 10⁻¹¹"
+  },
+  {
+   "key": "bell_dephasing_error_detected",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Spin dephasing Bell error, error detection",
+   "value": 9.716684729725553e-19,
+   "low": 4.912317588869559e-19,
+   "high": 1.770668144467804e-18,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (spin_dephasing, error_detected)",
+    "data": "spin echo RID 123873"
+   },
+   "manuscript": "10(+8/−5) × 10⁻¹⁹"
+  },
+  {
+   "key": "polarization_rabi_ratio",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Ratio of the |Δm| = 2 and |Δm| = 1 Raman Rabi frequencies",
+   "value": 26.16714317442146,
+   "uncertainty": 0.04934770970556532,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.calibrations.polarization.analyze_polarization_experiments (ratio)",
+    "data": "Raman spectra and Rabi flops RIDs 106287, 106284 (Δm = 2), 106274, 106283 (Δm = 1)"
+   },
+   "manuscript": "26.17(5)"
+  },
+  {
+   "key": "polarization_extinction_db",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Vertical-polarization extinction ratio (single active pathway)",
+   "value": 37.38602608327524,
+   "uncertainty": 0.016380418662316883,
+   "units": "dB",
+   "source": {
+    "function": "src.analysis.calibrations.polarization.analyze_polarization_experiments (ratio)",
+    "data": "Raman spectra and Rabi flops RIDs 106287, 106284 (Δm = 2), 106274, 106283 (Δm = 1)"
+   },
+   "manuscript": "37.386(16) dB"
+  },
+  {
+   "key": "polarization_power_ratio",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Bound on P_V/P_H (single active pathway)",
+   "value": 0.0001825565381999183,
+   "uncertainty": 6.885541147455958e-07,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.calibrations.polarization.analyze_polarization_experiments (ratio)",
+    "data": "Raman spectra and Rabi flops RIDs 106287, 106284 (Δm = 2), 106274, 106283 (Δm = 1)"
+   },
+   "manuscript": "1.826(7) × 10⁻⁴"
+  },
+  {
+   "key": "polarization_quadrupolar_bound",
+   "section": "Supplementary: Bell-state error budget",
+   "context": null,
+   "description": "Quadrupolar-interaction error bound (525π²/64)(P_V/P_H)⁴",
+   "value": 8.99225556923471e-14,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.calibrations.polarization.analyze_polarization_experiments (ratio) and the bound formula of the Supplementary Information",
+    "data": "Raman spectra and Rabi flops RIDs 106287, 106284 (Δm = 2), 106274, 106283 (Δm = 1)"
+   },
+   "manuscript": "9.0 × 10⁻¹⁴"
+  },
+  {
+   "key": "bell_table_quadrupole_spam_raw",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row '729 nm preparation and readout', uncorrected",
+   "value": 0.005381852351380249,
+   "low": 0.004596166109177126,
+   "high": 0.006167538593583372,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component quadrupole_spam, raw)",
+    "data": "two-ion 729 nm SPAM calibration RID 112428"
+   },
+   "manuscript": "54(8) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_quadrupole_spam_error_corrected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row '729 nm preparation and readout', ideal correction",
+   "value": 0.005381852351380249,
+   "low": 0.004596166109177126,
+   "high": 0.006167538593583372,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component quadrupole_spam, error_corrected)",
+    "data": "two-ion 729 nm SPAM calibration RID 112428"
+   },
+   "manuscript": "54(8) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_quadrupole_spam_error_detected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row '729 nm preparation and readout', error detection",
+   "value": 0.0015127141185897843,
+   "low": 0.0011340430527288716,
+   "high": 0.001891385184450697,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component quadrupole_spam, error_detected)",
+    "data": "two-ion 729 nm SPAM calibration RID 112428"
+   },
+   "manuscript": "15(4) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_raman_beam_noise_raw",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Raman Jz² pulse-area noise', uncorrected",
+   "value": 0.050003605215422464,
+   "low": 0.04703136673749819,
+   "high": 0.05303861748721528,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component raman_beam_noise, raw)",
+    "data": "single-ion Jz² Rabi decays RIDs 107226/107228"
+   },
+   "manuscript": "500(30) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_raman_beam_noise_error_corrected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Raman Jz² pulse-area noise', ideal correction",
+   "value": 0.0018833370058281007,
+   "low": 0.0016557583970180367,
+   "high": 0.002132325360857834,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component raman_beam_noise, error_corrected)",
+    "data": "single-ion Jz² Rabi decays RIDs 107226/107228"
+   },
+   "manuscript": "18.8(2.4) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_raman_beam_noise_error_detected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Raman Jz² pulse-area noise', error detection",
+   "value": 1.3122844799484705e-16,
+   "low": 1.3122844799484705e-16,
+   "high": 1.7423253964801084e-16,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component raman_beam_noise, error_detected)",
+    "data": "single-ion Jz² Rabi decays RIDs 107226/107228"
+   },
+   "manuscript": "1.3(+0.4/−0.0) × 10⁻¹⁶"
+  },
+  {
+   "key": "bell_table_spin_dephasing_raw",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Spin dephasing', uncorrected",
+   "value": 0.0005521376632480474,
+   "low": 0.00048175023434710696,
+   "high": 0.0006225156743750156,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component spin_dephasing, raw)",
+    "data": "spin echo RID 123873"
+   },
+   "manuscript": "5.5(7) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_spin_dephasing_error_corrected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Spin dephasing', ideal correction",
+   "value": 5.052742582352921e-11,
+   "low": 3.355963473026631e-11,
+   "high": 7.242184041585707e-11,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component spin_dephasing, error_corrected)",
+    "data": "spin echo RID 123873"
+   },
+   "manuscript": "5.1(1.9) × 10⁻¹¹"
+  },
+  {
+   "key": "bell_table_spin_dephasing_error_detected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Spin dephasing', error detection",
+   "value": 9.716684729725553e-19,
+   "low": 4.912317588869559e-19,
+   "high": 1.770668144467804e-18,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component spin_dephasing, error_detected)",
+    "data": "spin echo RID 123873"
+   },
+   "manuscript": "10(+8/−5) × 10⁻¹⁹"
+  },
+  {
+   "key": "bell_table_d52_decay_raw",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'D5/2 decay during gate', uncorrected",
+   "value": 0.0004765658457886297,
+   "low": 0.0004534338804043566,
+   "high": 0.0004996978111729027,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component d52_decay, raw)",
+    "data": "D5/2 lifetime RID 106701"
+   },
+   "manuscript": "4.77(23) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_d52_decay_error_corrected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'D5/2 decay during gate', ideal correction",
+   "value": 0.0004765658457886297,
+   "low": 0.0004534338804043566,
+   "high": 0.0004996978111729027,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component d52_decay, error_corrected)",
+    "data": "D5/2 lifetime RID 106701"
+   },
+   "manuscript": "4.77(23) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_d52_decay_error_detected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'D5/2 decay during gate', error detection",
+   "value": 0.0,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component d52_decay, error_detected)",
+    "data": "D5/2 lifetime RID 106701"
+   },
+   "manuscript": "0"
+  },
+  {
+   "key": "bell_table_spin_flips_raw",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Transverse magnetic-field noise (spin flips)', uncorrected",
+   "value": 5.942136587285313e-06,
+   "low": 3.4476660952412388e-06,
+   "high": 8.436607079329388e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.spin_flip_rows.spin_flip_errors (Bell storage time; spin_flip_rate.spin_flip_fit)",
+    "data": "SpinFlipT1 runs RIDs 142420-145583"
+   },
+   "manuscript": "0.059(25) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_spin_flips_error_corrected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Transverse magnetic-field noise (spin flips)', ideal correction",
+   "value": 5.331919727392984e-06,
+   "low": 3.075853784263215e-06,
+   "high": 7.587985670522753e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.spin_flip_rows.spin_flip_errors (Bell storage time; spin_flip_rate.spin_flip_fit)",
+    "data": "SpinFlipT1 runs RIDs 142420-145583"
+   },
+   "manuscript": "0.053(23) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_spin_flips_error_detected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Transverse magnetic-field noise (spin flips)', error detection",
+   "value": 1.4054862798762041e-06,
+   "low": 7.991382098694926e-07,
+   "high": 2.0118343498829157e-06,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.spin_flip_rows.spin_flip_errors (Bell storage time; spin_flip_rate.spin_flip_fit)",
+    "data": "SpinFlipT1 runs RIDs 142420-145583"
+   },
+   "manuscript": "0.014(6) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_heating_raw",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'COM motional heating', uncorrected",
+   "value": 0.0012128792250309464,
+   "low": 0.0011700440264600426,
+   "high": 0.0012557090958801144,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component heating, raw)",
+    "data": "COM heating RID 108996"
+   },
+   "manuscript": "12.1(4) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_heating_error_corrected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'COM motional heating', ideal correction",
+   "value": 5.369623299346647e-10,
+   "low": 4.820025838319187e-10,
+   "high": 5.959456513731767e-10,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component heating, error_corrected)",
+    "data": "COM heating RID 108996"
+   },
+   "manuscript": "5.4(6) × 10⁻¹⁰"
+  },
+  {
+   "key": "bell_table_heating_error_detected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'COM motional heating', error detection",
+   "value": 4.966279319121304e-17,
+   "low": 4.148942468268801e-17,
+   "high": 5.907524273275551e-17,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component heating, error_detected)",
+    "data": "COM heating RID 108996"
+   },
+   "manuscript": "5.0(9) × 10⁻¹⁷"
+  },
+  {
+   "key": "bell_table_spectator_modes_raw",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Axial spectator Debye-Waller noise', uncorrected",
+   "value": 1.0455181548170303e-05,
+   "low": 6.184361178482104e-06,
+   "high": 1.485900971487848e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component spectator_modes, raw)",
+    "data": "stretch thermometry RID 106522"
+   },
+   "manuscript": "0.10(4) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_spectator_modes_error_corrected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Axial spectator Debye-Waller noise', ideal correction",
+   "value": 3.1273695684710403e-09,
+   "low": 1.6739680839375078e-09,
+   "high": 4.845239670452543e-09,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component spectator_modes, error_corrected)",
+    "data": "stretch thermometry RID 106522"
+   },
+   "manuscript": "3.1(1.6) × 10⁻⁹"
+  },
+  {
+   "key": "bell_table_spectator_modes_error_detected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Axial spectator Debye-Waller noise', error detection",
+   "value": 1.6188426132271113e-19,
+   "low": 4.203076352776533e-20,
+   "high": 4.255819872281448e-19,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component spectator_modes, error_detected)",
+    "data": "stretch thermometry RID 106522"
+   },
+   "manuscript": "1.6(+2.6/−1.2) × 10⁻¹⁹"
+  },
+  {
+   "key": "bell_table_oold_raw",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Beyond-Lamb-Dicke effects', uncorrected",
+   "value": 0.00046491819996186123,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component oold, raw)",
+    "data": "waveform of RID 107669 at the mean loop time"
+   },
+   "manuscript": "4.65 × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_oold_error_corrected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Beyond-Lamb-Dicke effects', ideal correction",
+   "value": 0.00024343392812932075,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component oold, error_corrected)",
+    "data": "waveform of RID 107669 at the mean loop time"
+   },
+   "manuscript": "2.43 × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_oold_error_detected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Beyond-Lamb-Dicke effects', error detection",
+   "value": 8.62378612964676e-10,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component oold, error_detected)",
+    "data": "waveform of RID 107669 at the mean loop time"
+   },
+   "manuscript": "8.62 × 10⁻¹⁰"
+  },
+  {
+   "key": "bell_table_scattering_loss_raw",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Raman scattering out of D5/2', uncorrected",
+   "value": 0.006734249139191447,
+   "low": 0.00656175305839309,
+   "high": 0.006906745219989804,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component scattering_loss, raw)",
+    "data": "bright-loss rates RIDs 108363, 108366-108370"
+   },
+   "manuscript": "67.3(1.7) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_scattering_loss_error_corrected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Raman scattering out of D5/2', ideal correction",
+   "value": 0.006734249139191447,
+   "low": 0.00656175305839309,
+   "high": 0.006906745219989804,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component scattering_loss, error_corrected)",
+    "data": "bright-loss rates RIDs 108363, 108366-108370"
+   },
+   "manuscript": "67.3(1.7) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_scattering_loss_error_detected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Raman scattering out of D5/2', error detection",
+   "value": 0.0,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component scattering_loss, error_detected)",
+    "data": "bright-loss rates RIDs 108363, 108366-108370"
+   },
+   "manuscript": "0"
+  },
+  {
+   "key": "bell_table_d52_returns_raw",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Scattering returns to D5/2', uncorrected",
+   "value": 0.00032560062615272223,
+   "low": 0.00031825429247364965,
+   "high": 0.0003329469598317948,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component d52_returns, raw)",
+    "data": "bright-loss rates RIDs 108363, 108366-108370"
+   },
+   "manuscript": "3.26(7) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_d52_returns_error_corrected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Scattering returns to D5/2', ideal correction",
+   "value": 0.00021107679870135954,
+   "low": 0.0002063143981694782,
+   "high": 0.00021583919923324089,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component d52_returns, error_corrected)",
+    "data": "bright-loss rates RIDs 108363, 108366-108370"
+   },
+   "manuscript": "2.11(5) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_d52_returns_error_detected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Scattering returns to D5/2', error detection",
+   "value": 5.883790816530782e-05,
+   "low": 5.7510383364547034e-05,
+   "high": 6.016543296606861e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component d52_returns, error_detected)",
+    "data": "bright-loss rates RIDs 108363, 108366-108370"
+   },
+   "manuscript": "0.588(13) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_unequal_illumination_raw",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Unequal beam illumination', uncorrected",
+   "value": 0.020048575100296506,
+   "low": 0.004656960775804686,
+   "high": 0.048264231333955854,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component unequal_illumination, raw)",
+    "data": "two-ion and single-ion Jz² Rabi decays RIDs 107333/107334, 107226/107228"
+   },
+   "manuscript": "200(+282/−154) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_unequal_illumination_error_corrected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Unequal beam illumination', ideal correction",
+   "value": 0.00013150398552519427,
+   "low": 4.901834556814144e-06,
+   "high": 0.0005498487359230086,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component unequal_illumination, error_corrected)",
+    "data": "two-ion and single-ion Jz² Rabi decays RIDs 107333/107334, 107226/107228"
+   },
+   "manuscript": "1.3(+4.2/−1.3) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_unequal_illumination_error_detected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Unequal beam illumination', error detection",
+   "value": 4.887396595006952e-16,
+   "low": 4.661578343153407e-16,
+   "high": 4.887396595006952e-16,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component unequal_illumination, error_detected)",
+    "data": "two-ion and single-ion Jz² Rabi decays RIDs 107333/107334, 107226/107228"
+   },
+   "manuscript": "4.89(+0.00/−0.23) × 10⁻¹⁶"
+  },
+  {
+   "key": "bell_table_displacement_raw",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Displacement noise (beam-path vibration)', uncorrected",
+   "value": 0.00016910269299820154,
+   "low": 0.0001517593352767715,
+   "high": 0.0001864460507196316,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component displacement, raw)",
+    "data": "interferometer displacement records (data/inputs/beam_path_displacement)"
+   },
+   "manuscript": "1.69(17) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_displacement_error_corrected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Displacement noise (beam-path vibration)', ideal correction",
+   "value": 3.809580373575102e-08,
+   "low": 2.9598722850428434e-08,
+   "high": 4.659288462107361e-08,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component displacement, error_corrected)",
+    "data": "interferometer displacement records (data/inputs/beam_path_displacement)"
+   },
+   "manuscript": "3.8(8) × 10⁻⁸"
+  },
+  {
+   "key": "bell_table_displacement_error_detected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Displacement noise (beam-path vibration)', error detection",
+   "value": 1.1126585821961495e-13,
+   "low": 6.94338090081966e-14,
+   "high": 1.530979074310333e-13,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component displacement, error_detected)",
+    "data": "interferometer displacement records (data/inputs/beam_path_displacement)"
+   },
+   "manuscript": "1.1(4) × 10⁻¹³"
+  },
+  {
+   "key": "bell_table_mode_drift_raw",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Mode-frequency drift', uncorrected",
+   "value": 7.860297255125453e-06,
+   "low": 5.16730292073313e-06,
+   "high": 1.1117996506912414e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component mode_drift, raw)",
+    "data": "trap-frequency scans RIDs 66604-66646"
+   },
+   "manuscript": "0.08(3) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_mode_drift_error_corrected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Mode-frequency drift', ideal correction",
+   "value": 2.9219647786516646e-11,
+   "low": 1.263021623247193e-11,
+   "high": 5.844727378309726e-11,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component mode_drift, error_corrected)",
+    "data": "trap-frequency scans RIDs 66604-66646"
+   },
+   "manuscript": "2.9(+2.9/−1.7) × 10⁻¹¹"
+  },
+  {
+   "key": "bell_table_mode_drift_error_detected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'Mode-frequency drift', error detection",
+   "value": 2.830647761116182e-19,
+   "low": 7.99651546294507e-20,
+   "high": 8.055628799436742e-19,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component mode_drift, error_detected)",
+    "data": "trap-frequency scans RIDs 66604-66646"
+   },
+   "manuscript": "2.8(+5.2/−2.0) × 10⁻¹⁹"
+  },
+  {
+   "key": "bell_table_rf_control_raw",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'RF-detuning preparation/readout error', uncorrected",
+   "value": 8.758558528398908e-05,
+   "low": 8.603232538639816e-05,
+   "high": 8.915274013121532e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component rf_control, raw)",
+    "data": "two-ion Ramsey splitting RID 109002"
+   },
+   "manuscript": "0.876(16) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_rf_control_error_corrected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'RF-detuning preparation/readout error', ideal correction",
+   "value": 7.383168424335285e-05,
+   "low": 7.252234490584542e-05,
+   "high": 7.515273626823582e-05,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component rf_control, error_corrected)",
+    "data": "two-ion Ramsey splitting RID 109002"
+   },
+   "manuscript": "0.738(13) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_rf_control_error_detected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget row 'RF-detuning preparation/readout error', error detection",
+   "value": 2.823836497967136e-09,
+   "low": 2.7709630145977826e-09,
+   "high": 2.87728529890785e-09,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.bell_state_budget (component rf_control, error_detected)",
+    "data": "two-ion Ramsey splitting RID 109002"
+   },
+   "manuscript": "2.82(5) × 10⁻⁹"
+  },
+  {
+   "key": "bell_table_prediction_raw",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget predicted total, uncorrected",
+   "value": 0.08548132926014565,
+   "low": 0.06598723830537774,
+   "high": 0.11786293278011797,
+   "units": "1",
+   "source": {
+    "function": "scripts/make_bell_budget_table.py totals: rows of bell_state_budget plus the spin-flip row, linear errors",
+    "data": "Bell budget rows at the mean loop time of the raw and detected acquisitions"
+   },
+   "manuscript": "855(+324/−195) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_prediction_error_corrected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget predicted total, ideal correction",
+   "value": 0.015141224498397754,
+   "low": 0.0137973916054217,
+   "high": 0.016798221735767296,
+   "units": "1",
+   "source": {
+    "function": "scripts/make_bell_budget_table.py totals: rows of bell_state_budget plus the spin-flip row, linear errors",
+    "data": "Bell budget rows at the mean loop time of the raw and detected acquisitions"
+   },
+   "manuscript": "151(15) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_prediction_error_detected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Bell budget predicted total, error detection",
+   "value": 0.0015729611993620162,
+   "low": 0.0011923562077149888,
+   "high": 0.0019535661915843837,
+   "units": "1",
+   "source": {
+    "function": "scripts/make_bell_budget_table.py totals: rows of bell_state_budget plus the spin-flip row, linear errors",
+    "data": "Bell budget rows at the mean loop time of the raw and detected acquisitions"
+   },
+   "manuscript": "16(4) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_measured_raw",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Measured Bell-state error, uncorrected",
+   "value": 0.07849996864464126,
+   "low": 0.06745684017156264,
+   "high": 0.08954309711771988,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.measured_bell_benchmark",
+    "data": "raw: populations RID 107615, parity scan RID 107616"
+   },
+   "manuscript": "785(110) × 10⁻⁴"
+  },
+  {
+   "key": "bell_table_measured_error_detected",
+   "section": "Supplementary: Bell-state error budget table",
+   "context": null,
+   "description": "Measured Bell-state error, error detection",
+   "value": 0.0024484348850513094,
+   "low": 0.001632797015602927,
+   "high": 0.00483226362342859,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.error_budget.bell_budget.measured_bell_benchmark",
+    "data": "detected: populations RID 112971, parity scans RIDs 112965/112968 (parametric bootstrap, 1000)"
+   },
+   "manuscript": "24(+24/−8) × 10⁻⁴"
+  },
+  {
+   "key": "raman_effective_wavelength",
+   "section": "Supplementary: Ion spacing",
+   "context": null,
+   "description": "Effective Raman wavelength along the trap axis (joint COM and stretch displacement-rate fit)",
+   "value": 582.5248350862295,
+   "uncertainty": 0.07885811951871856,
+   "units": "nm",
+   "source": {
+    "function": "src.analysis.calibrations.two_ion_displacement.fit_two_ion_displacement",
+    "data": "MotionalCoherentStateAlphaVsPulseTime runs RIDs 99590-99710 (23-24 Aug 2026)"
+   },
+   "manuscript": "582.52(8) nm"
+  },
+  {
+   "key": "raman_wavelength_ratio",
+   "section": "Supplementary: Ion spacing",
+   "context": null,
+   "description": "Effective over nominal Raman wavelength",
+   "value": 0.959262368651719,
+   "uncertainty": 0.0001298581999611205,
+   "units": "1",
+   "source": {
+    "function": "src.analysis.calibrations.two_ion_displacement.fit_two_ion_displacement",
+    "data": "MotionalCoherentStateAlphaVsPulseTime runs RIDs 99590-99710 (23-24 Aug 2026)"
+   },
+   "manuscript": "0.95926(13)"
+  },
+  {
+   "key": "stretch_rate_upper_limit",
+   "section": "Supplementary: Ion spacing",
+   "context": null,
+   "description": "95 % upper limit of the stretch displacement rate consistent with zero (1.614 MHz point)",
+   "value": 7.503162939326753,
+   "units": "10³ s⁻¹",
+   "source": {
+    "function": "src.analysis.calibrations.two_ion_displacement.fit_two_ion_displacement (str_upper)",
+    "data": "MotionalCoherentStateAlphaVsPulseTime runs RIDs 99590-99710 (23-24 Aug 2026)"
+   },
+   "manuscript": "7.5 × 10³ s⁻¹"
+  },
+  {
+   "key": "ion_spacing_prefactor",
+   "section": "Supplementary: Ion spacing",
+   "context": null,
+   "description": "Inter-ion distance at a 1 MHz COM frequency",
+   "value": 5.605442547689278,
+   "units": "µm",
+   "source": {
+    "function": "src.analysis.calibrations.two_ion_displacement.f_mhz_to_d_um",
+    "data": "40Ca+ mass and charge"
+   },
+   "manuscript": "5.61 µm"
+  }
+ ]
+}

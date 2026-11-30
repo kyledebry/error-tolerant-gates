@@ -1,0 +1,19 @@
+Logical Clifford RB, error-detecting Cliffords (RBQECXDetect)
+RIDs: [114147, 114149, 114150]
+Multinomial MLE (t_inf = 0); deviance G^2 = 11.97 for 10 dof; 1000 parametric-bootstrap samples, percentiles (15.87, 84.13)
+Parameters: t0 = 0.990380, lam = 0.998993, b = 0.998776, p = 0.999970
+  raw_error per Clifford:                0.001022 (-0.000017, +0.000018)
+  post_selected_error per Clifford:      0.000015 (-0.000003, +0.000003)
+  erasure per Clifford:                  0.001007 (-0.000017, +0.000017)
+  raw_fidelity per Clifford:             0.998978 (-0.000018, +0.000017)
+  post_selected_fidelity per Clifford:   0.999985 (-0.000003, +0.000003)
+Post-selected error per Clifford: 1.49e-05 (+2.8e-06 / -2.7e-06)
+
+    m trials erased  dark             F_raw [Wilson]            F_post [Wilson]
+    1    400      4     0    0.9900 [0.9837, 0.9939]    1.0000 [0.9975, 1.0000]
+   50    400     23     0    0.9425 [0.9297, 0.9531]    1.0000 [0.9974, 1.0000]
+  100    400     45     2    0.8825 [0.8654, 0.8977]    0.9944 [0.9888, 0.9972]
+  250    400     94     2    0.7600 [0.7380, 0.7807]    0.9935 [0.9870, 0.9967]
+  500    400    141     2    0.6425 [0.6182, 0.6661]    0.9923 [0.9846, 0.9961]
+  700   2000   1053    14    0.4665 [0.4554, 0.4777]    0.9852 [0.9808, 0.9887]
+ 1000   5000   3176    23    0.3602 [0.3534, 0.3670]    0.9874 [0.9845, 0.9897]

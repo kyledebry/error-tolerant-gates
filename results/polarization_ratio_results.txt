@@ -1,0 +1,86 @@
+==================================================================================
+POLARIZATION RATIO ANALYSIS REPORT: DELTA-M = 2 VS DELTA-M = 1 RAMAN COUPLING
+==================================================================================
+
+1. SPECTROSCOPIC CALIBRATION (RESONANCE CENTERS & FOURIER WIDTHS)
+  Delta-m = 2 Spectrum (RID 106287):
+    Resonance center f_0: 13.892530 +/- 0.001561 MHz
+    Fourier width w:      247.47 +/- 3.29 kHz
+    Dip depth:            0.9287 +/- 0.0097
+    Fit quality:          chi^2 = 316.73, dof = 97, red_chi^2 = 3.265
+
+  Delta-m = 1 Spectrum (RID 106274):
+    Resonance center f_0: 6.980883 +/- 0.000083 MHz
+    Fourier width w:      8.44 +/- 0.14 kHz
+    Dip depth:            0.9241 +/- 0.0173
+    Fit quality:          chi^2 = 416.84, dof = 97, red_chi^2 = 4.297
+
+2. RABI FLOPPING FITS
+  Delta-m = 2 Rabi Flop (RID 106284):
+    Frequency f_2:        120.9719 +/- 0.1607 kHz
+    Rabi freq Omega_2:    760089.14 +/- 1009.82 rad/s
+    Baseline y_0:         0.4969 +/- 0.0037
+    Amplitude A:          0.4940 +/- 0.0041
+    Fit quality:          chi^2 = 51.17, dof = 48, red_chi^2 = 1.066
+
+  Delta-m = 1 Rabi Flop (RID 106283):
+    Frequency f_1:        4.6230 +/- 0.0062 kHz
+    Rabi freq Omega_1:    29047.46 +/- 38.88 rad/s
+    Baseline y_0:         0.4966 +/- 0.0038
+    Amplitude A:          0.4911 +/- 0.0042
+    Fit quality:          chi^2 = 34.11, dof = 48, red_chi^2 = 0.711
+
+3. RABI FREQUENCY RATIO
+  Omega(delta-m=2) / Omega(delta-m=1): 26.1671 +/- 0.0493
+  Omega(delta-m=1) / Omega(delta-m=2): 0.038216 +/- 0.000072
+
+4. CLEBSCH-GORDAN FACTORS & RAMAN PATHWAYS
+  Initial state: |D_5/2, m = -5/2>
+  Intermediate state manifold: P_3/2 (J = 3/2)
+  - Delta-m = 2 (final state |D_5/2, m = -1/2>):
+      Absorption <5/2, -5/2; 1, +1 | 3/2, -3/2> = 0.816497 (sqrt(2/3))
+      Emission   <5/2, -1/2; 1, -1 | 3/2, -3/2> = 0.258199 (sqrt(1/15))
+      CG Product CG_2 = 0.210819 (sqrt(2/45))
+      Field product: E_{1, sigma+} * E_{2, sigma-} = (1/2) * E_H^2
+  - Delta-m = 1 (final state |D_5/2, m = -3/2>):
+      Pathway 1 (sigma+ from H on Beam 1, pi from V on Beam 2):
+        Emission <5/2, -3/2; 1, 0 | 3/2, -3/2> = -0.516398 (-sqrt(4/15))
+        CG Product CG_1^(1) = -0.421637 (-2 * sqrt(2/45))
+        Field product: (1/sqrt(2)) * E_H * E_V
+      Pathway 2 (pi from V on Beam 1, sigma- from H on Beam 2):
+        Intermediate state would be |P_3/2, m_i = -5/2>, which does NOT exist.
+        Clebsch-Gordan coefficient = 0.000000. Amplitude vanishes identically.
+
+5. EXTRACTED POLARIZATION RATIO (V TO H POWER)
+  Model A: Rigorous Single Active Pathway (Dipole selection rule on P_3/2):
+    P_V / P_H = 1 / [8 * (Omega_2 / Omega_1)^2] = 1.825565e-04 +/- 6.885541e-07
+    P_V / P_H (ppm) = 182.56 +/- 0.69 ppm
+    P_H / P_V       = 5477.8 +/- 20.7
+    Suppression     = -37.39 +/- 0.02 dB
+
+  Model B: Two-Pathway Constructive Amplitude Assumption (2x Omega_1):
+    P_V / P_H = 1 / [32 * (Omega_2 / Omega_1)^2] = 4.563913e-05 +/- 1.721385e-07
+    P_V / P_H (ppm) = 45.64 +/- 0.17 ppm
+    P_H / P_V       = 21911.0 +/- 82.6
+    Suppression     = -43.41 dB
+
+  Model C: Two-Pathway Intensity Addition (2x P_1):
+    P_V / P_H = 1 / [16 * (Omega_2 / Omega_1)^2] = 9.127827e-05 +/- 3.442771e-07
+    P_V / P_H (ppm) = 91.28 +/- 0.34 ppm
+    P_H / P_V       = 10955.5 +/- 41.3
+    Suppression     = -40.40 dB
+==================================================================================
+
+SPECTROSCOPY THEORY SLICES
+Archived kappa_b/(2*pi): [-19.77269539 -23.78730582] kHz.
+Common intensity transfer factor from b: 0.906217.
+Calibrated kappa_b/(2*pi): [-17.91835366 -21.55646207] kHz.
+Zeeman frequency: 6.823621203 MHz.
+Equal pi-field amplitude ratio from d: 0.01364796.
+Full optical coupling matrices; no internal-transition rotating-wave approximation.
+Floquet harmonics -6,...,+6. Motion and technical noise are omitted.
+No position, linewidth, depth or background is fitted to the secondary dip.
+Secondary resonance: 6.942058 MHz, survival 0.3142; survival with pi leakage removed 0.3918.
+This secondary feature persists at zero pi leakage; two weak Delta-m=1 couplings alone are not its dominant contribution in this model.
+Delta-m=2: probe 4 us, maximum norm error 1.66e-11.
+Delta-m=1: probe 100 us, maximum norm error 6.66e-08.

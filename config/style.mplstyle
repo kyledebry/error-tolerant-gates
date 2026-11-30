@@ -1,0 +1,71 @@
+# Matplotlib style sheet
+
+# Text and Math rendering
+text.usetex: False
+mathtext.fontset: dejavusans
+font.family: sans-serif
+font.sans-serif: Arial, Helvetica, DejaVu Sans, sans-serif
+font.size: 7.0
+axes.formatter.use_mathtext: True
+
+# Axes and Linewidths
+axes.linewidth: 0.6
+axes.labelsize: 7.0
+axes.titlesize: 7.0
+axes.labelpad: 3.0
+axes.spines.top: True
+axes.spines.right: True
+axes.spines.bottom: True
+axes.spines.left: True
+
+# Lines and Markers
+lines.linewidth: 1.0
+lines.markersize: 3.0
+lines.markeredgewidth: 0.6
+
+# Grid
+axes.grid: False
+grid.linestyle: -
+grid.linewidth: 0.4
+grid.alpha: 0.25
+
+# Ticks
+xtick.direction: in
+ytick.direction: in
+xtick.top: True
+ytick.right: True
+xtick.bottom: True
+ytick.left: True
+
+xtick.major.size: 2.5
+ytick.major.size: 2.5
+xtick.minor.size: 1.5
+ytick.minor.size: 1.5
+xtick.major.width: 0.6
+ytick.major.width: 0.6
+xtick.minor.width: 0.5
+ytick.minor.width: 0.5
+xtick.labelsize: 6.5
+ytick.labelsize: 6.5
+xtick.major.pad: 3.0
+ytick.major.pad: 3.0
+
+# Legend (clean, minimal, no frame by default)
+legend.frameon: False
+legend.fontsize: 6.0
+legend.handlelength: 1.5
+legend.borderaxespad: 0.5
+
+# Figure and Output Quality
+figure.dpi: 300
+savefig.dpi: 600
+savefig.bbox: tight
+savefig.pad_inches: 0.04
+
+# Editable vector text in Illustrator / Inkscape
+pdf.fonttype: 42
+ps.fonttype: 42
+svg.fonttype: none
+
+# Errorbars
+errorbar.capsize: 0.0

@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.cache/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+build/
+dist/
+.idea/
+.vscode/
+
+# Julia environment created by juliacall
+.julia/
+.julia_bin/
+.CondaPkg/
+
+# Registry lock and temporary files written while a build updates it
+registry/*.lock
+registry/tmp*
+
+# Simulation cache written on first build
+results/simulations/

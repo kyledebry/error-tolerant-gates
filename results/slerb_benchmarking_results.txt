@@ -1,0 +1,13 @@
+SLERB series slerb: 113 blocks, RIDs 142296-145538, 858 wrong outcomes in 626560 accepted trials
+  l  points attempted accepted  flip  leak  mean gates  accepted fraction
+  0     451    173184   146932    15   134        2.00  0.848
+  1     451    173184   122946    22   113        4.34  0.710
+  2     451    173184   107062    26   114        6.50  0.618
+  3     450    172800    92430    46   112        8.67  0.535
+  4     451    173184    83050    40   111       10.82  0.480
+  5     451    173184    74140    36    89       13.00  0.428
+  inversion counted (quoted): eps_2Q = 0.84e-4  68 % [0.75, 0.94]e-4
+      eps_RB 0.95e-4 [0.88, 1.02], eps_leak 0.86e-4 [0.62, 1.09], SPAM 4.05e-4 [3.65, 4.43]
+  standard, m = l: eps_2Q = 1.03e-4  68 % [0.92, 1.13]e-4
+      eps_RB 1.29e-4 [1.18, 1.39], eps_leak 0.86e-4 [0.62, 1.09], SPAM 4.47e-4 [4.17, 4.78]
+  accepted fraction = 0.955 * 0.9375^gates

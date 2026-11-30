@@ -1,0 +1,13 @@
+{
+ "description": "Raman laser frequency against the 854 nm D5/2-P3/2 line, read on the lab wavemeter (not recorded in the run files). Detuning = laser minus line (negative: red of the line).",
+ "benchmarking": {
+  "description": "Raman laser setting for the SSB blocks and the November 2026 calibration runs (scattering, Raman Rabi, spin echo).",
+  "laser_thz": 345.695382,
+  "line_thz": 350.8504
+ },
+ "bell_state": {
+  "description": "Raman laser setting for the Bell-state gate data and its calibrations.",
+  "laser_wavelength_nm": 858.5536,
+  "line_wavelength_nm": 854.209
+ }
+}

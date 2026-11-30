@@ -1,0 +1,54 @@
+====================================================================================================
+LOGICAL SINGLE-QUBIT T GATE CALIBRATION & AVERAGE GATE FIDELITY (RID 111199)
+====================================================================================================
+Gate: T (balanced)
+Primary Metric: Average Gate Fidelity F_avg (State Fidelity across cardinal basis states)
+Secondary Metric: Process Fidelity F_pro = (3 * F_avg - 1) / 2
+Analysis Method: Wilson Score Interval (1-sigma / 68.3% confidence level)
+
+SUMMARY BY SUBSPACE MANIFOLD:
+----------------------------------------------------------------------------------------------------
+Subspace                 | Bright   | Trials   | Average Gate Fidelity        | Process Fidelity        
+----------------------------------------------------------------------------------------------------
+Logical (raw)            | 1191     | 1200     | 99.250% (-0.293%, +0.211%)   | 98.875% (-0.440%, +0.317%)
+1st-order error (raw)    | 1193     | 1200     | 99.417% (-0.265%, +0.182%)   | 99.125% (-0.397%, +0.274%)
+2nd-order error (raw)    | 1198     | 1200     | 99.833% (-0.166%, +0.083%)   | 99.750% (-0.249%, +0.125%)
+Error detected (logical) | 1191     | 1194     | 99.749% (-0.192%, +0.109%)   | 99.623% (-0.288%, +0.164%)
+----------------------------------------------------------------------------------------------------
+Average (3 subspaces)    | 3582     | 3600     | 99.500% (-0.132%, +0.105%)   | 99.250% (-0.198%, +0.157%)
+----------------------------------------------------------------------------------------------------
+
+DETAILED RESULTS & UNCERTAINTIES:
+1. Logical Subspace (|0_L>, |1_L> = m = +-5/2, raw):
+   - Bright events:         1191 / 1200
+   - Partner / error:       3
+   - Erasure events:        6
+   - Average gate fidelity: 0.992500 (-0.002933, +0.002113)
+   - Process fidelity:      0.988750 (-0.004400, +0.003170)
+
+2. 1st-Order Error Subspace (m = +-3/2, raw):
+   - Bright events:         1193 / 1200
+   - Partner / error:       2
+   - Erasure events:        5
+   - Average gate fidelity: 0.994167 (-0.002647, +0.001824)
+   - Process fidelity:      0.991250 (-0.003971, +0.002736)
+
+3. 2nd-Order Error Subspace (m = +-1/2, raw):
+   - Bright events:         1198 / 1200
+   - Partner / error:       1
+   - Erasure events:        1
+   - Average gate fidelity: 0.998333 (-0.001663, +0.000833)
+   - Process fidelity:      0.997500 (-0.002494, +0.001250)
+
+4. Error-Detected Logical Subspace (Erasure converted, m = +-5/2):
+   - Bright events:         1191 / 1194
+   - Partner / error:       3
+   - Excluded erasures:     6
+   - Average gate fidelity: 0.997487 (-0.001923, +0.001091)
+   - Process fidelity:      0.996231 (-0.002885, +0.001636)
+
+5. Average Across All Three Subspaces (without erasure conversion):
+   - Total bright:          3582 / 3600
+   - Average gate fidelity: 0.995000 (-0.001321, +0.001046)
+   - Process fidelity:      0.992500 (-0.001981, +0.001569)
+====================================================================================================
