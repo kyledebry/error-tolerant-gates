@@ -262,9 +262,9 @@ def plot_slerb_panel(
 
 
 def rb_error_label(name: str, value: float, lower: float, upper: float) -> str:
-    """Per-gate error in units of 10^-4, with a conservative symmetric 1σ error."""
+    """Per-gate error in units of 10^-5, with a conservative symmetric 1σ error."""
     uncertainty = max(value - lower, upper - value)
-    return rf"{name} ${value * 1e4:.2f}({uncertainty * 1e6:.0f})\times10^{{-4}}$"
+    return rf"{name} ${value * 1e5:.1f}({uncertainty * 1e5:.1f})\times10^{{-5}}$"
 
 
 def draw_randomized_benchmarking(ax_b_top, ax_b_bot, *, ssb_axes, save=True):

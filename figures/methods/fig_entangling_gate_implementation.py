@@ -299,25 +299,25 @@ def plot_ssb_convergence(ax: plt.Axes, pool: str = FIG2_POOL) -> None:
     Marker: the full pool. The y range is fixed; the first blocks' estimates and band run off it.
     """
     prediction = build_ssb_budget()["prediction"]["detected"]
-    ax.axhspan(prediction["low"] * 1e4, prediction["high"] * 1e4,
+    ax.axhspan(prediction["low"] * 1e5, prediction["high"] * 1e5,
                color="0.45", alpha=0.20, linewidth=0, zorder=0.5, label="Error budget")
     rows = cumulative_error(pool, min_blocks=1)
     trials = np.array([r["attempted"] for r in rows]) / 1e6
-    error = np.array([r["error"] for r in rows]) * 1e4
-    sigma = np.array([r["sigma"] for r in rows]) * 1e4
+    error = np.array([r["error"] for r in rows]) * 1e5
+    sigma = np.array([r["sigma"] for r in rows]) * 1e5
     ax.fill_between(trials, np.maximum(error - sigma, 0.0), error + sigma, color=SSB_COLOR, alpha=0.18, linewidth=0)
     ax.plot(trials, error, color=SSB_COLOR, lw=0.9)
     row = rows[-1]
-    ax.errorbar(row["attempted"] / 1e6, row["error"] * 1e4, yerr=row["sigma"] * 1e4, fmt="o", color=SSB_COLOR,
+    ax.errorbar(row["attempted"] / 1e6, row["error"] * 1e5, yerr=row["sigma"] * 1e5, fmt="o", color=SSB_COLOR,
                 mfc=SSB_COLOR, mec=SSB_COLOR, mew=0.8, ms=3.0, elinewidth=0.7, capsize=0, zorder=4)
-    ax.axhline(prediction["value"] * 1e4, color="0.40", lw=0.65, ls="--", zorder=0.8)
+    ax.axhline(prediction["value"] * 1e5, color="0.40", lw=0.65, ls="--", zorder=0.8)
     ax.legend(loc="upper right", frameon=False, fontsize=6, handlelength=1.4)
     ax.set_xlim(0, 0.72)
-    ax.set_ylim(0, 1.0)
-    ax.yaxis.set_major_locator(mticker.MultipleLocator(0.2))
+    ax.set_ylim(0, 10.0)
+    ax.yaxis.set_major_locator(mticker.MultipleLocator(2))
     ax.xaxis.set_major_locator(mticker.MultipleLocator(0.2))
     ax.set_xlabel(r"SSB trials attempted ($10^6$)")
-    ax.set_ylabel(r"Error per gate ($10^{-4}$)")
+    ax.set_ylabel(r"Error per gate ($10^{-5}$)")
     style_data_axes(ax)
 
 
