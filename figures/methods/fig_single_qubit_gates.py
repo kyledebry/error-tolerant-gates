@@ -479,9 +479,10 @@ def build_figure(save: bool = True, output_dir: Optional[Path] = None) -> plt.Fi
     mat_h = mat_w * FULL_WIDTH / 4.15
     ax_c = fig.add_axes([0.06, 0.1, mat_w, mat_h])
     cax = fig.add_axes([0.275, 0.1, 0.009, mat_h])
-    ax_d = fig.add_axes([0.465, 0.12, 0.15, 0.33])
-    ax_e = fig.add_axes([0.66, 0.12, 0.145, 0.33])
-    ax_f = fig.add_axes([0.85, 0.12, 0.145, 0.33])
+    # Equal widths and equal gaps; each gap leaves room for the next panel's y labels.
+    row2_w, row2_step = 0.14, 0.205
+    row2_left = [0.43 + i * row2_step for i in range(3)]
+    ax_d, ax_e, ax_f = (fig.add_axes([x, 0.12, row2_w, 0.33]) for x in row2_left)
 
     plot_pulse_sequence(ax_a, example, hw)
     plot_clifford_durations(ax_b, summary)
@@ -499,9 +500,8 @@ def build_figure(save: bool = True, output_dir: Optional[Path] = None) -> plt.Fi
     add_panel_label(fig, "b", x=0.655, y=y_top)
     y_bot = 0.475
     add_panel_label(fig, "c", x=0.012, y=y_bot)
-    add_panel_label(fig, "d", x=0.41, y=y_bot)
-    add_panel_label(fig, "e", x=0.615, y=y_bot)
-    add_panel_label(fig, "f", x=0.805, y=y_bot)
+    for letter, x in zip("def", row2_left):
+        add_panel_label(fig, letter, x=x - 0.06, y=y_bot)
 
     fig._methods_summary = dict(  # for reporting / tests
         mean_duration_us=float(np.mean(summary["total_us"])),
